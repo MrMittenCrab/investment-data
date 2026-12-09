@@ -16,7 +16,8 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "Preferred BUY with restrained execution not substantiated by combined evidence. No new directional or execution hurdle adopted. 15% price hurdle preserved."
+    "decision_note": "M25 operating and intrinsic candidate unchanged; M26 peer-specific relative pricing diagnostic supersedes arbitrary 25% premium in that diagnostic only. No unconditional BUY; 15% price hurdle unchanged.",
+    "relative": "26"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -68,7 +69,7 @@
     "extension": "2032–46 core market CAGR; anchor 2031 share=0.99*2031 revenue/(52bn*(1+industry CAGR)^6); share grows at recent fixed-weight regional relative CAGR for 15 years; during 12-year fade, log-share increments fall linearly (sum 6.5 full years); capex-D&A+delta NWC = k*delta core revenue, k fades to terminal-compatible rate; no additional conversion; margin interpolation begins at actual modeled 2031 EBIT margin.",
     "terminal": "TV=NOPAT_last*(1+g)*(1-g/terminal_iROIC)/(WACC-g)",
     "equity": "Discount annual FCFF and terminal value; roll to target date and adjust projected cash and shares for dividends and repurchases; EPS uses average diluted shares proxy; trading target=FY28 EPS*exit PE",
-    "relative": "P/E=FY28 NOPAT / weighted average diluted shares * dated forward multiple; peer EV/EBITDA=(FY28 EBITDA * XPO/Saia mean FY27 multiple * (1+premium)+target net cash)/target shares; no averaging or conflation with intrinsic value."
+    "relative": "P/E=FY28 NOPAT / weighted average diluted shares * dated forward multiple; M26 relative EV/EBITDA = mean(peer FY27 EV/EBITDA / peer historical EBIT/EBITDA * ODFL FY28 forecast EBIT/EBITDA), multiplied by peer-multiple retention factor; equity target=(EV+target cash)/target shares. Growth, risk and incremental return differences not independently established. Stable-growth cash-conversion formula is separate diagnostic, not additive."
   },
   "missing": {
     "modules": "Original executable modules 01–16 unavailable; 01–07 reconstructed only from workbook extracted schedules; 08–13 unlocated; 14–16 indirect findings recorded.",
@@ -653,6 +654,113 @@
       "limitation": "2025 region weights are proxy; database scope differs; no statistically calibrated recovery or share law; 52bn base inferred; 12-year fade, 29.4% long-run margin, normalized k, forward multiples and timing proxies remain provisional. No unconditional BUY.",
       "artifact": "25_ODFL_Consolidated_Valuation.html",
       "sha256": "c8039fcc9fe62fad714fbe44c54ddd53bcbbc47ff543fcf5f32d090ec49f0ec5"
+    },
+    {
+      "id": "26",
+      "title": "Economic justification of valuation premium",
+      "parents": [
+        "04",
+        "05",
+        "07",
+        "23",
+        "24",
+        "25"
+      ],
+      "method": "Retain exact M25 operating and DCF engine. Reconcile P/E and EV/EBITDA on same target date. Equal-weight peer-specific EV/EBIT proxy times ODFL forward EBIT/EBITDA. Test overlapping 9M/LTM windows, multiple compression, operating stress and stable-growth capital conversion.",
+      "inputs": {
+        "peer_rows": [
+          [
+            "XPO",
+            13.820301556752572,
+            733,
+            398,
+            143,
+            133,
+            0.0854
+          ],
+          [
+            "Saia",
+            10.262525806641893,
+            314.309,
+            190.505,
+            64.023,
+            62.947,
+            0.0972
+          ]
+        ],
+        "columns": [
+          "ticker",
+          "FY27_EV_EBITDA",
+          "9M26_EBIT_m",
+          "9M26_DA_m",
+          "Q425_EBIT_m",
+          "Q425_DA_m",
+          "FY25_ROIC"
+        ],
+        "peer_multiple_retention": 1,
+        "peer_iROIC_diagnostic": 0.15,
+        "ODFL_terminal_iROIC": 0.2,
+        "stable_growth_diagnostic": 0.03
+      },
+      "outputs": {
+        "dcf_target": 136.471237564561,
+        "pe_target": 206.28882611906084,
+        "eps_2028": 7.951778049276438,
+        "ebit_2028_m": 2149.24504825539,
+        "ebitda_2028_m": 2591.0930969565798,
+        "fcff_2028_m": 1317.2010455460306,
+        "odfl_ebit_ebitda": 0.8294742673583704,
+        "adjusted_9m_multiple": 15.680002213448802,
+        "adjusted_9m_premium": 0.30217287005778815,
+        "adjusted_9m_target": 203.98974328697832,
+        "adjusted_ltm_multiple": 16.313796518851284,
+        "adjusted_ltm_target": 212.05478227710958,
+        "required_multiple": 15.545130550298362,
+        "minimum_retention": 0.9913984920847294,
+        "dcf_implied_ev_ebitda": 10.374033514659324,
+        "pe_implied_ev_ebitda": 15.8606765546895,
+        "capital_adjusted_diagnostic_target": 216.46025502663713,
+        "stable_growth_diagnostic_multiple": 7.6703344520498975,
+        "compression_5pct_target": 194.0133338952513,
+        "joint_stress_target": 169.23510196862156,
+        "conditional_entry_ceiling": 177.38238546693768
+      },
+      "status": "relative_valuation_diagnostic",
+      "validation": "Exact M25 DCF and PE and original five-year benchmarks reproduced in Node; independent Python reproduced 9M and LTM peer arithmetic; browser executable unavailable. Economic validation incomplete.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "not_applicable_scoped": [
+          "16"
+        ]
+      },
+      "sources": [
+        "ODFL_Part_C_Valuation.xlsx#Peers,Inputs,Risks",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/growthvaluedrivers.htm"
+      ],
+      "limitation": "Historical peer EBIT/EBITDA proxies for unavailable forward peer EBIT; XPO consolidated European operations; metric/lease comparability and estimate vintage unverified. Common growth/risk/return assumption not established. Narrow relative hurdle buffer; DCF unchanged. No rating adoption.",
+      "artifact": "26_ODFL_Valuation_Premium.html",
+      "sha256": "1452ac23f9f82d9da33de50d694d4b22e05119808967cac817e83b428aae8e7f"
     }
   ],
   "unresolved": [
@@ -661,11 +769,12 @@
     "Reconcile P/E vs DCF gap economically; do not lower WACC to force agreement.",
     "Establish any revised minimum rating and execution thresholds independently before adoption.",
     "Regional weights sum $44.1bn versus disclosed $45.9bn sample; only growth proxy transferred to $52bn inferred market denominator.",
-    "M25 DCF and trading targets diverge further; validate structural growth, duration, cash-flow economics and market multiple before adopting rating. No duplicate storage of HTML."
+    "M25 DCF and trading targets diverge further; validate structural growth, duration, cash-flow economics and market multiple before adopting rating. No duplicate storage of HTML.",
+    "M26: obtain consistent forward EBIT/EBITDA and comparable peer cash-flow forecasts; establish economic justification of market multiple, not simply relative pricing. Browser interaction test not completed."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "Prior entries preserved; M25 re-executed Module24 and original DCF benchmarks. New primary sources in M25; source file IDs are not persistent external links.",
+    "validation": "M26 inherits exact M25 engine and independently checks peer arithmetic; earlier entries preserved.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
