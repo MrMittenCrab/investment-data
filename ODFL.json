@@ -1,0 +1,673 @@
+{
+  "ticker": "ODFL",
+  "issuer": "Old Dominion Freight Line",
+  "schema": 1,
+  "as_of": "2026-11-30",
+  "target_date": "2027-11-30",
+  "currency": "USD",
+  "units": "prices and EPS per share; rates with _pct are percentage points; monetary model inputs in USD millions unless specified",
+  "principal": {
+    "operating": "23",
+    "valuation": "25",
+    "status": "candidate_not_adopted",
+    "reference_price": 175.89,
+    "buy_hurdle_price_return_pct": 15,
+    "buy_hurdle_price": 202.2735,
+    "rating": null,
+    "preferred_rating": "BUY",
+    "preferred_execution": "accumulate on weakness",
+    "decision_note": "Preferred BUY with restrained execution not substantiated by combined evidence. No new directional or execution hurdle adopted. 15% price hurdle preserved."
+  },
+  "inputs": {
+    "wacc_pct": 9.912344631253651,
+    "tax_pct": 24.8,
+    "shares_m": 206.039886,
+    "net_cash_m": 446.226,
+    "revenue_2026e_m": 5982.8164,
+    "fuel_revenue_share_pct": 19.45,
+    "ebit_margin_2026e_pct": 27.5,
+    "ebit_ceiling_pct": 30,
+    "incremental_ebit_pct": 45,
+    "shipment_growth_2027_28_pct": 5.8714885250006565,
+    "yield_growth_2027_28_pct": 4.856519664644532,
+    "capex_to_revenue_2027_31_pct": [
+      9,
+      10,
+      11,
+      11,
+      11
+    ],
+    "da_to_revenue_pct": 6.1,
+    "nwc_to_revenue_pct": 2.5,
+    "industry_growth_pct": 3.9,
+    "market_2025_m": 52000,
+    "core_share_2046_pct": 17.141849174140486,
+    "final_share_pct": 19.281651665518297,
+    "conversion_pct": 0,
+    "core_margin_pct": 29.4,
+    "capital_k": 0.7520728342366282,
+    "fade_years": 12,
+    "terminal_growth_pct": 3,
+    "terminal_iroic_pct": 20,
+    "eps_consensus_2027": 6.78,
+    "eps_consensus_2028": 7.59,
+    "exit_pe": 25.942477876106192,
+    "relative_share_growth_pct": 1.8261846222950684,
+    "core_share_2031_pct": 13.066690382047232,
+    "peer_ev_ebitda": 12.041413681697232,
+    "peer_premium_pct": 25,
+    "observed_peer_premium_pct": 29.202955632022487,
+    "annual_repurchase_budget_m": 534.1333333333333,
+    "repurchase_price_usd": 193.6948748510131,
+    "share_issuance_m": 0.12,
+    "dilution_proxy_m": 1.037,
+    "remaining_2026_fcff_m": 80.79206584
+  },
+  "principal_mechanisms": {
+    "near_term": "ex-fuel revenue grows by shipment and ex-fuel yield factors; fuel grows with shipments; EBIT=min(30%*revenue,prior EBIT+45%*delta ex-fuel revenue); FCFF=NOPAT-capex+D&A-delta NWC",
+    "extension": "2032–46 core market CAGR; anchor 2031 share=0.99*2031 revenue/(52bn*(1+industry CAGR)^6); share grows at recent fixed-weight regional relative CAGR for 15 years; during 12-year fade, log-share increments fall linearly (sum 6.5 full years); capex-D&A+delta NWC = k*delta core revenue, k fades to terminal-compatible rate; no additional conversion; margin interpolation begins at actual modeled 2031 EBIT margin.",
+    "terminal": "TV=NOPAT_last*(1+g)*(1-g/terminal_iROIC)/(WACC-g)",
+    "equity": "Discount annual FCFF and terminal value; roll to target date and adjust projected cash and shares for dividends and repurchases; EPS uses average diluted shares proxy; trading target=FY28 EPS*exit PE",
+    "relative": "P/E=FY28 NOPAT / weighted average diluted shares * dated forward multiple; peer EV/EBITDA=(FY28 EBITDA * XPO/Saia mean FY27 multiple * (1+premium)+target net cash)/target shares; no averaging or conflation with intrinsic value."
+  },
+  "missing": {
+    "modules": "Original executable modules 01–16 unavailable; 01–07 reconstructed only from workbook extracted schedules; 08–13 unlocated; 14–16 indirect findings recorded.",
+    "workbook": "ODFL_Part_C_Valuation.xlsx extracted numerical schedules recovered, raw formulas unavailable",
+    "artifact_access": "HTML snapshots 17–25 identified by filename and hash; executable artifacts are delivered separately and not stored in GitHub; access must be re-established before calculation changes."
+  },
+  "modules": [
+    {
+      "id": "01",
+      "title": "Market and consensus inputs",
+      "parents": [],
+      "method": "Dated historical price and analyst estimates",
+      "inputs": {
+        "price": 175.89,
+        "eps_2027": 6.78,
+        "eps_2028": 7.59
+      },
+      "outputs": {
+        "target_consensus": 212.13
+      },
+      "status": "recovered_workbook_evidence",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "Inputs; Summary; Sources S01,S07",
+      "limitation": "Consensus dated 20 Nov 2026 proxy, point-in-time vintage unverified."
+    },
+    {
+      "id": "02",
+      "title": "WACC and beta",
+      "parents": [],
+      "method": "CAPM; five-year monthly OLS; market capital weights",
+      "inputs": {
+        "risk_free_pct": 4.93,
+        "erp_pct": 4.41,
+        "beta": 1.1305456677680292
+      },
+      "outputs": {
+        "wacc_pct": 9.912344631253651
+      },
+      "status": "adopted_as_provisional_input",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "Beta; WACC",
+      "limitation": "Market price return vintages and corporate actions not independently verified."
+    },
+    {
+      "id": "03",
+      "title": "Economy–industry–company analysis",
+      "parents": [],
+      "method": "Macro/freight indicators and operating forecast anchors",
+      "inputs": {
+        "revenue_2026e_m": 5982.8164,
+        "ebit_margin_pct": 27.5,
+        "fuel_share_pct": 19.45
+      },
+      "outputs": {},
+      "status": "recovered_workbook_evidence",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "EIC; Inputs",
+      "limitation": "Original causal/lead-lag evidence and executable unavailable; forecast anchor retained."
+    },
+    {
+      "id": "04",
+      "title": "Peer valuation",
+      "parents": [],
+      "method": "Primary peers XPO and Saia; mean FY27 EV/EBITDA; ODFL premium",
+      "inputs": {
+        "peer_ev_ebitda": 12.041413681697232,
+        "observed_premium_pct": 29.202955632022487,
+        "illustrative_justified_premium_pct": 36.82912742934412
+      },
+      "outputs": {
+        "odfl_fy27_ev_ebitda": 15.557862376631542
+      },
+      "status": "restored_diagnostic",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "Peers; Risks",
+      "limitation": "Estimate vintage and lease/metric definitions unverified; premium mechanism not fully recovered."
+    },
+    {
+      "id": "05",
+      "title": "Five-year FCFF valuation",
+      "parents": [],
+      "method": "Ex-fuel revenue-driven incremental EBIT, capex, D&A, NWC; Gordon terminal with reinvestment",
+      "inputs": {
+        "terminal_growth_pct": 3,
+        "terminal_iroic_pct": 20
+      },
+      "outputs": {
+        "neutral_spot": 86.33549275660634,
+        "supportive_spot": 98.98154645966163,
+        "stretch_spot": 102.0729733965137
+      },
+      "status": "adopted_mechanism",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "Drivers; Neutral; Supportive; Stretch",
+      "limitation": "Original raw workbook formulas unavailable; all three outputs reproduced by executable engines."
+    },
+    {
+      "id": "06",
+      "title": "Risk and payoff",
+      "parents": [],
+      "method": "Scenario and payoff thresholds; EV/EBITDA premium diagnostic",
+      "inputs": {
+        "peer_premium_pct": 25
+      },
+      "outputs": {
+        "weighted_price_illustrative": 166.85485522201924,
+        "supportive_ev_ebitda_target": 185.23005875959717
+      },
+      "status": "recovered_workbook_evidence",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "Risks",
+      "limitation": "Illustrative probabilities not calibrated; do not adopt weighted value."
+    },
+    {
+      "id": "07",
+      "title": "Historical valuation and decision criteria",
+      "parents": [],
+      "method": "FY27 forward P/E; 42 quarterly observations; 12-month price hurdle",
+      "inputs": {
+        "pe": 25.942477876106192,
+        "buy_hurdle_pct": 15
+      },
+      "outputs": {
+        "historic_median_pe": 26.785,
+        "buy_price": 202.2735
+      },
+      "status": "adopted_as_provisional_input",
+      "validation": "extracted_workbook_values_not_raw_formula_source",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "source": "History; Inputs; Summary",
+      "limitation": "Forward earnings vintages unverified. Hurdle is analyst-selected; not assignment requirement."
+    },
+    {
+      "id": "08",
+      "title": null,
+      "status": "unrecovered",
+      "validation": "unverified",
+      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+    },
+    {
+      "id": "09",
+      "title": null,
+      "status": "unrecovered",
+      "validation": "unverified",
+      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+    },
+    {
+      "id": "10",
+      "title": null,
+      "status": "unrecovered",
+      "validation": "unverified",
+      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+    },
+    {
+      "id": "11",
+      "title": null,
+      "status": "unrecovered",
+      "validation": "unverified",
+      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+    },
+    {
+      "id": "12",
+      "title": null,
+      "status": "unrecovered",
+      "validation": "unverified",
+      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+    },
+    {
+      "id": "13",
+      "title": null,
+      "status": "unrecovered",
+      "validation": "unverified",
+      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+    },
+    {
+      "id": "14",
+      "title": "Customer economics and share of wallet",
+      "parents": [],
+      "method": "Share-of-wallet hypothesis recorded in earlier discussion; not independently reproduced",
+      "status": "unrecovered",
+      "validation": "unverified",
+      "artifact": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
+      "limitation": "Exact source and estimates unavailable; not added independently to market share."
+    },
+    {
+      "id": "15",
+      "title": "Competitive advantage duration",
+      "parents": [
+        "14"
+      ],
+      "method": "Competitive fade, recovered through M19",
+      "inputs": {
+        "fade_years": 12,
+        "final_share_pct": 23.57
+      },
+      "status": "partially_inherited",
+      "validation": "indirect_not_reproduced",
+      "artifact": "15_ODFL_Competitive_Advantage_Duration.html",
+      "limitation": "Original fade algorithm not recovered; M19 interpolation provisional; M25 derives endpoints from regional proxy."
+    },
+    {
+      "id": "16",
+      "title": "Addressable market and mode substitution",
+      "parents": [
+        "15"
+      ],
+      "method": "Core share plus conversion; M17 reports anchors",
+      "inputs": {
+        "core_growth_pct": 5.5,
+        "truckload_growth_pct": 4,
+        "conversion_pct": 4.62,
+        "capture_pct": 20
+      },
+      "outputs": {
+        "anchor_prices": [
+          174.89,
+          186.12,
+          202.27
+        ]
+      },
+      "status": "diagnostic_only",
+      "validation": "indirect_not_reproduced",
+      "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
+      "limitation": "Exact original formulas, adoption profile and valuation horizon unverified; extra conversion excluded from principal candidate."
+    },
+    {
+      "id": "17",
+      "parents": [
+        "16"
+      ],
+      "title": "Joint economic validation and reverse valuation",
+      "method": "Linear share/conversion/capture response surface from M16 anchors",
+      "inputs": {
+        "share_pct": [
+          18,
+          20,
+          20
+        ],
+        "conversion_pct": [
+          0,
+          0,
+          4.62
+        ],
+        "capture_pct": 20
+      },
+      "outputs": {
+        "anchor_price_usd": [
+          174.89,
+          186.12,
+          202.27
+        ]
+      },
+      "status": "diagnostic",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "M16 exact code and valuation horizon unverified; not a full DCF.",
+      "artifact": "17_ODFL_Joint_Economic_Validation_and_Reverse_Valuation.html",
+      "sha256": "a466c12ceabaf246bee0acb73b3294c941a3e09d5a66baee4ad93810de8bae9a"
+    },
+    {
+      "id": "18",
+      "parents": [
+        "17"
+      ],
+      "title": "Integrated economic forecast",
+      "method": "Capacity/utilization reinvestment; inferred near-term PV",
+      "inputs": {},
+      "outputs": {
+        "favorable_spot_dcf_usd": 148.32,
+        "stretch_spot_dcf_usd": 152.26
+      },
+      "status": "superseded",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "Standalone reconstruction not reconciled to workbook.",
+      "artifact": "18_ODFL_Integrated_Economic_Forecast.html",
+      "sha256": "9f46b527cf95d201e5ab1dd8c23abdebced1447b1a3cc97bd8ea43bc6e5e8a71"
+    },
+    {
+      "id": "19",
+      "parents": [
+        "17"
+      ],
+      "title": "Reconciled BUY advocacy",
+      "method": "Reproduced original five-year schedules; market-share and conversion extension; ROIC reinvestment; fade and DCF roll-forward",
+      "inputs": {
+        "core_growth_pct": 5.5,
+        "core_share_2046_pct": 20,
+        "conversion_pct": 4.62,
+        "capture_pct": 20,
+        "margin_pct": 32.01,
+        "core_iroic_pct": 30,
+        "fade_years": 12,
+        "final_share_pct": 23.57
+      },
+      "outputs": {
+        "dcf_target_usd": 207.92,
+        "conservative_dcf_target_usd": 202.56,
+        "pe_target_usd": 204.72
+      },
+      "status": "partially_adopted",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "Five-year engine and extension inherited; raw workbook formulas and M15–16 unavailable; parameters revised.",
+      "artifact": "19_ODFL_Reconciled_BUY_Advocacy.html",
+      "sha256": "1b2ee1b52ace9f6f530d5359b9d55c12e9803e35c832bccdd12d967c247fb2b0"
+    },
+    {
+      "id": "20",
+      "parents": [
+        "19"
+      ],
+      "title": "Network economics and capital allocation",
+      "method": "k=(cumulative capex-D&A+change NWC)/change revenue; reinvestment=k*change revenue; share-count and net-cash bridge",
+      "inputs": {
+        "core_margin_pct": 29.4,
+        "expansion_k": 0.4856027295298186,
+        "normalized_k": 0.7520728342366282
+      },
+      "outputs": {
+        "dcf_target_usd": 196.55,
+        "pe_target_usd": 207.52
+      },
+      "status": "partially_adopted",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "Historical k is a proxy; financing/share timing approximate; expansion k used later.",
+      "artifact": "20_ODFL_Network_Economics_and_Capital_Allocation.html",
+      "sha256": "5be268b21673db60979e9d80ffefc8f6f4ac2d9fd0a017f98022fd7589decfe5"
+    },
+    {
+      "id": "21",
+      "parents": [
+        "20"
+      ],
+      "title": "Joint economic feasibility",
+      "method": "Fleet and real-estate capacity; stock intensity diagnostic; industry growth and joint sensitivity",
+      "inputs": {
+        "industry_growth_pct": 5,
+        "historical_lower_growth_pct": 3.9,
+        "peak_stock_k": 0.614,
+        "normalized_stock_k": 0.724
+      },
+      "outputs": {
+        "dcf_target_5pct_with_conversion_usd": 195.15,
+        "dcf_target_5pct_no_conversion_usd": 180.39,
+        "dcf_target_3_9pct_no_conversion_usd": 149.29
+      },
+      "status": "partially_adopted",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "Industry benchmarks differ; conversion may double count; favorable growth/k retained conditionally.",
+      "artifact": "21_ODFL_Joint_Economic_Feasibility.html",
+      "sha256": "845152d416e6bb72e7fd3073101c585fbfbad0077ef0115b0c1263ebf848a0a2"
+    },
+    {
+      "id": "22",
+      "parents": [
+        "21"
+      ],
+      "title": "Accumulation thesis",
+      "method": "Recovery fraction maps historical lost shipments to CAGR; removes incremental truckload conversion",
+      "inputs": {
+        "recovery_fraction_pct": 75,
+        "conversion_pct": 0
+      },
+      "outputs": {
+        "pe_target_usd": 199.27,
+        "dcf_target_usd": 178.03
+      },
+      "status": "partially_adopted",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "Recovery fraction unestimated; replaced in M23. No conversion retained.",
+      "artifact": "22_ODFL_Accumulation_Thesis.html",
+      "sha256": "8189ef04a0b1730d5ffe1d0e28520d84df8fb2e75684f7fee05e02b533459365"
+    },
+    {
+      "id": "23",
+      "parents": [
+        "22"
+      ],
+      "title": "Cyclical recovery and multiple persistence",
+      "method": "Median two-year shipment growth after contractions; median 2017–25 ex-fuel yield growth; historical paired P/E; fixed exit multiple",
+      "inputs": {
+        "shipment_growth_pct": 5.87,
+        "yield_growth_pct": 4.86,
+        "incremental_ebit_pct": 45,
+        "exit_pe": 25.942477876106192
+      },
+      "outputs": {
+        "eps_2028_usd": 7.951778,
+        "pe_target_usd": 206.29,
+        "dcf_target_usd": 179.87
+      },
+      "status": "principal_operating_candidate",
+      "validation": "recorded_not_reexecuted",
+      "limitation": "Small overlapping samples; forward P/E vintages unverified; favorable long-run growth and k.",
+      "artifact": "23_ODFL_Cyclical_Recovery_and_Multiple_Persistence.html",
+      "sha256": "0228d61b560e507e63025d9697d098b4b13487d611c12b3e72c8c22d0018fc5e"
+    },
+    {
+      "id": "24",
+      "parents": [
+        "23"
+      ],
+      "title": "Valuation reconciliation",
+      "method": "Same cash-flow forecast repriced at alternative WACC; implied P/E; beta regression and peer diagnostics; reverse valuation",
+      "inputs": {
+        "wacc_pct": 9.912344631253651,
+        "terminal_growth_pct": 3,
+        "terminal_iroic_pct": 20
+      },
+      "outputs": {
+        "pe_target_usd": 206.29,
+        "dcf_target_usd": 179.87,
+        "dcf_implied_pe": 22.62,
+        "buy_wacc_pct": 9.33,
+        "pe_match_wacc_pct": 9.24
+      },
+      "status": "principal_valuation_candidate",
+      "validation": "reproduced_by_M25_engine: target DCF 179.874925467362 and PE 206.28882611906084",
+      "limitation": "WACC retained; discrepancy economically unresolved; no validated BUY.",
+      "artifact": "24_ODFL_Valuation_Reconciliation.html",
+      "sha256": "8313f2a2b0001699306162c63d8d4d8fa1c396fe9aad6c00082a529212664a68"
+    },
+    {
+      "id": "25",
+      "title": "Consolidated valuation: regional market-share calibration",
+      "parents": [
+        "02",
+        "04",
+        "05",
+        "07",
+        "15",
+        "20",
+        "21",
+        "23",
+        "24"
+      ],
+      "method": "Reproduce M24 engine and original five-year DCFs; estimate regional relative share growth with fixed 2025 market weights; replace endpoints; hold 2031 revenue anchor; use 3.9% US growth and normalized k; restore peer EV/EBITDA; correct margin anchor in stressed cases.",
+      "inputs": {
+        "regional_rows": [
+          [
+            "PNW",
+            1.4,
+            6.9,
+            11.1,
+            12.8,
+            14.9
+          ],
+          [
+            "West",
+            6.5,
+            7.3,
+            9.8,
+            11.3,
+            13.4
+          ],
+          [
+            "South Central",
+            5.9,
+            6.2,
+            9.4,
+            10.6,
+            11.4
+          ],
+          [
+            "Midwest",
+            14,
+            5.6,
+            9,
+            11.2,
+            12.1
+          ],
+          [
+            "Northeast",
+            6.1,
+            6.4,
+            9.3,
+            10.7,
+            11.9
+          ],
+          [
+            "South",
+            10.2,
+            7.9,
+            10.8,
+            11.1,
+            11.6
+          ]
+        ],
+        "regional_columns": [
+          "region",
+          "2025_size_bn",
+          "2010_share_pct",
+          "2015_share_pct",
+          "2020_share_pct",
+          "2025_share_pct"
+        ],
+        "fixed_weight_sum_bn": 44.1,
+        "disclosed_database_bn": 45.9,
+        "industry_growth_pct": 3.9,
+        "k": 0.7520728342366282,
+        "share_rate_pct": 1.8261846222950684,
+        "peer_premium_pct": 25
+      },
+      "outputs": {
+        "weighted_shares_pct": [
+          6.614739229024943,
+          9.695918367346941,
+          11.09297052154195,
+          12.143537414965987
+        ],
+        "historical_relative_growth_pct": [
+          7.948160107005986,
+          2.728697496180832,
+          1.8261846222950684
+        ],
+        "rolling_holdout_share_pct": [
+          14.212326401885022,
+          12.691319205636987
+        ],
+        "bridge_dcf_usd": [
+          179.874925467362,
+          156.8510525362514,
+          142.13440710688621,
+          136.471237564561
+        ],
+        "spot_dcf": 126.11325814978471,
+        "dcf_target": 136.471237564561,
+        "pe_target": 206.28882611906084,
+        "peer_target": 195.99544509806321,
+        "observed_premium_peer_target": 202.43551261973724,
+        "eps_2028": 7.951778049276438,
+        "ebitda_2028_m": 2591.0930969565798,
+        "dcf_implied_pe": 17.16235497505857,
+        "required_share_growth_favorable_pct": 4.263487869268767,
+        "required_share_growth_candidate_pct": 5.927474193170357,
+        "dcf_entry_ceiling": 118.67064136048783,
+        "all_contraction_exit_count": 13,
+        "all_contraction_exit_median_pe": 29.15,
+        "all_contraction_exit_p25_pe": 24.04,
+        "conditional_recovery_count": 8,
+        "conditional_recovery_median_pe": 28.945,
+        "joint_stress_dcf": 123.08373251206254,
+        "joint_stress_pe": 166.2562069094958
+      },
+      "sources": [
+        "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+        "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+        "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+        "ODFL_Part_C_Valuation.xlsx#Peers,History,Risks,Inputs"
+      ],
+      "status": "principal_valuation_candidate",
+      "validation": "JavaScript reproduced original and M24; independent Python reproduced 7 principal values; browser default/edit/invalid/reset and 32 annual rows passed; economic validation incomplete",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "03",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "not_applicable_scoped": [
+          "16"
+        ]
+      },
+      "limitation": "2025 region weights are proxy; database scope differs; no statistically calibrated recovery or share law; 52bn base inferred; 12-year fade, 29.4% long-run margin, normalized k, forward multiples and timing proxies remain provisional. No unconditional BUY.",
+      "artifact": "25_ODFL_Consolidated_Valuation.html",
+      "sha256": "c8039fcc9fe62fad714fbe44c54ddd53bcbbc47ff543fcf5f32d090ec49f0ec5"
+    }
+  ],
+  "unresolved": [
+    "Recover original raw workbook and modules 01–16, including precise M16 valuation horizon and fade implementation.",
+    "Verify dated consensus and forward P/E vintages; validate recovery magnitude and sustainable growth, share and capital efficiency.",
+    "Reconcile P/E vs DCF gap economically; do not lower WACC to force agreement.",
+    "Establish any revised minimum rating and execution thresholds independently before adoption.",
+    "Regional weights sum $44.1bn versus disclosed $45.9bn sample; only growth proxy transferred to $52bn inferred market denominator.",
+    "M25 DCF and trading targets diverge further; validate structural growth, duration, cash-flow economics and market multiple before adopting rating. No duplicate storage of HTML."
+  ],
+  "provenance": {
+    "register": "ODFL_Model_Register.md and local module HTML snapshots",
+    "validation": "Prior entries preserved; M25 re-executed Module24 and original DCF benchmarks. New primary sources in M25; source file IDs are not persistent external links.",
+    "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
+    "repository": "https://github.com/MrMittenCrab/model-data",
+    "update": "2026-12-10"
+  }
+}
