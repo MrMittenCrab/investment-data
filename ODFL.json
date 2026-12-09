@@ -16,8 +16,9 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25 operating and intrinsic candidate unchanged; M26 peer-specific relative pricing diagnostic supersedes arbitrary 25% premium in that diagnostic only. No unconditional BUY; 15% price hurdle unchanged.",
-    "relative": "26"
+    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged; M27 controlled peer DCF comparison is diagnostic only. No unconditional BUY adopted.",
+    "relative": "26",
+    "peer_intrinsic_diagnostic": "27"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -72,7 +73,7 @@
     "relative": "P/E=FY28 NOPAT / weighted average diluted shares * dated forward multiple; M26 relative EV/EBITDA = mean(peer FY27 EV/EBITDA / peer historical EBIT/EBITDA * ODFL FY28 forecast EBIT/EBITDA), multiplied by peer-multiple retention factor; equity target=(EV+target cash)/target shares. Growth, risk and incremental return differences not independently established. Stable-growth cash-conversion formula is separate diagnostic, not additive."
   },
   "missing": {
-    "modules": "Original executable modules 01–16 unavailable; 01–07 reconstructed only from workbook extracted schedules; 08–13 unlocated; 14–16 indirect findings recorded.",
+    "modules": "All numbered identities 01–16 recorded; 01–07 workbook schedules and source references recovered; 08–16 original model bytes and exact calculation dependencies remain unavailable. 04 two revision filenames registered. No claim of complete historical artifact recovery.",
     "workbook": "ODFL_Part_C_Valuation.xlsx extracted numerical schedules recovered, raw formulas unavailable",
     "artifact_access": "HTML snapshots 17–25 identified by filename and hash; executable artifacts are delivered separately and not stored in GitHub; access must be re-established before calculation changes."
   },
@@ -94,7 +95,16 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "Inputs; Summary; Sources S01,S07",
-      "limitation": "Consensus dated 20 Nov 2026 proxy, point-in-time vintage unverified."
+      "limitation": "Consensus dated 20 Nov 2026 proxy, point-in-time vintage unverified.",
+      "historical_artifacts": [
+        {
+          "id": "01:original",
+          "name": "01_Market_Data_and_Consensus.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "02",
@@ -113,7 +123,16 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "Beta; WACC",
-      "limitation": "Market price return vintages and corporate actions not independently verified."
+      "limitation": "Market price return vintages and corporate actions not independently verified.",
+      "historical_artifacts": [
+        {
+          "id": "02:original",
+          "name": "02_WACC_Calculation.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Original workbook Sources worksheet; prior discussion"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "03",
@@ -130,7 +149,16 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "EIC; Inputs",
-      "limitation": "Original causal/lead-lag evidence and executable unavailable; forecast anchor retained."
+      "limitation": "Original causal/lead-lag evidence and executable unavailable; forecast anchor retained.",
+      "historical_artifacts": [
+        {
+          "id": "03:original",
+          "name": "03_EIC_Analysis.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Original workbook Sources worksheet; prior discussion"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "04",
@@ -149,7 +177,30 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "Peers; Risks",
-      "limitation": "Estimate vintage and lease/metric definitions unverified; premium mechanism not fully recovered."
+      "limitation": "Estimate vintage and lease/metric definitions unverified; premium mechanism not fully recovered.",
+      "historical_artifacts": [
+        {
+          "id": "04:original",
+          "name": "04_Relative_Valuation.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        },
+        {
+          "id": "04:r1",
+          "name": "04_Relative_Valuation_Second_Level.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Prior Part C conversation",
+          "method": "Second-level valuation revision; recorded title only"
+        },
+        {
+          "id": "04:r2",
+          "name": "04_Relative_Valuation_Second_Level_Updated.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Prior Part C conversation",
+          "method": "Updated second-level valuation revision; recorded title only"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "05",
@@ -169,7 +220,16 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "Drivers; Neutral; Supportive; Stretch",
-      "limitation": "Original raw workbook formulas unavailable; all three outputs reproduced by executable engines."
+      "limitation": "Original raw workbook formulas unavailable; all three outputs reproduced by executable engines.",
+      "historical_artifacts": [
+        {
+          "id": "05:original",
+          "name": "05_DCF_Valuation.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Original workbook Sources worksheet; prior discussion"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "06",
@@ -187,7 +247,16 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "Risks",
-      "limitation": "Illustrative probabilities not calibrated; do not adopt weighted value."
+      "limitation": "Illustrative probabilities not calibrated; do not adopt weighted value.",
+      "historical_artifacts": [
+        {
+          "id": "06:original",
+          "name": "06_Investment_Risk_and_Sensitivity.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Original workbook Sources worksheet; prior discussion"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "07",
@@ -206,49 +275,194 @@
       "validation": "extracted_workbook_values_not_raw_formula_source",
       "artifact": "ODFL_Part_C_Valuation.xlsx",
       "source": "History; Inputs; Summary",
-      "limitation": "Forward earnings vintages unverified. Hurdle is analyst-selected; not assignment requirement."
+      "limitation": "Forward earnings vintages unverified. Hurdle is analyst-selected; not assignment requirement.",
+      "historical_artifacts": [
+        {
+          "id": "07:original",
+          "name": "07_Target_Price_and_Conclusion.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Original workbook Sources worksheet; prior discussion"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "08",
-      "title": null,
-      "status": "unrecovered",
-      "validation": "unverified",
-      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      "title": "Long-duration thesis",
+      "status": "recorded_history_not_executable",
+      "validation": "prior_conversation_record_not_reexecuted",
+      "limitation": "Exact filename and subject recovered from Module 10's reference to Module 08; original executable and quantitative outputs unavailable.",
+      "historical_artifacts": [
+        {
+          "id": "08:original",
+          "name": "08_Long_Duration_Thesis.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "prior_recovery_status": {
+        "status": "unrecovered",
+        "validation": "unverified",
+        "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      },
+      "parents": [
+        "05",
+        "07"
+      ],
+      "method": "Long-duration competitive advantage analysis",
+      "artifact": "08_Long_Duration_Thesis.html"
     },
     {
       "id": "09",
-      "title": null,
-      "status": "unrecovered",
-      "validation": "unverified",
-      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      "title": "Model validation and investment decision",
+      "status": "recorded_history_not_executable",
+      "validation": "prior_conversation_record_not_reexecuted",
+      "limitation": "Recorded range conditional on growth/WACC; original valuation horizon, formula and individual parameter mapping not verified.",
+      "historical_artifacts": [
+        {
+          "id": "09:original",
+          "name": "09_ODFL_Model_Validation_and_Decision.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "prior_recovery_status": {
+        "status": "unrecovered",
+        "validation": "unverified",
+        "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      },
+      "parents": [
+        "08"
+      ],
+      "method": "Validate reinvestment timing, terminal growth and repurchases",
+      "outputs": {
+        "recorded_favorable_dcf_targets_usd": [
+          153.02,
+          206.49
+        ]
+      },
+      "artifact": "09_ODFL_Model_Validation_and_Decision.html"
     },
     {
       "id": "10",
-      "title": null,
-      "status": "unrecovered",
-      "validation": "unverified",
-      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      "title": "LTL-specific bottom-up beta",
+      "status": "recorded_history_not_executable",
+      "validation": "prior_conversation_record_not_reexecuted",
+      "limitation": "Original peer estimates and regression unavailable; conclusion recorded, not newly reproduced.",
+      "historical_artifacts": [
+        {
+          "id": "10:original",
+          "name": "10_ODFL_LTL_Bottom_Up_Beta.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "prior_recovery_status": {
+        "status": "unrecovered",
+        "validation": "unverified",
+        "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      },
+      "parents": [
+        "02",
+        "09"
+      ],
+      "method": "Peer bottom-up beta; test lower WACC",
+      "outputs": {
+        "retained_wacc_pct": 9.91
+      },
+      "artifact": "10_ODFL_LTL_Bottom_Up_Beta.html"
     },
     {
       "id": "11",
-      "title": null,
-      "status": "unrecovered",
-      "validation": "unverified",
-      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      "title": "Industry consolidation",
+      "status": "recorded_history_not_executable",
+      "validation": "prior_conversation_record_not_reexecuted",
+      "limitation": "Original HTML not recovered; no quantified incremental effect asserted.",
+      "historical_artifacts": [
+        {
+          "id": "11:original",
+          "name": "11_ODFL_Industry_Consolidation.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "prior_recovery_status": {
+        "status": "unrecovered",
+        "validation": "unverified",
+        "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      },
+      "parents": [
+        "10"
+      ],
+      "method": "Consolidation as a potential driver of market-share capture",
+      "outputs": {
+        "finding": "Plausible BUY-supportive mechanism; financial magnitude insufficiently substantiated."
+      },
+      "artifact": "11_ODFL_Industry_Consolidation.html"
     },
     {
       "id": "12",
-      "title": null,
-      "status": "unrecovered",
-      "validation": "unverified",
-      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      "title": "Terminal scarcity and capital efficiency",
+      "status": "recorded_history_not_executable",
+      "validation": "prior_conversation_record_not_reexecuted",
+      "limitation": "Original HTML identity recovered; exact equations and outputs not available.",
+      "historical_artifacts": [
+        {
+          "id": "12:original",
+          "name": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "prior_recovery_status": {
+        "status": "unrecovered",
+        "validation": "unverified",
+        "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      },
+      "parents": [
+        "11"
+      ],
+      "method": "Terminal infrastructure scarcity and capital-efficiency investigation",
+      "artifact": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html"
     },
     {
       "id": "13",
-      "title": null,
-      "status": "unrecovered",
-      "validation": "unverified",
-      "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      "title": "Comparative unit economics and sustainable operating margins",
+      "status": "recorded_history_not_executable",
+      "validation": "prior_conversation_record_not_reexecuted",
+      "limitation": "Prior-chat reported unit-revenue and EBIT definitions and valuation horizon not recovered; do not reconcile or adopt these unit values without original evidence.",
+      "historical_artifacts": [
+        {
+          "id": "13:original",
+          "name": "13_ODFL_Comparative_Unit_Economics.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "prior_recovery_status": {
+        "status": "unrecovered",
+        "validation": "unverified",
+        "limitation": "Original module not identified from available source artifacts; no mechanism or output asserted."
+      },
+      "parents": [
+        "12"
+      ],
+      "method": "Unit revenue/cost growth spread and long-term margin/return sensitivity",
+      "outputs": {
+        "recorded_2025_margin_pct": 24.76,
+        "recorded_unit_revenue_usd": 419.74,
+        "recorded_unit_ebit_usd": 122.93,
+        "recorded_2020_25_unit_growth_spread_pp": 0.6,
+        "recorded_dcf_35pct_margin_40pct_terminal_iroic": 196.54,
+        "recorded_joint_stretch_dcf": 203.08
+      },
+      "artifact": "13_ODFL_Comparative_Unit_Economics.html"
     },
     {
       "id": "14",
@@ -258,7 +472,25 @@
       "status": "unrecovered",
       "validation": "unverified",
       "artifact": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
-      "limitation": "Exact source and estimates unavailable; not added independently to market share."
+      "limitation": "Exact source and estimates unavailable; not added independently to market share.",
+      "historical_artifacts": [
+        {
+          "id": "14:original",
+          "name": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "recorded_outputs": {
+        "moderate_dcf": 159.98,
+        "favorable_dcf": 171.27,
+        "high_penetration_dcf": 181.78,
+        "joint_stretch_dcf": 201.61,
+        "required_share_pct": 23.83
+      },
+      "recorded_parent": "13",
+      "recorded_output_note": "Earlier conversation records; exact horizon/parameters not recovered."
     },
     {
       "id": "15",
@@ -274,7 +506,20 @@
       "status": "partially_inherited",
       "validation": "indirect_not_reproduced",
       "artifact": "15_ODFL_Competitive_Advantage_Duration.html",
-      "limitation": "Original fade algorithm not recovered; M19 interpolation provisional; M25 derives endpoints from regional proxy."
+      "limitation": "Original fade algorithm not recovered; M19 interpolation provisional; M25 derives endpoints from regional proxy.",
+      "historical_artifacts": [
+        {
+          "id": "15:original",
+          "name": "15_ODFL_Competitive_Advantage_Duration.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered",
+      "recorded_outputs": {
+        "twelve_year_fade_dcf_target": 203.42
+      },
+      "recorded_output_note": "Prior conversation records; not newly reproduced."
     },
     {
       "id": "16",
@@ -299,7 +544,16 @@
       "status": "diagnostic_only",
       "validation": "indirect_not_reproduced",
       "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
-      "limitation": "Exact original formulas, adoption profile and valuation horizon unverified; extra conversion excluded from principal candidate."
+      "limitation": "Exact original formulas, adoption profile and valuation horizon unverified; extra conversion excluded from principal candidate.",
+      "historical_artifacts": [
+        {
+          "id": "16:original",
+          "name": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
+          "availability": "identity_recovered_bytes_unavailable",
+          "evidence": "Recorded prior project conversation and/or later module reference"
+        }
+      ],
+      "original_html_recovery": "not_recovered"
     },
     {
       "id": "17",
@@ -761,6 +1015,178 @@
       "limitation": "Historical peer EBIT/EBITDA proxies for unavailable forward peer EBIT; XPO consolidated European operations; metric/lease comparability and estimate vintage unverified. Common growth/risk/return assumption not established. Narrow relative hurdle buffer; DCF unchanged. No rating adoption.",
       "artifact": "26_ODFL_Valuation_Premium.html",
       "sha256": "1452ac23f9f82d9da33de50d694d4b22e05119808967cac817e83b428aae8e7f"
+    },
+    {
+      "id": "27",
+      "title": "Comparative intrinsic valuation",
+      "parents": [
+        "02",
+        "04",
+        "05",
+        "10",
+        "20",
+        "25",
+        "26"
+      ],
+      "method": "Matched multi-stage FCFF model at 2026-11-30; use firm-specific FY27 revenue/EBITDA estimates and 9M26 D&A/revenue EBIT proxy; alternative historical EBIT/EBITDA ratio; FY25 net PP&E/revenue+2.5% stock capital proxy; same M25 proportional growth path after FY27; common WACC/tax/terminal return, k fade, default no 2026 stub; compare EV to recorded market EV; reverse WACC and margin improvement separately.",
+      "inputs": {
+        "columns": [
+          "ticker",
+          "market_EV_m",
+          "netDebt_m",
+          "shares_m",
+          "9M26_revenue_m",
+          "9M26_EBIT_m",
+          "9M26_DA_m",
+          "FY27E_revenue_m",
+          "FY27E_EBITDA_m",
+          "FY25_revenue_m",
+          "FY25_netPPE_m",
+          "FY25_ROIC_pct"
+        ],
+        "rows": [
+          [
+            "ODFL",
+            35794.12954854,
+            -446.226,
+            206.039886,
+            4479.426,
+            1235.287,
+            274.437,
+            6510,
+            2300.71,
+            5496.389,
+            4504.204,
+            24.29
+          ],
+          [
+            "XPO",
+            24271.49,
+            2864,
+            117,
+            6823,
+            733,
+            398,
+            9660,
+            1756.22,
+            8157,
+            3664,
+            8.54
+          ],
+          [
+            "SAIA",
+            8699.03,
+            -102.521,
+            26.785,
+            2745.174,
+            314.309,
+            190.505,
+            3975.29,
+            847.65,
+            3234.286,
+            2844.351,
+            9.72
+          ]
+        ],
+        "common_wacc_pct": 9.912344631253651,
+        "tax_pct": 24.8,
+        "termg_pct": 3,
+        "termIROIC_pct": 20,
+        "nwc_pct": 2.5
+      },
+      "outputs": {
+        "ticker_order": [
+          "ODFL",
+          "XPO",
+          "SAIA"
+        ],
+        "controlled_EV_m": [
+          24047.23233923423,
+          14161.990803770568,
+          5492.238311134965
+        ],
+        "controlled_EV_to_market_EV": [
+          0.6718205650628845,
+          0.5834825469623236,
+          0.6313621531521291
+        ],
+        "controlled_EV_EBITDA": [
+          10.452091893039205,
+          8.063904752121356,
+          6.479370390060716
+        ],
+        "market_EV_EBITDA": [
+          15.55786237663156,
+          13.820301556752572,
+          10.262525806641893
+        ],
+        "starting_EBIT_margin": [
+          0.29214556569841615,
+          0.1234712006551947,
+          0.14383339693187625
+        ],
+        "capital_k": [
+          0.8444842104516256,
+          0.474184749295084,
+          0.9044370689543225
+        ],
+        "conditional_market_match_WACC": [
+          0.08023570129964741,
+          0.07533830610692233,
+          0.08007942067988238
+        ],
+        "conditional_market_match_margin_add": [
+          0.13300218620407178,
+          0.07713813160086766,
+          0.05945912760795406
+        ],
+        "relative_discount": 0.097260692538231,
+        "relative_discount_industry_only": 0.06878576376218215,
+        "relative_discount_alt_EBIT": 0.16855354005387824,
+        "relative_discount_margin_plus_2pp": -0.0011602893689577343,
+        "relative_discount_half_k": 0.009493140032288294,
+        "relative_discount_joint": -0.08220603784829805,
+        "exact_M25_EV_m": 25538.135332270213,
+        "exact_M25_target": 136.471237564561,
+        "exact_M26_peer_target": 203.98974328697832,
+        "exact_M25_PE_target": 206.28882611906084
+      },
+      "status": "controlled_peer_intrinsic_diagnostic",
+      "validation": "Node reproduced original DCF benchmarks and M25/M26; independent Python reconstructed M25 growth schedule and matched all 3 EVs; reverse roots asserted; Chromium default/edit/invalid/reset and 96 forecast rows passed. Historical inventory registered; original HTML 01–16 unavailable; economic validation incomplete.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "ODFL_Part_C_Valuation.xlsx#Peers,Inputs,Sources",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526067030/saia-20251231.htm",
+        "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119829/tm2628363d2_ex99-1.htm"
+      ],
+      "limitation": "Controlled common trajectory and common WACC/terminal ROIC not independent peer forecasts; XPO Europe/acquisitions/leases and provisional FY27 EBITDA definitions complicate comparability. Stock intensity not marginal capital coefficient. Shared miss does not establish sector overvaluation or DCF bias. Margin and capital sensitivities are not forecasts; no rating adopted.",
+      "artifact": "27_ODFL_Comparative_Intrinsic_Valuation.html",
+      "sha256": "79cb5e48da4a9f7516ee3c17938d00f40d7557f10e996158dddc45df22401b78"
     }
   ],
   "unresolved": [
@@ -770,13 +1196,75 @@
     "Establish any revised minimum rating and execution thresholds independently before adoption.",
     "Regional weights sum $44.1bn versus disclosed $45.9bn sample; only growth proxy transferred to $52bn inferred market denominator.",
     "M25 DCF and trading targets diverge further; validate structural growth, duration, cash-flow economics and market multiple before adopting rating. No duplicate storage of HTML.",
-    "M26: obtain consistent forward EBIT/EBITDA and comparable peer cash-flow forecasts; establish economic justification of market multiple, not simply relative pricing. Browser interaction test not completed."
+    "M26: obtain consistent forward EBIT/EBITDA and comparable peer cash-flow forecasts; establish economic justification of market multiple, not simply relative pricing. Browser interaction test not completed.",
+    "M27: recover full original HTML bytes for 01–16 and revision files; identifiers now recorded. Reconcile exact historical assumptions, output timing and conflicting unit economics; do not substitute inferred findings.",
+    "M27: use consistent forward GAAP/adjusted measures and independent peer-specific margin, capital and growth forecasts before treating controlled DCF differences as intrinsic mispricing; XPO segment scope and lease treatment require explicit validation."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M26 inherits exact M25 engine and independently checks peer arithmetic; earlier entries preserved.",
+    "validation": "M27 reproduced M25/M26 and original DCF benchmarks; independent Python and browser tests passed. Historical filenames from prior project conversations and original workbook Sources, not original bytes. Prior records preserved, recovery status amended.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
-  }
+  },
+  "historical_consolidations": [
+    {
+      "id": "C1",
+      "artifact": "ODFL_Part_C_Consolidated.html",
+      "status": "identity_recovered_bytes_unavailable",
+      "parents": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "note": "Consolidated HTML recorded in prior conversation; original workbook designated numerical authority.",
+      "recorded_outputs": {
+        "wacc_pct": 9.912345,
+        "neutral_dcf": 86.34,
+        "supportive_dcf": 98.98,
+        "neutral_target": 175.83,
+        "conditional_buy_target": 204.45
+      }
+    },
+    {
+      "id": "C2",
+      "artifact": "ODFL_Part_C_Valuation.xlsx",
+      "status": "extracted_schedules_recovered_raw_formulas_unavailable",
+      "parents": [
+        "C1"
+      ],
+      "note": "17 worksheets recovered via file extraction; benchmark valuations independently reproduced in later modules."
+    },
+    {
+      "id": "C3",
+      "artifact": "ODFL_Part_C_Valuation_Review.xlsx",
+      "status": "identity_recovered_bytes_unavailable",
+      "parents": [
+        "C2"
+      ],
+      "note": "Review workbook recorded in prior conversation; exact changes not verified."
+    },
+    {
+      "id": "A1",
+      "artifact": "ODFL_Research_Updated.zip",
+      "status": "identity_recovered_bytes_unavailable",
+      "note": "Recorded historical archive, not recovered."
+    },
+    {
+      "id": "A2",
+      "artifact": "ODFL_Research_Review.zip",
+      "status": "identity_recovered_bytes_unavailable",
+      "note": "Recorded review package, not recovered."
+    },
+    {
+      "id": "A3",
+      "artifact": "ODFL research.zip",
+      "status": "identity_recovered_bytes_unavailable",
+      "note": "Original research inputs cited in workbook Sources; ZIP not recovered."
+    }
+  ]
 }
