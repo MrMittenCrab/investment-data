@@ -16,9 +16,10 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged; M27 controlled peer DCF comparison is diagnostic only. No unconditional BUY adopted.",
+    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M28 tests convergence beyond embedded FY27 margins; relative valuation discount reverses under historically referenced peer improvements even with conditional capital charge. No unconditional BUY adopted.",
     "relative": "26",
-    "peer_intrinsic_diagnostic": "27"
+    "peer_intrinsic_diagnostic": "27",
+    "competitor_convergence_diagnostic": "28"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -1187,6 +1188,280 @@
       "limitation": "Controlled common trajectory and common WACC/terminal ROIC not independent peer forecasts; XPO Europe/acquisitions/leases and provisional FY27 EBITDA definitions complicate comparability. Stock intensity not marginal capital coefficient. Shared miss does not establish sector overvaluation or DCF bias. Margin and capital sensitivities are not forecasts; no rating adopted.",
       "artifact": "27_ODFL_Comparative_Intrinsic_Valuation.html",
       "sha256": "79cb5e48da4a9f7516ee3c17938d00f40d7557f10e996158dddc45df22401b78"
+    },
+    {
+      "id": "28",
+      "title": "Durability of ODFL's competitive advantage: competitor convergence",
+      "parents": [
+        "13",
+        "20",
+        "25",
+        "26",
+        "27"
+      ],
+      "method": "Retain exact M27 controlled annual revenue paths and valuation framework. Compare reported Q3 unit economics and 2023–26 operating ratios; translate XPO consolidated FY27 margin into LTL implied margin using 9M26 segment weight and residual EBIT contribution; phase only incremental margin improvement from FY27 anchors over four years. Reinvestment includes separate capital charge=fraction*max(0,delta margin)*revenue*(1-tax)/incremental return; test historical-reference targets, delay, and reverse relative parity.",
+      "inputs": {
+        "q3_2026_columns": [
+          "ticker",
+          "scope",
+          "revenue_m",
+          "ebit_m",
+          "LTL_shipments_m",
+          "exfuel_revenue_per_shipment",
+          "exfuel_yield_per_cwt",
+          "weight_lb",
+          "haul_mi"
+        ],
+        "q3_2026_rows": [
+          [
+            "ODFL",
+            "consolidated",
+            1590.726,
+            452.645,
+            2.773,
+            449.47,
+            30.25,
+            1486,
+            912
+          ],
+          [
+            "XPO",
+            "North American LTL",
+            1473,
+            284,
+            3.391232,
+            339.12,
+            26.7,
+            1293,
+            854.7
+          ],
+          [
+            "SAIA",
+            "consolidated",
+            982.5,
+            122.291,
+            2.351,
+            311.34,
+            21.25,
+            1465,
+            885
+          ]
+        ],
+        "q3_2023_26_operating_ratios_pct": {
+          "ODFL": [
+            70.6,
+            72.7,
+            74.3,
+            71.5
+          ],
+          "XPO": [
+            86.8,
+            85,
+            83.4,
+            80.7
+          ],
+          "SAIA": [
+            83.4,
+            85.1,
+            85.9,
+            87.6
+          ]
+        },
+        "saia_q3_2025_adjusted_OR_pct": 87.6,
+        "xpo_q3_2023_26_purchased_transport_m": [
+          97,
+          58,
+          30,
+          40
+        ],
+        "xpo_outsourced_miles_pct": 5.6,
+        "saia_density_columns": [
+          "period",
+          "terminal_count_period_end",
+          "shipments_per_day_period_average"
+        ],
+        "saia_density_rows": [
+          [
+            2023,
+            194,
+            31730
+          ],
+          [
+            2024,
+            214,
+            35390
+          ],
+          [
+            2025,
+            213,
+            35290
+          ],
+          [
+            "Q3 2026",
+            219,
+            36730
+          ]
+        ],
+        "xpo_ltl_weight": 0.6053055840539352,
+        "xpo_residual_margin_contribution": -0.003664077385314378,
+        "forward_xpo_ltl_margin": 0.21003486732939305,
+        "forward_saia_margin": 0.14383339693187625,
+        "xpo_one_year_reference_target": 0.21980380176510522,
+        "xpo_three_year_reference_target": 0.2538038017651052,
+        "saia_historical_q3_target": 0.166,
+        "phase_years_after_2027": 4,
+        "additional_return_diagnostic": 0.15
+      },
+      "outputs": {
+        "exact_ODFL_dcf_target": 136.471237564561,
+        "exact_ODFL_pe_target": 206.28882611906084,
+        "exact_ODFL_peer_target": 203.98974328697832,
+        "baseline_relative_discount": 0.097260692538231,
+        "baseline_same_date_parity_price": 194.60696848811415,
+        "case_columns": [
+          "case",
+          "odfl_ev_m",
+          "xpo_ev_m",
+          "saia_ev_m",
+          "relative_discount",
+          "same_date_parity_price"
+        ],
+        "cases": [
+          [
+            "M27",
+            24047.23233923423,
+            14161.990803770568,
+            5492.238311134965,
+            0.097260692538231,
+            194.60696848811415
+          ],
+          [
+            "XPO_1yr_replay",
+            24047.23233923423,
+            14936.956362505878,
+            5492.238311134965,
+            0.07224506842703393,
+            189.4180574791446
+          ],
+          [
+            "XPO_3yr_replay",
+            24047.23233923423,
+            17634.162405846437,
+            5492.238311134965,
+            -0.0056474877987566785,
+            174.91440395071731
+          ],
+          [
+            "Saia_restore_2023",
+            24047.23233923423,
+            14161.990803770568,
+            6687.743212550983,
+            0.012474059152193462,
+            178.08442019360297
+          ],
+          [
+            "joint",
+            24047.23233923423,
+            17634.162405846437,
+            6687.743212550983,
+            -0.11200523507766813,
+            158.3918556562061
+          ],
+          [
+            "joint_half_capital",
+            24047.23233923423,
+            17082.48998130732,
+            6497.796642191884,
+            -0.07877172991712866,
+            163.20468281155144
+          ],
+          [
+            "joint_full_capital",
+            24047.23233923423,
+            16530.817556768205,
+            6307.850071832785,
+            -0.04553316674522523,
+            168.32427509173047
+          ],
+          [
+            "joint_slow",
+            24047.23233923423,
+            17175.89488518944,
+            6529.956924921172,
+            -0.08439891270107558,
+            162.369016496313
+          ],
+          [
+            "joint_slow_full_capital",
+            24047.23233923423,
+            16186.858778262154,
+            6189.421476499764,
+            -0.02480668652370488,
+            171.68479363679032
+          ]
+        ],
+        "xpo_only_parity_ltl_margin": 0.25113620023350136,
+        "saia_only_parity_margin": 0.16969158217478492,
+        "joint_parity_fraction": 0.4646221378174541,
+        "joint_parity_margins": [
+          0.2303708832169056,
+          0.15413249143753885
+        ],
+        "joint_parity_full_capital_fraction": 0.6810324100671601,
+        "joint_parity_full_capital_margins": [
+          0.2398429302342176,
+          0.1589295720423627
+        ],
+        "joint_capital_incremental_investment_pv_m": [
+          0,
+          1103.3448490782293,
+          379.89314071819825
+        ]
+      },
+      "status": "controlled_convergence_diagnostic",
+      "validation": "Exact M27 source hash matched register; Node reproduced M27 controlled EVs and M25/M26 targets; independent Python reproduced 27 EVs, 9 discounts and 9 parity prices using inherited annual revenue paths. Chromium default, baseline, edits, invalid input, reset and 96 rows passed via set_content. Economic validation remains incomplete.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000095017024116488/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+        "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119828/tm2628363d1_ex99-1.htm",
+        "https://www.fool.com/earnings/call-transcripts/2026/10/29/xpo-xpo-q3-2026-earnings-call-transcript/",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-results-0",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526447459/saia-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000095017024019368/saia-20231231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000095017025025702/saia-20241231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526067030/saia-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000095017025012023/saia-ex99_1.htm",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-fourth-quarter-results-2"
+      ],
+      "limitation": "Historical replay and restoration are diagnostic targets, not estimates of convergence probability. Fixed XPO segment weights/residual, mismatched consolidation scope, shipment mix, future capital returns and terminal assumptions unverified; capital charge may overlap growth capex and is explicitly conditional. No modeled feedback from peers' growth to ODFL share/pricing. Relative parity is same-date conditional market-price diagnostic, not intrinsic value or a 12-month forecast. No rating adopted.",
+      "artifact": "28_ODFL_Competitive_Convergence.html",
+      "sha256": "3b107bf5526eb991c9ce7d127429ced26e08a7da07b5883a2426676cab5ff8c6"
     }
   ],
   "unresolved": [
@@ -1198,11 +1473,12 @@
     "M25 DCF and trading targets diverge further; validate structural growth, duration, cash-flow economics and market multiple before adopting rating. No duplicate storage of HTML.",
     "M26: obtain consistent forward EBIT/EBITDA and comparable peer cash-flow forecasts; establish economic justification of market multiple, not simply relative pricing. Browser interaction test not completed.",
     "M27: recover full original HTML bytes for 01–16 and revision files; identifiers now recorded. Reconcile exact historical assumptions, output timing and conflicting unit economics; do not substitute inferred findings.",
-    "M27: use consistent forward GAAP/adjusted measures and independent peer-specific margin, capital and growth forecasts before treating controlled DCF differences as intrinsic mispricing; XPO segment scope and lease treatment require explicit validation."
+    "M27: use consistent forward GAAP/adjusted measures and independent peer-specific margin, capital and growth forecasts before treating controlled DCF differences as intrinsic mispricing; XPO segment scope and lease treatment require explicit validation.",
+    "M28: historical-reference competitor improvements reverse relative discount; determine independently attainable incremental margins and associated reinvestment with comparable segment and cohort evidence before adoption. Consider competitor growth feedback on ODFL share and pricing. Do not equate conditional parity price with 12-month target."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M27 reproduced M25/M26 and original DCF benchmarks; independent Python and browser tests passed. Historical filenames from prior project conversations and original workbook Sources, not original bytes. Prior records preserved, recovery status amended.",
+    "validation": "M28 preserved all M01–27 entries, reproduced M27 calculations with exact source hash, cross-checked new outputs in Python and tested browser interactions. Missing original HTML 01–16 remains flagged.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
