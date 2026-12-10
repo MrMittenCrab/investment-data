@@ -14,7 +14,7 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M33 adopts prospective rating convention: ordinary BUY requires >10% total return and >cost of equity on validated principal forecast; legacy 15% price screen reserved for stronger execution. Existing M25/M26 forecasts and M32 sensitivities unchanged. Several conditional trading valuations clear revised numerical floor, but intrinsic gap, forecast uncertainty and joint adverse outcomes remain material. No unconditional BUY adopted. Freeze policy for subsequent investigations.",
+    "decision_note": "M33 10% TSR and cost-of-equity criterion fixed; legacy stronger-execution screen preserved. M34 supports temporary spare terminal capacity and younger fleet but identifies a 2028 equipment-throughput constraint conditional on historical productivity. Lower capex alone cannot close intrinsic valuation gap even under infeasible favorable tests. Retain M25/M26 operating/intrinsic/relative candidate and M30 median multiple sensitivity; prepare provisional report, explicitly distinguish BUY advocacy candidate from validated formal rating. No further favorable parameter optimization recommended.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
@@ -48,7 +48,8 @@
       "legacy_stronger_execution_price_return_pct": 15,
       "legacy_stronger_execution_price_boundary_usd": 202.2735,
       "qualification": "The 15% price test is preserved in prior models and historical diagnostics, not the current ordinary BUY minimum. No automatic rating from numerical bands. Original assignment requirement not independently verified; original workbook labels 15% proposed, not course requirement. No ex-ante claim since prior outputs known."
-    }
+    },
+    "maintenance_capital_diagnostic": "34"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -2940,6 +2941,358 @@
       "limitation": "10% floor has industry precedent but is our own hybrid convention, not a universal standard or a verified assignment rule. CAPM is estimated annual opportunity cost, not observed 12-month market-return forecast. $1.16 is annualized dividend, not guaranteed. Earlier model outputs known before this policy revision; prospective freeze and transparent retrospective analysis required. No independently calibrated expected trading return, joint downside probabilities or portfolio sizing. Original historical HTML 01–16 unavailable; DBS PDF extracted text accessible but page screenshot failed. Do not represent a conditional BUY as validated.",
       "artifact": "33_ODFL_Rating_and_Execution_Policy.html",
       "sha256": "34eac6bb68918c6337e628c60af49b0a12adf60bff5c2894a420fcaa9e577047"
+    },
+    {
+      "id": "34",
+      "title": "Maintenance capital expenditure and physical network utilization",
+      "parents": [
+        "03",
+        "05",
+        "12",
+        "20",
+        "21",
+        "23",
+        "25",
+        "26",
+        "30",
+        "32",
+        "33"
+      ],
+      "method": "Retain exact M33 engine and M32 normalized operating rows. Compare actual gross asset-class capex and equipment ages; use 2022 observed shipments/unit × 2025 fleet counts as throughput benchmarks. Conditional first-five-year replacement proxy=prior installed fleet scale × 2025 gross historical revenue equipment stock × cost inflation factor / composite useful life; expansion proxy=same stock cost × positive increase in installed scale required by max(tractor, combined trailer shipment throughput); add 2026 property and technology/other budget anchors. Adjust capex/FCFF only, with unchanged D&A, earnings, WACC, terminal economics and inherited share/cash bridge. Separate catch-up and post-2031 net capital coefficient sensitivity; retain unchanged M33 total-return criterion.",
+      "inputs": {
+        "fleet_columns": [
+          "year",
+          "shipments_m",
+          "centers",
+          "tractors",
+          "tractor_age_y",
+          "linehaul_trailers",
+          "linehaul_age_y",
+          "pd_trailers",
+          "pd_age_y"
+        ],
+        "fleet": [
+          [
+            2022,
+            12.989,
+            255,
+            11274,
+            5.4,
+            31252,
+            7.7,
+            14315,
+            7.7
+          ],
+          [
+            2024,
+            12.011,
+            261,
+            11284,
+            4.3,
+            31451,
+            7.3,
+            15263,
+            7
+          ],
+          [
+            2025,
+            11.072,
+            260,
+            10184,
+            3.9,
+            30824,
+            7.7,
+            14313,
+            6.6
+          ]
+        ],
+        "capex_columns": [
+          "period",
+          "real_estate_m",
+          "fleet_m",
+          "technology_other_m",
+          "gross_total_m"
+        ],
+        "capex": [
+          [
+            "2024 actual",
+            373.416,
+            322.601,
+            75.301,
+            771.318
+          ],
+          [
+            "2025 actual",
+            186.346,
+            173.797,
+            54.891,
+            415.034
+          ],
+          [
+            "2026 initial guidance",
+            125,
+            95,
+            45,
+            265
+          ],
+          [
+            "2026 Q3 guidance",
+            180,
+            155,
+            45,
+            380
+          ]
+        ],
+        "gross_revenue_equipment_stock_2025_m": 2678.446,
+        "equipment_spend_2021_25_m": [
+          271.367,
+          365.416,
+          384.951,
+          322.601,
+          173.797
+        ],
+        "composite_life_years_diagnostic": 10,
+        "annual_property_budget_m": 180,
+        "annual_tech_other_budget_m": 45,
+        "nominal_cost_inflation_diagnostic": 0,
+        "anchor_shipments_2026_m": 10.598268,
+        "terminal_headroom_multiplier_illustrative": 1.35,
+        "normalized_k": 0.7520728342366282,
+        "policy_version": "33"
+      },
+      "outputs": {
+        "tractor_throughput_benchmark_m": 11.733189285080718,
+        "trailer_throughput_benchmark_m": 12.866427304847807,
+        "illustrative_terminal_headroom_m": 14.9472,
+        "median_fleet_capex_2021_25_m": 322.601,
+        "annual_columns": [
+          "year",
+          "shipments_m",
+          "tractor_equivalents",
+          "inherited_gross_capex_m",
+          "renewal_proxy_m",
+          "expansion_proxy_m",
+          "physical_gross_capex_m",
+          "physical_FCFF_m"
+        ],
+        "annual": [
+          [
+            2027,
+            11.220544089468815,
+            10184,
+            592.3693795050159,
+            267.8446,
+            0,
+            492.8446,
+            1310.5229375311733
+          ],
+          [
+            2028,
+            11.879357048124616,
+            10310.868531877506,
+            724.3410634445736,
+            267.8446,
+            33.36709659595213,
+            526.2116965959522,
+            1515.330412394652
+          ],
+          [
+            2029,
+            12.354531330049602,
+            10723.303273152605,
+            852.4263055117765,
+            271.18130965959523,
+            108.47252386383822,
+            604.6538335234334,
+            1603.6561734457164
+          ],
+          [
+            2030,
+            12.72516726995109,
+            11045.002371347184,
+            899.7283573460631,
+            282.028562045979,
+            84.60856861379375,
+            591.6371306597728,
+            1741.813741335905
+          ],
+          [
+            2031,
+            13.106922288049622,
+            11376.3524424876,
+            949.7727828319166,
+            290.4894189073584,
+            87.14682567220754,
+            602.636244579566,
+            1860.579836533897
+          ]
+        ],
+        "case_columns": [
+          "case",
+          "FY27_31_gross_capex_m",
+          "spot_DCF",
+          "12m_DCF",
+          "FY28_EPS",
+          "12m_PE_target",
+          "12m_peer_target",
+          "PE_TSR"
+        ],
+        "cases": [
+          [
+            "Inherited",
+            4018.6378886393454,
+            126.11325814978471,
+            136.471237564561,
+            7.951778049276438,
+            206.28882611906084,
+            203.98974328697835,
+            0.17942365182250763
+          ],
+          [
+            "Flat 380 through 2028",
+            3461.9274456897565,
+            128.41620337830508,
+            139.0400146097277,
+            7.951778049276438,
+            206.28882611906084,
+            204.94578855988863,
+            0.17942365182250763
+          ],
+          [
+            "Physical 10-year life",
+            2817.983505358724,
+            130.29617505925955,
+            141.12688561831098,
+            7.951778049276438,
+            206.28882611906084,
+            204.4377843143853,
+            0.17942365182250763
+          ],
+          [
+            "Physical 8-year life",
+            3162.8306280119577,
+            129.03940633751597,
+            139.72677473068,
+            7.951778049276438,
+            206.28882611906084,
+            204.13633835699096,
+            0.17942365182250763
+          ],
+          [
+            "Physical 15-year life",
+            2358.18734182108,
+            131.97186668825097,
+            142.99370013515224,
+            7.951778049276438,
+            206.28882611906084,
+            204.8397122575778,
+            0.17942365182250763
+          ],
+          [
+            "Physical 5% lower throughput and 3% inflation",
+            3310.4737079504757,
+            128.5310626054681,
+            139.1626035857852,
+            7.951778049276438,
+            206.28882611906084,
+            204.28875619607112,
+            0.17942365182250763
+          ],
+          [
+            "Physical full positive capex gap catch-up 2032",
+            2817.983505358724,
+            127.01697935136994,
+            137.47984809815276,
+            7.951778049276438,
+            206.28882611906084,
+            204.4377843143853,
+            0.17942365182250763
+          ],
+          [
+            "Physical plus kPeak",
+            2817.983505358724,
+            135.38815482464415,
+            146.79005516063623,
+            7.951778049276438,
+            206.28882611906084,
+            204.4377843143853,
+            0.17942365182250763
+          ],
+          [
+            "Zero gross capex five years infeasible",
+            0,
+            140.506753797339,
+            152.50023585245833,
+            7.951778049276438,
+            206.28882611906084,
+            206.65647399181222,
+            0.17942365182250763
+          ],
+          [
+            "Zero gross capex five years and zero extension k infeasible",
+            0,
+            154.8781207401407,
+            168.4837022647423,
+            7.951778049276438,
+            206.28882611906084,
+            206.65647399181222,
+            0.17942365182250763
+          ],
+          [
+            "Physical plus M32 joint 10% fuel retention and median multiple compression",
+            2817.983505358724,
+            129.79451774030906,
+            140.567708814187,
+            7.717511145715815,
+            191.4973541158351,
+            198.40062290971954,
+            0.09532863787500778
+          ]
+        ],
+        "conditional_five_year_capex_reduction_m": 1200.6543832806215,
+        "discounted_capex_reduction_m": 861.8477231756674,
+        "dcf_uplift": 4.65564805374998,
+        "extra_tractor_equivalents_2031": 1192.3524424875995,
+        "repurchases_2027_28_m": [
+          534.1333333333333,
+          482.33333333333337
+        ],
+        "ordinary_buy_boundary": 192.31900000000002
+      },
+      "status": "capital_utilization_diagnostic_not_adopted",
+      "validation": "Exact M33 SHA-256 verified; Node reproduces original five-year DCF benchmarks and M25/M26 baselines. Python independently reconstructs capex and cash/share valuation for ten pure-capital cases from inherited operating rows, plus partial joint stress; 149 checks passed. Chromium default, life edit, invalid input, reset, baseline selection and 32 annual rows passed via set_content. Economic validation incomplete.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+        "https://www.benzinga.com/news/26/10/62661061/old-dominion-freight-line-q3-2026-earnings-call-transcript"
+      ],
+      "limitation": "Actual maintenance/expansion split and replacement costs not disclosed; composite stock-life proxy uses historical cost, 2025 fleet and fixed equipment mix, not current replacement cost or estimated economic life. 2022 shipments per unit is not engineering capacity; door statistic not measured throughput. Property and technology budgets are conditional; no post-2031 physical capacity model or depreciation/operating expense response. Inherited timing and repurchase approximations unchanged. Unrealistic zero capex/k tests are restricted favorable diagnostics. No rating adopted; prepare provisional report with material contrary evidence.",
+      "artifact": "34_ODFL_Maintenance_Capex_and_Network_Utilization.html",
+      "sha256": "5aa1a93215fd97a4b1f765bc3e3ca0b54adf6fd0043e184498b7250406847fb5"
     }
   ],
   "unresolved": [
@@ -2957,11 +3310,12 @@
     "M30: obtain vintage-correct historical FY1/FY2 estimates and matched adjusted closes, verify release dates, test nonoverlapping and benchmark-adjusted returns. No independently justified 12-month exit multiple or probability model; candidate trading target requires expansion of market/DCF ratio. Avoid additional unsupported favorable assumptions; determine decision using existing threshold and explicit residual uncertainty.",
     "M31: continuous timestamped same-basis FY1/FY2 analyst estimates and independently matched price history needed to identify revision lead–lag; observed positive EPS surprises are insufficient. Conclude conditional price targets only, do not claim a tradable revision signal.",
     "M32: actual net fuel margin and cost-offset dynamics not separately disclosed; identify physical network utilization and cost productivity independently from surcharge revenue/denominator effects. Evaluate maintenance capex and spare-capacity transition before interpreting 2026 cash growth. Do not assume gain inclusion in forecast or permanence of low capex.",
-    "M33: apply frozen revised rating convention prospectively, do not further lower the floor in response to unfavorable results. Continue maintenance-capex and physical-network-utilization investigation to substantiate the principal forecast. Confirm actual assignment rating requirements if available; independently justify market exit expectations and disclose intrinsic downside."
+    "M33: apply frozen revised rating convention prospectively, do not further lower the floor in response to unfavorable results. Continue maintenance-capex and physical-network-utilization investigation to substantiate the principal forecast. Confirm actual assignment rating requirements if available; independently justify market exit expectations and disclose intrinsic downside.",
+    "M34: detailed maintenance capex, physical route-level capacity, current equipment prices and renewal cycles not established. Capex improvement insufficient to reconcile DCF and trading target. Stop isolated parameter advocacy for provisional report; label the preferred rating conditional until evidential standard met."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M33 preserves M01–32 entries and all forecast values; replaces the ordinary BUY criterion prospectively using industry methodology. Independent numerical and browser tests passed.",
+    "validation": "M34 preserved M01–33, exact M33 source hash and valuation baselines matched; independent Python and browser tests passed; three new pitch exhibits committed and verified. Original HTML 01–16 unavailable.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
@@ -3028,8 +3382,8 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "31350d4290f2374a7550826ece8d6dd7aaad99dc",
-    "exhibits": 18,
-    "note": "Independent narrative exhibits; not model inputs. Each file contains source, units, definition and limitations; historical original scenario data marked superseded."
+    "snapshot_commit": "60d89cf6f5ce0dda52445227a26cd7bf67033d19",
+    "exhibits": 21,
+    "note": "Standalone narrative exhibits; three new data tables on asset-class gross capex, fleet size/age and conditional shipment throughput. Not model inputs."
   }
 }
