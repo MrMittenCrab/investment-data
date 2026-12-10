@@ -11,19 +11,44 @@
     "valuation": "25",
     "status": "candidate_not_adopted",
     "reference_price": 175.89,
-    "buy_hurdle_price_return_pct": 15,
-    "buy_hurdle_price": 202.2735,
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M32 separates gross surcharge revenue growth from underlying ex-fuel yield and shipments, excludes asset disposal gains/losses and tests fuel normalization with conditional cost offset. Earnings growth survives disposal adjustment but the BUY buffer is fragile; no independently identified net fuel profitability or adopted rating.",
+    "decision_note": "M33 adopts prospective rating convention: ordinary BUY requires >10% total return and >cost of equity on validated principal forecast; legacy 15% price screen reserved for stronger execution. Existing M25/M26 forecasts and M32 sensitivities unchanged. Several conditional trading valuations clear revised numerical floor, but intrinsic gap, forecast uncertainty and joint adverse outcomes remain material. No unconditional BUY adopted. Freeze policy for subsequent investigations.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
     "pricing_power_diagnostic": "29",
     "trading_horizon_diagnostic": "30",
     "market_recognition_diagnostic": "31",
-    "earnings_quality_diagnostic": "32"
+    "earnings_quality_diagnostic": "32",
+    "legacy_decision_criteria": {
+      "buy_hurdle_price_return_pct": 15,
+      "buy_hurdle_price": 202.2735,
+      "through_module": "32",
+      "role": "Historical diagnostic; retained as stronger execution screen"
+    },
+    "decision_policy": {
+      "version": "33",
+      "adopted_on": "2026-12-10",
+      "application": "prospective; retrospective diagnostic against forecasts previously observed",
+      "horizon_months": 12,
+      "return_measure": "gross total shareholder return = (target price + forecast cash dividends - reference price)/reference price",
+      "min_buy_tsr_pct": 10,
+      "cost_of_equity_pct": 9.91570639485701,
+      "effective_buy_tsr_pct": 10,
+      "buy_condition": "strictly greater than both 10% and estimated cost of equity, plus independently substantiated principal forecast and material risk assessment",
+      "hold_condition": "nonnegative validated forecast below or at BUY floor",
+      "sell_condition": "negative validated forecast; fair presentation of risk required",
+      "unverified_condition": "no formal rating adopted while material forecast evidence remains insufficient",
+      "execution": "BUY with gradual accumulation where minimum rating conditions satisfied but opportunity or conviction moderate; stronger execution requires at least legacy 15% price appreciation plus stronger joint validation; position sizing not specified without portfolio constraints",
+      "dividend_12m_usd": 1.16,
+      "reference_buy_target_boundary_usd": 192.31900000000002,
+      "reference_price_return_boundary_pct": 9.34049690147251,
+      "legacy_stronger_execution_price_return_pct": 15,
+      "legacy_stronger_execution_price_boundary_usd": 202.2735,
+      "qualification": "The 15% price test is preserved in prior models and historical diagnostics, not the current ordinary BUY minimum. No automatic rating from numerical bands. Original assignment requirement not independently verified; original workbook labels 15% proposed, not course requirement. No ex-ante claim since prior outputs known."
+    }
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -2691,6 +2716,230 @@
       "limitation": "Gross surcharge contribution is a proxy from rounded billed LTL statistics, not net fuel profit or audited surcharge revenue. Q2 disposal rounded; Q3 derived from 9M less 6M; tax proxy. Full inclusion of disposal gain in FY26 forecast not established. Net fuel retention, return to 2025 surcharge level, temporary fade and fixed physical investment conditional; not forecasts. Inherited cash/valuation timing proxies unchanged. No probability or rating adopted.",
       "artifact": "32_ODFL_Earnings_Quality_and_Fuel_Normalization.html",
       "sha256": "003948fa0472db4c4bc655402fea9c325dd6bcdf897e6de6c01d3821a4cc110b"
+    },
+    {
+      "id": "33",
+      "title": "Rating and execution policy",
+      "parents": [
+        "01",
+        "02",
+        "07",
+        "25",
+        "26",
+        "30",
+        "32"
+      ],
+      "method": "Retain exact M32 calculation engine. Compare independent published rating methodologies and apply a prospective large-cap absolute total-return floor with CAPM opportunity-cost overlay. Reclassify prior conditional outcomes numerically without changing any forecast. Strict BUY boundary = reference price*(1+max(.10,cost of equity))-forecast cash dividend. Preserve prior 15% price screen for stronger execution. Do not adopt a formal rating solely on numerical classification.",
+      "inputs": {
+        "policy": {
+          "version": "33",
+          "adopted_on": "2026-12-10",
+          "application": "prospective; retrospective diagnostic against forecasts previously observed",
+          "horizon_months": 12,
+          "return_measure": "gross total shareholder return = (target price + forecast cash dividends - reference price)/reference price",
+          "min_buy_tsr_pct": 10,
+          "cost_of_equity_pct": 9.91570639485701,
+          "effective_buy_tsr_pct": 10,
+          "buy_condition": "strictly greater than both 10% and estimated cost of equity, plus independently substantiated principal forecast and material risk assessment",
+          "hold_condition": "nonnegative validated forecast below or at BUY floor",
+          "sell_condition": "negative validated forecast; fair presentation of risk required",
+          "unverified_condition": "no formal rating adopted while material forecast evidence remains insufficient",
+          "execution": "BUY with gradual accumulation where minimum rating conditions satisfied but opportunity or conviction moderate; stronger execution requires at least legacy 15% price appreciation plus stronger joint validation; position sizing not specified without portfolio constraints",
+          "dividend_12m_usd": 1.16,
+          "reference_buy_target_boundary_usd": 192.31900000000002,
+          "reference_price_return_boundary_pct": 9.34049690147251,
+          "legacy_stronger_execution_price_return_pct": 15,
+          "legacy_stronger_execution_price_boundary_usd": 202.2735,
+          "qualification": "The 15% price test is preserved in prior models and historical diagnostics, not the current ordinary BUY minimum. No automatic rating from numerical bands. Original assignment requirement not independently verified; original workbook labels 15% proposed, not course requirement. No ex-ante claim since prior outputs known."
+        },
+        "rf": 0.0493,
+        "erp": 0.0441,
+        "beta": 1.1305456677680292,
+        "reference_price": 175.89,
+        "dividend": 1.16,
+        "legacy_price_hurdle": 0.15
+      },
+      "outputs": {
+        "cost_of_equity": 0.09915706394857009,
+        "minimum_buy_tsr": 0.1,
+        "new_price_boundary": 192.31900000000002,
+        "old_price_boundary": 202.2735,
+        "price_return_boundary": 0.09340496901472511,
+        "dividend_yield": 0.006595030985274888,
+        "required_eps_unchanged": 7.413285689919838,
+        "required_eps_median": 7.75062419470885,
+        "max_compression": 0.06771974217836718,
+        "columns": [
+          "case",
+          "target",
+          "price_return",
+          "total_return",
+          "excess_cost_of_equity",
+          "new_entry_boundary",
+          "legacy_entry_boundary",
+          "new_numeric_pass",
+          "legacy_numeric_pass"
+        ],
+        "cases": [
+          [
+            "Inherited earnings target",
+            206.28882611906084,
+            0.17282862083723272,
+            0.17942365182250763,
+            0.08026658787393755,
+            188.58984192641893,
+            179.38158792961815,
+            true,
+            true
+          ],
+          [
+            "Profitability-adjusted peer target",
+            203.98974328697832,
+            0.15975748073783813,
+            0.16635251172311305,
+            0.06719544777454296,
+            186.49976662452573,
+            177.38238546693768,
+            true,
+            true
+          ],
+          [
+            "Consensus earnings roll",
+            196.903407079646,
+            0.11946902654867264,
+            0.12606405753394734,
+            0.02690699358537725,
+            180.05764279967818,
+            171.22035398230088,
+            true,
+            false
+          ],
+          [
+            "Historical growth-regime median P/E change",
+            197.310302272531,
+            0.12178237689766913,
+            0.12837740788294405,
+            0.029220343934373963,
+            180.4275475204827,
+            171.5741758891574,
+            true,
+            false
+          ],
+          [
+            "Historical growth-regime median exit P/E",
+            190.68363762164898,
+            0.08410732629284778,
+            0.0907023572781227,
+            -0.008454706670447384,
+            174.4033069287718,
+            165.8118588014339,
+            false,
+            false
+          ],
+          [
+            "Constant market/DCF relative premium",
+            190.33626065485652,
+            0.08213235917253137,
+            0.08872739015780629,
+            -0.010429673790763802,
+            174.08750968623318,
+            165.5097918737883,
+            false,
+            false
+          ],
+          [
+            "Disposal/fuel normalization; 10% net retention",
+            200.2113621563355,
+            0.13827598019407317,
+            0.14487101117934786,
+            0.04571394723077778,
+            183.0648746875777,
+            174.09683665768304,
+            true,
+            false
+          ],
+          [
+            "Disposal/fuel normalization; 10% retention and median compression",
+            191.4973541158351,
+            0.08873360688973286,
+            0.09532863787500778,
+            -0.003828426073562305,
+            175.1430491962137,
+            166.51943836159575,
+            false,
+            false
+          ],
+          [
+            "Disposal/fuel normalization; 20% retention",
+            195.9536208248503,
+            0.11406913880749503,
+            0.12066416979276995,
+            0.02150710584419986,
+            179.19420074986388,
+            170.39445289117418,
+            true,
+            false
+          ],
+          [
+            "Intrinsic DCF at target date",
+            136.471237564561,
+            -0.22411031005423276,
+            -0.21751527906895785,
+            -0.31667234301752795,
+            125.11930687687362,
+            118.67064136048783,
+            false,
+            false
+          ]
+        ],
+        "exact_baseline": {
+          "dcf_target": 136.471237564561,
+          "spot": 126.11325814978471,
+          "pe_target": 206.28882611906084,
+          "peer_target": 203.98974328697832,
+          "eps": 7.951778049276438
+        }
+      },
+      "status": "decision_policy_adopted_prospectively_rating_unverified",
+      "validation": "Exact M32 source SHA-256 matched; embedded engine reproduced original five-year DCFs and M25/M26/M32 targets. Independent Python passed 63 numerical checks; strict boundary tested in Node; Chromium default, editing, invalid input, reset and ten table rows passed via set_content. Independent rating precedents support policy design, not forecast validation. Policy revised after seeing previous model results; no ex ante validation claimed.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "not_applicable_scoped": [
+          "16"
+        ]
+      },
+      "sources": [
+        "https://www.dbs.com/content/article/pdf/CIO/2024/202405/CIOIndustryGuide_May2024.pdf#page=65",
+        "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/equity-research/disclosures-and-definitions",
+        "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+        "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+        "https://morgans.com.au/research/policies",
+        "https://www.citivelocity.com/rendition/authfilelinksvcs/eppublic/V1/file?paramData=ZmlsZU5hbWU9L1MzL0dETVMvcHViRGlzY2xvc3VyZUh0bWxzL2dkbV9kaXNfY3ZfVEVBTS5odG1s",
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+        "ODFL_Part_C_Valuation.xlsx#Inputs,WACC"
+      ],
+      "limitation": "10% floor has industry precedent but is our own hybrid convention, not a universal standard or a verified assignment rule. CAPM is estimated annual opportunity cost, not observed 12-month market-return forecast. $1.16 is annualized dividend, not guaranteed. Earlier model outputs known before this policy revision; prospective freeze and transparent retrospective analysis required. No independently calibrated expected trading return, joint downside probabilities or portfolio sizing. Original historical HTML 01–16 unavailable; DBS PDF extracted text accessible but page screenshot failed. Do not represent a conditional BUY as validated.",
+      "artifact": "33_ODFL_Rating_and_Execution_Policy.html",
+      "sha256": "34eac6bb68918c6337e628c60af49b0a12adf60bff5c2894a420fcaa9e577047"
     }
   ],
   "unresolved": [
@@ -2707,11 +2956,12 @@
     "M29: service advantage evidenced; matched-lane rate/choice/retention, customer disruption loss and causal WTP elasticity not disclosed. Do not add a pricing premium already embedded in yield. Small erosion breaks conditional BUY; DCF requires extraordinary uplift. Subordinate further isolated service-premium optimization; revisit overall decision criteria and remaining material specification risk.",
     "M30: obtain vintage-correct historical FY1/FY2 estimates and matched adjusted closes, verify release dates, test nonoverlapping and benchmark-adjusted returns. No independently justified 12-month exit multiple or probability model; candidate trading target requires expansion of market/DCF ratio. Avoid additional unsupported favorable assumptions; determine decision using existing threshold and explicit residual uncertainty.",
     "M31: continuous timestamped same-basis FY1/FY2 analyst estimates and independently matched price history needed to identify revision lead–lag; observed positive EPS surprises are insufficient. Conclude conditional price targets only, do not claim a tradable revision signal.",
-    "M32: actual net fuel margin and cost-offset dynamics not separately disclosed; identify physical network utilization and cost productivity independently from surcharge revenue/denominator effects. Evaluate maintenance capex and spare-capacity transition before interpreting 2026 cash growth. Do not assume gain inclusion in forecast or permanence of low capex."
+    "M32: actual net fuel margin and cost-offset dynamics not separately disclosed; identify physical network utilization and cost productivity independently from surcharge revenue/denominator effects. Evaluate maintenance capex and spare-capacity transition before interpreting 2026 cash growth. Do not assume gain inclusion in forecast or permanence of low capex.",
+    "M33: apply frozen revised rating convention prospectively, do not further lower the floor in response to unfavorable results. Continue maintenance-capex and physical-network-utilization investigation to substantiate the principal forecast. Confirm actual assignment rating requirements if available; independently justify market exit expectations and disclose intrinsic downside."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M32 preserved M01–31 entries; exact M31 source hash matched; independently checked 84 normalization/valuation values and browser interaction. Original HTML 01–16 unavailable.",
+    "validation": "M33 preserves M01–32 entries and all forecast values; replaces the ordinary BUY criterion prospectively using industry methodology. Independent numerical and browser tests passed.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
