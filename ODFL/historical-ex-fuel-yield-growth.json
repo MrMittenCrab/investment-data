@@ -1,0 +1,65 @@
+{
+  "ticker": "ODFL",
+  "title": "Historical ex-fuel revenue per shipment, 2016–2025",
+  "as_of": "2026-11-30",
+  "definition": "Reported billed LTL ex-fuel revenue per shipment (USD); year-on-year change in percentage units.",
+  "data": [
+    {
+      "year": 2016,
+      "ex_fuel_usd_per_shipment": 261.21,
+      "yoy_growth_pct": null
+    },
+    {
+      "year": 2017,
+      "ex_fuel_usd_per_shipment": 272.97,
+      "yoy_growth_pct": 4.502124727230972
+    },
+    {
+      "year": 2018,
+      "ex_fuel_usd_per_shipment": 293.42,
+      "yoy_growth_pct": 7.491665750815102
+    },
+    {
+      "year": 2019,
+      "ex_fuel_usd_per_shipment": 307.67,
+      "yoy_growth_pct": 4.856519664644532
+    },
+    {
+      "year": 2020,
+      "ex_fuel_usd_per_shipment": 326.09,
+      "yoy_growth_pct": 5.9869340527188175
+    },
+    {
+      "year": 2021,
+      "ex_fuel_usd_per_shipment": 345.54,
+      "yoy_growth_pct": 5.964610996964037
+    },
+    {
+      "year": 2022,
+      "ex_fuel_usd_per_shipment": 375.36,
+      "yoy_growth_pct": 8.629970480986282
+    },
+    {
+      "year": 2023,
+      "ex_fuel_usd_per_shipment": 393.07,
+      "yoy_growth_pct": 4.718137254901955
+    },
+    {
+      "year": 2024,
+      "ex_fuel_usd_per_shipment": 406.52,
+      "yoy_growth_pct": 3.4217823797287883
+    },
+    {
+      "year": 2025,
+      "ex_fuel_usd_per_shipment": 419.74,
+      "yoy_growth_pct": 3.2519925218931434
+    }
+  ],
+  "finding": "Median 2017–2025 growth is 4.86%; the 2023–2025 median is lower.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+    "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm"
+  ],
+  "limitations": "Archived workpaper observations; shipment mix and distance affect yield. Median is not a causal estimate."
+}

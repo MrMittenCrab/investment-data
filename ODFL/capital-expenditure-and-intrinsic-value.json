@@ -1,0 +1,45 @@
+{
+  "ticker": "ODFL",
+  "title": "Capacity-based capex diagnostic versus inherited forecast",
+  "as_of": "2026-11-30",
+  "definition": "FY2027–31 gross capex in USD millions; first-five-year physical model uses 2025 installed equipment, 2022 throughput, ten-year illustrative life; FCFF only adjusted for capex.",
+  "data": [
+    {
+      "year": 2027,
+      "inherited_capex_usd_m": 592.3693795050159,
+      "physical_capex_usd_m": 492.8446,
+      "physical_FCFF_usd_m": 1310.5229375311733
+    },
+    {
+      "year": 2028,
+      "inherited_capex_usd_m": 724.3410634445736,
+      "physical_capex_usd_m": 526.2116965959522,
+      "physical_FCFF_usd_m": 1515.330412394652
+    },
+    {
+      "year": 2029,
+      "inherited_capex_usd_m": 852.4263055117765,
+      "physical_capex_usd_m": 604.6538335234334,
+      "physical_FCFF_usd_m": 1603.6561734457164
+    },
+    {
+      "year": 2030,
+      "inherited_capex_usd_m": 899.7283573460631,
+      "physical_capex_usd_m": 591.6371306597728,
+      "physical_FCFF_usd_m": 1741.813741335905
+    },
+    {
+      "year": 2031,
+      "inherited_capex_usd_m": 949.7727828319166,
+      "physical_capex_usd_m": 602.636244579566,
+      "physical_FCFF_usd_m": 1860.579836533897
+    }
+  ],
+  "finding": "Lower modeled near-term investment adds $4.66 per share to the 12-month DCF, still below the reference price.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+  ],
+  "limitations": "Replacement costs, economic life, maintenance split, productivity and deferral unverified; not adopted forecast."
+}

@@ -1,0 +1,85 @@
+{
+  "ticker": "ODFL",
+  "title": "Competitor margin convergence can eliminate ODFL’s relative discount",
+  "as_of": "2026-11-30",
+  "definition": "Conditional relative discount = 1 − ODFL market EV / modeled EV divided by mean peer market EV / modeled EV; positive means relative discount.",
+  "data": [
+    {
+      "test": "Matched DCF",
+      "relative_discount_pct": 9.7260692538231,
+      "relative_parity_price_usd": 194.60696848811415,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 14161.990803770568,
+      "saia_EV_usd_m": 5492.238311134965
+    },
+    {
+      "test": "XPO three-year replay",
+      "relative_discount_pct": -0.5647487798756679,
+      "relative_parity_price_usd": 174.91440395071731,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 17634.162405846437,
+      "saia_EV_usd_m": 5492.238311134965
+    },
+    {
+      "test": "Saia historical margin",
+      "relative_discount_pct": 1.2474059152193462,
+      "relative_parity_price_usd": 178.08442019360297,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 14161.990803770568,
+      "saia_EV_usd_m": 6687.743212550983
+    },
+    {
+      "test": "XPO one-year replay",
+      "relative_discount_pct": 7.224506842703393,
+      "relative_parity_price_usd": 189.4180574791446,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 14936.956362505878,
+      "saia_EV_usd_m": 5492.238311134965
+    },
+    {
+      "test": "Joint without extra capital",
+      "relative_discount_pct": -11.200523507766814,
+      "relative_parity_price_usd": 158.3918556562061,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 17634.162405846437,
+      "saia_EV_usd_m": 6687.743212550983
+    },
+    {
+      "test": "Joint with full capital charge",
+      "relative_discount_pct": -4.553316674522523,
+      "relative_parity_price_usd": 168.32427509173047,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 16530.817556768205,
+      "saia_EV_usd_m": 6307.850071832785
+    },
+    {
+      "test": "Joint with half capital charge",
+      "relative_discount_pct": -7.877172991712866,
+      "relative_parity_price_usd": 163.20468281155144,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 17082.48998130732,
+      "saia_EV_usd_m": 6497.796642191884
+    },
+    {
+      "test": "Slower joint convergence",
+      "relative_discount_pct": -8.439891270107559,
+      "relative_parity_price_usd": 162.369016496313,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 17175.89488518944,
+      "saia_EV_usd_m": 6529.956924921172
+    },
+    {
+      "test": "Slower joint with full capital charge",
+      "relative_discount_pct": -2.480668652370488,
+      "relative_parity_price_usd": 171.68479363679032,
+      "odfl_EV_usd_m": 24047.23233923423,
+      "xpo_EV_usd_m": 16186.858778262154,
+      "saia_EV_usd_m": 6189.421476499764
+    }
+  ],
+  "finding": "Historical-reference competitor improvements reverse ODFL’s modeled relative advantage in joint tests.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json"
+  ],
+  "limitations": "Relative parity is same-date diagnostic, not target price. No probabilities or independent convergence forecasts."
+}

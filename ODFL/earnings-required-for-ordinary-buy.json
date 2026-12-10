@@ -1,0 +1,45 @@
+{
+  "ticker": "ODFL",
+  "title": "Earnings required under the ordinary BUY total-return criterion",
+  "as_of": "2026-11-30",
+  "definition": "Required FY2028 EPS = (reference price × 1.10 − forecast dividends) / exit P/E. Reference $175.89; annualized dividend $1.16; threshold strictly above 10% TSR and cost of equity.",
+  "data": [
+    {
+      "multiple_retention_pct": 100,
+      "exit_pe_x": 25.942477876106192,
+      "required_FY2028_eps_usd": 7.413285689919838,
+      "required_above_consensus_pct": -2.328251779712276,
+      "conditional_target_usd": 206.28882611906084,
+      "total_return_pct": 17.942365182250764
+    },
+    {
+      "multiple_retention_pct": 95.64759564759565,
+      "exit_pe_x": 24.81335633990501,
+      "required_FY2028_eps_usd": 7.75062419470885,
+      "required_above_consensus_pct": 2.116260799853098,
+      "conditional_target_usd": 197.310302272531,
+      "total_return_pct": 12.837740788294404
+    },
+    {
+      "multiple_retention_pct": 95,
+      "exit_pe_x": 24.645353982300882,
+      "required_FY2028_eps_usd": 7.80345862096825,
+      "required_above_consensus_pct": 2.8123665476712745,
+      "conditional_target_usd": 195.9743848131078,
+      "total_return_pct": 12.078222078064593
+    },
+    {
+      "multiple_retention_pct": 90,
+      "exit_pe_x": 23.348230088495573,
+      "required_FY2028_eps_usd": 8.23698409991093,
+      "required_above_consensus_pct": 8.524164689208579,
+      "conditional_target_usd": 185.65994350715476,
+      "total_return_pct": 6.214078973878423
+    }
+  ],
+  "finding": "Moderate multiple compression reduces the remaining earnings buffer. Numeric passage is not an investment rating.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json"
+  ],
+  "limitations": "Policy revised prospectively on 10 Dec 2026 after previous outputs were known. Historical P/E changes conditional; dividend not guaranteed."
+}

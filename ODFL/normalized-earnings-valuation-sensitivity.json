@@ -1,0 +1,63 @@
+{
+  "ticker": "ODFL",
+  "title": "Conditional effects of fuel and disposal normalization on valuation",
+  "as_of": "2026-11-30",
+  "definition": "FY2028 EPS and 30 Nov 2027 targets; conditional fuel surcharge per shipment returns to 2025 levels, with the indicated EBIT retention and eventual fade; no change to physical investment.",
+  "data": [
+    {
+      "test": "Inherited model",
+      "FY2028_EPS_usd": 7.951778049276438,
+      "DCF_target_usd": 136.471237564561,
+      "PE_target_usd": 206.28882611906084,
+      "peer_target_usd": 203.98974328697835
+    },
+    {
+      "test": "Remove known 9M disposal gain if embedded",
+      "FY2028_EPS_usd": 7.881633530316811,
+      "DCF_target_usd": 136.33806201513252,
+      "PE_target_usd": 204.4691034878206,
+      "peer_target_usd": 202.16547487587388
+    },
+    {
+      "test": "Fuel yield returns to 2025 level; complete offset",
+      "FY2028_EPS_usd": 7.951778049276438,
+      "DCF_target_usd": 136.48475143133646,
+      "PE_target_usd": 206.28882611906084,
+      "peer_target_usd": 204.03689929724206
+    },
+    {
+      "test": "Joint normalization; complete fuel offset",
+      "FY2028_EPS_usd": 7.881633530316811,
+      "DCF_target_usd": 136.35157588190793,
+      "PE_target_usd": 204.4691034878206,
+      "peer_target_usd": 202.21263088613756
+    },
+    {
+      "test": "Joint normalization; 10% net fuel retention",
+      "FY2028_EPS_usd": 7.717511145715815,
+      "DCF_target_usd": 135.91206076043702,
+      "PE_target_usd": 200.2113621563355,
+      "peer_target_usd": 197.9525818823126
+    },
+    {
+      "test": "Joint normalization; 20% net fuel retention",
+      "FY2028_EPS_usd": 7.553388761114817,
+      "DCF_target_usd": 135.4725456389661,
+      "PE_target_usd": 195.9536208248503,
+      "peer_target_usd": 193.69253287848753
+    },
+    {
+      "test": "Joint 10% retention plus historical median P/E compression",
+      "FY2028_EPS_usd": 7.717511145715815,
+      "DCF_target_usd": 135.91206076043702,
+      "PE_target_usd": 191.4973541158351,
+      "peer_target_usd": 197.9525818823126
+    }
+  ],
+  "finding": "Joint earnings normalization and multiple compression can fail the revised 10% TSR threshold.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+  ],
+  "limitations": "Net fuel retention and disposal gain inclusion are not established; all stresses conditional, not forecasts."
+}

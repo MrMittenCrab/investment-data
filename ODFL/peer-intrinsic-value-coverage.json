@@ -1,0 +1,31 @@
+{
+  "ticker": "ODFL",
+  "title": "Controlled DCF comparison: market versus modeled enterprise value",
+  "as_of": "2026-11-30",
+  "definition": "30 Nov 2026 USD millions; identical growth trajectory, WACC and terminal conventions; company-specific operating and capital proxies.",
+  "data": [
+    {
+      "ticker": "ODFL",
+      "market_EV_usd_m": 35794.12954854,
+      "modeled_EV_usd_m": 24047.23233923423,
+      "modeled_to_market_pct": 67.18205650628845
+    },
+    {
+      "ticker": "XPO",
+      "market_EV_usd_m": 24271.49,
+      "modeled_EV_usd_m": 14161.990803770568,
+      "modeled_to_market_pct": 58.34825469623235
+    },
+    {
+      "ticker": "SAIA",
+      "market_EV_usd_m": 8699.03,
+      "modeled_EV_usd_m": 5492.238311134965,
+      "modeled_to_market_pct": 63.13621531521291
+    }
+  ],
+  "finding": "ODFL has the highest modeled-to-market EV ratio, conditional on controlled inputs.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json"
+  ],
+  "limitations": "Controlled comparison, not independent company forecasts. Segment, lease and estimate comparability unverified."
+}

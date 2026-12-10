@@ -141,10 +141,10 @@
     },
     {
       "month": "2022-04",
-      "manufacturing_index": 98.239,
+      "manufacturing_index": 98.9204,
       "freight_TSI_index": 138.3,
       "Cass_shipments_index": 1.172,
-      "manufacturing_yoy_pct": 1.3882194854371699,
+      "manufacturing_yoy_pct": 2.091462930070942,
       "freight_TSI_yoy_pct": 1.5418502202643403,
       "Cass_yoy_pct": -0.5093378607809895
     },
@@ -252,7 +252,7 @@
       "manufacturing_index": 97.7738,
       "freight_TSI_index": 137,
       "Cass_shipments_index": 1.144,
-      "manufacturing_yoy_pct": -0.4735390221806135,
+      "manufacturing_yoy_pct": -1.1591137925038741,
       "freight_TSI_yoy_pct": -0.9399855386840295,
       "Cass_yoy_pct": -2.3890784982935176
     },
@@ -564,5 +564,5 @@
       "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS"
     }
   ],
-  "limitations": "Historical July 2026 archive as described in original workbook; subsequent revisions and seasonality treatment not independently verified. Not an LTL-specific measure. This ends December 2025, not the information cutoff."
+  "limitations": "Historical July 2026 archive as described in original workbook; subsequent revisions and seasonality treatment not independently verified. Not an LTL-specific measure. This ends December 2025, not the information cutoff. April 2022 manufacturing index transcription reconciled to uploaded integrated workbook EIC (98.9204); dependent April 2022/2023 YoY values corrected. Archived source vintage remains unverified."
 }

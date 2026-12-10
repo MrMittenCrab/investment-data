@@ -1,0 +1,49 @@
+{
+  "ticker": "ODFL",
+  "title": "Conditional twelve-month trading and intrinsic valuation outcomes",
+  "as_of": "2026-11-30",
+  "definition": "30 Nov 2027 target prices; total return = (price target + $1.16 forecast dividend)/$175.89 − 1. Ordinary BUY numerical threshold is strictly above 10% TSR and cost of equity.",
+  "data": [
+    {
+      "valuation_method": "Unchanged forward P/E",
+      "target_price_usd": 206.28882611906084,
+      "total_return_pct": 17.942365182250764,
+      "classification": "Trading benchmark"
+    },
+    {
+      "valuation_method": "Profitability-adjusted peers",
+      "target_price_usd": 203.98974328697832,
+      "total_return_pct": 16.635251172311307,
+      "classification": "Relative pricing diagnostic"
+    },
+    {
+      "valuation_method": "Growth-regime median multiple change",
+      "target_price_usd": 197.310302272531,
+      "total_return_pct": 12.837740788294404,
+      "classification": "Conditional trading target"
+    },
+    {
+      "valuation_method": "Joint fuel and multiple stress",
+      "target_price_usd": 191.4973541158351,
+      "total_return_pct": 9.532863787500778,
+      "classification": "Conditional stress"
+    },
+    {
+      "valuation_method": "Physical-capital DCF",
+      "target_price_usd": 141.12688561831098,
+      "total_return_pct": -19.104619012842694,
+      "classification": "Intrinsic diagnostic"
+    },
+    {
+      "valuation_method": "Principal extended DCF",
+      "target_price_usd": 136.471237564561,
+      "total_return_pct": -21.751527906895785,
+      "classification": "Intrinsic candidate"
+    }
+  ],
+  "finding": "Trading scenarios and cash-flow valuations do not converge; preferred accumulation target remains provisional.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json"
+  ],
+  "limitations": "The trading outcomes are conditional; no probability calibration, final BUY rating or common market/intrinsic value established. Dividend not guaranteed."
+}
