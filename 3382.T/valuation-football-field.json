@@ -1,0 +1,75 @@
+{
+  "ticker": "3382.T",
+  "title": "J. Ito exceeds market-based valuation ranges while ACT falls within precedent transaction valuations",
+  "as_of": "2024-11-18",
+  "definition": "Each valuation range uses its distinct source-based benchmark or illustrative DCF grid; central values and live offer prices in JPY/share, case common comparison date.",
+  "data": {
+    "valuations": [
+      {
+        "method": "Acquisition premium",
+        "low": 2071.1499999999996,
+        "base": 2413.34,
+        "high": 2701.5,
+        "range_basis": "25th–75th percentiles of four-week premiums for Japanese public acquisitions in case p.10 (15%–50%); base is 34% food and beverage retail median.",
+        "kind": "transaction benchmark",
+        "ACT_premium_to_base_pct": 16.39470609197211,
+        "Ito_premium_to_base_pct": 41.09077046748488
+      },
+      {
+        "method": "Precedent transactions",
+        "low": 1425.1708515702987,
+        "base": 2482.91484297013,
+        "high": 3117.5612378100286,
+        "range_basis": "Case p.11 broader retail-food and automotive-retail industry median multiples 6–10x; base Exhibit 9 8.5x.",
+        "kind": "transaction benchmark",
+        "ACT_premium_to_base_pct": 13.133159115509496,
+        "Ito_premium_to_base_pct": 37.13720426782123
+      },
+      {
+        "method": "SOTP",
+        "low": 1533.6328035014974,
+        "base": 2399.216770329417,
+        "high": 2575.2514781540353,
+        "range_basis": "Case p.11 analyst domestic 6–7x and overseas 6.6–10.2x; other segment multiples held at Exhibit 10 base.",
+        "kind": "standalone segment valuation",
+        "ACT_premium_to_base_pct": 17.079875180028804,
+        "Ito_premium_to_base_pct": 41.92131541046569
+      },
+      {
+        "method": "DCF",
+        "low": 1168,
+        "base": 2412.100021753662,
+        "high": 4123,
+        "range_basis": "Exhibit 11 full illustrative operating sensitivity grid (0–4% annual revenue growth; 3.5–6.5% EBIT margin); rounded source endpoints, 5% WACC and 1% terminal growth.",
+        "kind": "standalone intrinsic valuation; illustrative stress range",
+        "ACT_premium_to_base_pct": 16.454540635416137,
+        "Ito_premium_to_base_pct": 41.16330041423708
+      }
+    ],
+    "offers": [
+      {
+        "bidder": "ACT",
+        "offer_jpy_per_share": 2809
+      },
+      {
+        "bidder": "J. Ito",
+        "offer_jpy_per_share": 3405
+      }
+    ]
+  },
+  "finding": "J. Ito, conditional on equal successful execution; all central valuations and source-supported market-based upper bounds are below its offer. DCF high scenarios can exceed it; Q2 is separate.",
+  "sources": [
+    {
+      "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+      "locator": "Table B p.10; pp.10–11 benchmark ranges; Exhibits 8–11 pp.20–23; revision 2026-01-26",
+      "role": "Historical offers, comparable transaction metrics, analyst segment multiples, DCF stress scenarios"
+    },
+    {
+      "title": "FINA5220_Assignment_5_Q3.xlsx",
+      "locator": "Ex 8 Price Premia F7:F9; Ex 9 Multiples F8:F15; Ex 10 SoTP Valuation E9:G19; Ex 11 DCF Valuation D32",
+      "role": "Stored source inputs and valuation output reconciliation"
+    }
+  ],
+  "limitations": "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here.",
+  "model_module": "04"
+}
