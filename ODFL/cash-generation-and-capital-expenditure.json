@@ -1,0 +1,28 @@
+{
+  "ticker": "ODFL",
+  "title": "Lower gross capital expenditure drives most of the cash-generation improvement",
+  "as_of": "2026-11-30",
+  "definition": "First nine months of 2025 and 2026, consolidated CFO and gross PP&E purchases in USD millions. CFO less gross purchases is a simple cash-generation proxy (not FCFF).",
+  "data": [
+    {
+      "period": "9M 2025",
+      "CFO_usd_m": 1059.84,
+      "gross_PPE_purchases_usd_m": 369.258,
+      "CFO_less_gross_purchases_usd_m": 690.5819999999999
+    },
+    {
+      "period": "9M 2026",
+      "CFO_usd_m": 1115.803,
+      "gross_PPE_purchases_usd_m": 206.65,
+      "CFO_less_gross_purchases_usd_m": 909.1530000000001
+    }
+  ],
+  "finding": "Cash-generation proxy rises $218.57m; lower gross capex accounts for $162.61m of that improvement.",
+  "sources": [
+    {
+      "title": "ODFL Q3 2026 10-Q, statements of cash flows",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+    }
+  ],
+  "limitations": "Timing and working capital affect CFO. Lower capex may not persist and is not independently established maintenance capex. Asset sale proceeds excluded."
+}
