@@ -16,12 +16,13 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M30 distinguishes consensus EPS roll, variant EPS and multiple risk; observed earnings already in positive-growth regime. Walk-forward multiple tests do not establish reliable exit forecast; unchanged P/E remains conditional. The original BUY threshold is not jointly substantiated. No formal new rating or execution policy adopted.",
+    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M31 observed price rally preceded positive reported EPS growth; all four 2026 releases beat retrospective consensus, three had negative raw report-day returns. Cross-vendor FY27 estimate snapshots show higher estimate and lower indicative multiple; not causal or vintage-correct revision series. No unconditional BUY or revised execution policy adopted.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
     "pricing_power_diagnostic": "29",
-    "trading_horizon_diagnostic": "30"
+    "trading_horizon_diagnostic": "30",
+    "market_recognition_diagnostic": "31"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -2055,6 +2056,331 @@
       "limitation": "Forward multiple vintages, reporting dates and FY/NTM basis not fully verified; representative known-EPS lag anchor checked. 4Q windows overlap and observations are not independent; historical prices/corporate actions unverified; S&P price benchmark not risk-matched; Q2 2026 reported earnings include disposal gain. Historical exit quartiles are not calibrated forecasts; conditional two-state weight is not a probability estimate. Fixed comparison candidates not optimized, and no uniquely superior exit multiple validated. Market/DCF premium ratio inherits provisional DCF; no rating adopted.",
       "artifact": "30_ODFL_Cyclical_Trading_Valuation.html",
       "sha256": "e7f3a7fd47f7e2afc96aa50d912f774c1b39ded137bcc1010997f4738965a3b2"
+    },
+    {
+      "id": "31",
+      "title": "Market recognition and earnings revisions",
+      "parents": [
+        "01",
+        "02",
+        "07",
+        "23",
+        "25",
+        "26",
+        "30"
+      ],
+      "method": "Retain exact M30 engine; compare all four scheduled 2026 earnings releases through cutoff using raw close-to-close and S&P price differences. Compare two fixed-FY27 estimate snapshots (earlier archive price proxy derived from market cap/shares; later dated actual close). P=EPS*PE and log price decomposition. Test FY28 earnings requirement under inherited multiple retention scenarios.",
+      "inputs": {
+        "events_columns": [
+          "release_date",
+          "fiscal_quarter",
+          "actual_eps_usd",
+          "prior_year_eps_usd",
+          "consensus_proxy_usd",
+          "prior_ODFL_close",
+          "ODFL_close",
+          "prior_SP500_close",
+          "SP500_close"
+        ],
+        "events": [
+          [
+            "2026-02-04",
+            "2025Q4",
+            1.09,
+            1.23,
+            1.06,
+            189.77,
+            208.54,
+            6917.81,
+            6882.72
+          ],
+          [
+            "2026-04-29",
+            "2026Q1",
+            1.14,
+            1.19,
+            1.05,
+            221.77,
+            209.35,
+            7138.8,
+            7135.95
+          ],
+          [
+            "2026-07-29",
+            "2026Q2",
+            1.68,
+            1.27,
+            1.53,
+            226.28,
+            222.79,
+            7428.78,
+            7316.15
+          ],
+          [
+            "2026-10-28",
+            "2026Q3",
+            1.65,
+            1.28,
+            1.61,
+            187.03,
+            173.32,
+            7722.6,
+            7743.98
+          ]
+        ],
+        "earlier_snapshot": {
+          "window_inferred": "2026-06-03 to before 2026-07-29; exact timestamp unavailable",
+          "vendor": "Barchart",
+          "FY2026_eps": 5.38,
+          "FY2027_eps": 6.34,
+          "FY2027_analyst_count": 10,
+          "market_cap_m": 48169.552,
+          "shares_m": 207.968
+        },
+        "later_snapshot": {
+          "date": "2026-11-20",
+          "vendor": "InsiderStreet",
+          "FY2026_eps": 5.96,
+          "FY2027_eps": 6.78,
+          "FY2028_eps": 7.59,
+          "FY2027_analyst_count": 16,
+          "close": 168.09
+        },
+        "monthly_columns": [
+          "date",
+          "ODFL_close",
+          "SP500_close"
+        ],
+        "monthly": [
+          [
+            "2025-11-28",
+            135.29,
+            6849.09
+          ],
+          [
+            "2025-12-31",
+            156.8,
+            6845.5
+          ],
+          [
+            "2026-01-30",
+            173.2,
+            6939.03
+          ],
+          [
+            "2026-02-27",
+            203.05,
+            6878.88
+          ],
+          [
+            "2026-03-31",
+            195.4,
+            6528.52
+          ],
+          [
+            "2026-04-30",
+            212.43,
+            7209.01
+          ],
+          [
+            "2026-05-29",
+            225.15,
+            7580.06
+          ],
+          [
+            "2026-06-30",
+            216.6,
+            7499.36
+          ],
+          [
+            "2026-07-31",
+            212.14,
+            7489.72
+          ],
+          [
+            "2026-08-31",
+            199.96,
+            7686.14
+          ],
+          [
+            "2026-09-30",
+            173.84,
+            7651.54
+          ],
+          [
+            "2026-10-30",
+            172.56,
+            7580.07
+          ],
+          [
+            "2026-11-30",
+            175.89,
+            7344.73
+          ]
+        ],
+        "disposal_gain_q2_m": 17.2,
+        "q2_diluted_shares_m": 208.715,
+        "tax_proxy": 0.248,
+        "reference_price": 175.89,
+        "hurdle_pct": 15
+      },
+      "outputs": {
+        "exact_M25_DCF_target": 136.471237564561,
+        "exact_M25_PE_target": 206.28882611906084,
+        "exact_M26_peer_target": 203.98974328697835,
+        "eps_2028": 7.951778049276438,
+        "pre_positive_report_rally": 0.6642028235641955,
+        "matched_SP500_rally": 0.10672512698767278,
+        "pre_Q2_release_rally": 0.6725552516815729,
+        "pre_Q2_release_to_reference_return": -0.2226887042602087,
+        "earlier_price_proxy": 231.62001846437917,
+        "later_close": 168.09,
+        "FY27_cross_vendor_estimate_change": 0.06940063091482651,
+        "price_proxy_change": -0.27428552542900975,
+        "earlier_FY27_PE": 36.53312594075381,
+        "later_FY27_PE": 24.792035398230087,
+        "PE_change": -0.32138204000293835,
+        "reference_FY27_PE": 25.942477876106192,
+        "reference_PE_change": -0.2898916474276687,
+        "constant_earlier_multiple_price": 247.69459387831085,
+        "event_columns": [
+          "date",
+          "surprise",
+          "price_return",
+          "market_return",
+          "market_adjusted_difference",
+          "beta_adjusted_difference"
+        ],
+        "event_results": [
+          [
+            "2026-02-04",
+            0.028301886792452935,
+            0.09890920588080299,
+            -0.005072414535814085,
+            0.10398162041661707,
+            0.10464380215939117
+          ],
+          [
+            "2026-04-29",
+            0.08571428571428563,
+            -0.05600396807503272,
+            -0.0003992267608001754,
+            -0.05560474131423254,
+            -0.05555262399015302
+          ],
+          [
+            "2026-07-29",
+            0.09803921568627438,
+            -0.015423369277001941,
+            -0.015161305086434096,
+            -0.0002620641905678456,
+            0.001717178506175511
+          ],
+          [
+            "2026-10-28",
+            0.024844720496894235,
+            -0.07330374806180828,
+            0.0027684976562296626,
+            -0.07607224571803795,
+            -0.07643366109328467
+          ]
+        ],
+        "event_count": 4,
+        "beat_count": 4,
+        "negative_return_count": 3,
+        "mean_event_return": -0.011455469883259989,
+        "median_market_adjusted_difference": -0.027933402752400194,
+        "q2_disposal_eps_proxy": 0.06197158805069113,
+        "q2_eps_ex_disposal_proxy": 1.618028411949309,
+        "requirement_columns": [
+          "exit_multiple_retention",
+          "exit_PE",
+          "required_FY28_EPS",
+          "required_consensus_revision",
+          "conditional_target",
+          "conditional_return",
+          "conditional_entry_ceiling"
+        ],
+        "requirements": [
+          [
+            1,
+            25.942477876106192,
+            7.797,
+            0.027272727272727115,
+            206.28882611906084,
+            0.17282862083723272,
+            179.38158792961815
+          ],
+          [
+            0.9564759564759565,
+            24.81335633990501,
+            8.151799266055045,
+            0.07401834862385304,
+            197.310302272531,
+            0.12178237689766913,
+            171.5741758891574
+          ],
+          [
+            0.95,
+            24.645353982300882,
+            8.20736842105263,
+            0.08133971291866016,
+            195.9743848131078,
+            0.11418718979537101,
+            170.41250853313724
+          ],
+          [
+            0.9,
+            23.348230088495573,
+            8.663333333333332,
+            0.14141414141414121,
+            185.65994350715476,
+            0.05554575875350953,
+            161.44342913665633
+          ]
+        ]
+      },
+      "status": "market_recognition_diagnostic_not_adopted",
+      "validation": "Exact M30 source SHA-256 matched; embedded calculation engine retained. Node reproduced original five-year benchmarks and M25/M26 targets. Independent Python agreed on 113 numerical checks. Chromium default, edited multiple, invalid EPS, reset and 21 table rows passed via set_content. PDF screenshot retrieval failed; extracted dated factsheet text supports inputs. No economic validation of a revision signal.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-036791/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000009/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm",
+        "https://finance.yahoo.com/quote/ODFL/analysis/",
+        "https://chartexchange.com/symbol/nasdaq-odfl/historical/",
+        "https://stockanalysis.com/stocks/odfl/history/",
+        "https://fred.stlouisfed.org/data/SP500",
+        "https://www.barchart.com/stocks/quotes/odfl/earnings-estimates",
+        "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+        "https://www.investing.com/equities/old-dominion-freight-line-inc-historical-data",
+        "ODFL_Part_C_Valuation.xlsx#Beta,History,Inputs"
+      ],
+      "limitation": "Four earnings events, retrospective surprise estimates not authenticated vintage data; provider quote conflict resolved using actual closing prices (July −1.54%). Market-adjusted return not causal or risk-matched. Earlier Barchart archived window inferred from page, exact quote date and capitalization/share consistency unverified; two vendors and analyst panels may differ in adjusted earnings definition. No identified revision lead–lag, no calibrated probability or exit multiple. No after-cutoff estimate admitted.",
+      "artifact": "31_ODFL_Market_Recognition_and_Earnings_Revisions.html",
+      "sha256": "72a770f9fb290aab9ba221c928f30465d31aa0b0c1a542fa4995d33bd565c117"
     }
   ],
   "unresolved": [
@@ -2069,11 +2395,12 @@
     "M27: use consistent forward GAAP/adjusted measures and independent peer-specific margin, capital and growth forecasts before treating controlled DCF differences as intrinsic mispricing; XPO segment scope and lease treatment require explicit validation.",
     "M28: historical-reference competitor improvements reverse relative discount; determine independently attainable incremental margins and associated reinvestment with comparable segment and cohort evidence before adoption. Consider competitor growth feedback on ODFL share and pricing. Do not equate conditional parity price with 12-month target.",
     "M29: service advantage evidenced; matched-lane rate/choice/retention, customer disruption loss and causal WTP elasticity not disclosed. Do not add a pricing premium already embedded in yield. Small erosion breaks conditional BUY; DCF requires extraordinary uplift. Subordinate further isolated service-premium optimization; revisit overall decision criteria and remaining material specification risk.",
-    "M30: obtain vintage-correct historical FY1/FY2 estimates and matched adjusted closes, verify release dates, test nonoverlapping and benchmark-adjusted returns. No independently justified 12-month exit multiple or probability model; candidate trading target requires expansion of market/DCF ratio. Avoid additional unsupported favorable assumptions; determine decision using existing threshold and explicit residual uncertainty."
+    "M30: obtain vintage-correct historical FY1/FY2 estimates and matched adjusted closes, verify release dates, test nonoverlapping and benchmark-adjusted returns. No independently justified 12-month exit multiple or probability model; candidate trading target requires expansion of market/DCF ratio. Avoid additional unsupported favorable assumptions; determine decision using existing threshold and explicit residual uncertainty.",
+    "M31: continuous timestamped same-basis FY1/FY2 analyst estimates and independently matched price history needed to identify revision lead–lag; observed positive EPS surprises are insufficient. Conclude conditional price targets only, do not claim a tradable revision signal."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M30 preserved all M01–29 entries; exact M29 engine recovered, historical data read from original workbook; independent Python and browser checks passed. Original HTML 01–16 unavailable.",
+    "validation": "M31 preserved M01–30 entries; M30 source hash and valuation baselines matched. Independent Python and Chromium checks passed for scoped diagnostic; historical raw modules incomplete.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
