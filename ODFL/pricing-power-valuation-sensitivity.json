@@ -1,0 +1,124 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Conditional pricing-power erosion reduces ODFL's valuation",
+  "definition": "M29 WTP level-shock cases, FY2028 EPS and 2027-11-30 valuation targets; gross TSR = (P/E target + forecast dividend)/reference price - 1. Base erosion scale is a 3.102835% relative yield-ratio decline, not an estimated WTP change.",
+  "data": [
+    {
+      "case": "baseline",
+      "WTP_level_shock_pct": 0,
+      "FY2028_eps_usd": 7.951778049276438,
+      "DCF_target_usd": 136.471237564561,
+      "PE_target_usd": 206.28882611906084,
+      "peer_target_usd": 203.98974328697835,
+      "PE_TSR_pct": 17.942365182250764,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": true
+    },
+    {
+      "case": "price_only",
+      "WTP_level_shock_pct": -3.10283511290812,
+      "FY2028_eps_usd": 7.269977811642395,
+      "DCF_target_usd": 122.17964264504937,
+      "PE_target_usd": 188.60123853831576,
+      "peer_target_usd": 186.61018438616713,
+      "PE_TSR_pct": 7.886314479683754,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": false
+    },
+    {
+      "case": "shared",
+      "WTP_level_shock_pct": -3.10283511290812,
+      "FY2028_eps_usd": 7.458950304041961,
+      "DCF_target_usd": 126.15678388251258,
+      "PE_target_usd": 193.50365324158415,
+      "peer_target_usd": 191.4305857017081,
+      "PE_TSR_pct": 10.67351938233223,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": true
+    },
+    {
+      "case": "volume_only",
+      "WTP_level_shock_pct": -3.10283511290812,
+      "FY2028_eps_usd": 7.644967942341118,
+      "DCF_target_usd": 130.07240152724347,
+      "PE_target_usd": 198.32941170772554,
+      "peer_target_usd": 196.1762305161489,
+      "PE_TSR_pct": 13.417142366095591,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": true
+    },
+    {
+      "case": "shared_elasticity_2",
+      "WTP_level_shock_pct": -3.10283511290812,
+      "FY2028_eps_usd": 7.3120425104290225,
+      "DCF_target_usd": 123.09197554093032,
+      "PE_target_usd": 189.6925010559529,
+      "peer_target_usd": 187.6881385565506,
+      "PE_TSR_pct": 8.506737765622209,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": false
+    },
+    {
+      "case": "shared_45pct_price_retention",
+      "WTP_level_shock_pct": -3.10283511290812,
+      "FY2028_eps_usd": 7.644967942341118,
+      "DCF_target_usd": 130.06808163052062,
+      "PE_target_usd": 198.32941170772554,
+      "peer_target_usd": 196.17515917293196,
+      "PE_TSR_pct": 13.417142366095591,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": true
+    },
+    {
+      "case": "shared_5pct_multiple_compression",
+      "WTP_level_shock_pct": -3.10283511290812,
+      "FY2028_eps_usd": 7.458950304041961,
+      "DCF_target_usd": 126.15678388251258,
+      "PE_target_usd": 183.82847057950494,
+      "peer_target_usd": 182.07248473302718,
+      "PE_TSR_pct": 5.172818568142001,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": false
+    },
+    {
+      "case": "5pct_erosion_shared",
+      "WTP_level_shock_pct": -5,
+      "FY2028_eps_usd": 7.159114281678541,
+      "DCF_target_usd": 119.88131270227355,
+      "PE_target_usd": 185.72516386496142,
+      "peer_target_usd": 183.78932462641922,
+      "PE_TSR_pct": 6.251159170482357,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": false
+    },
+    {
+      "case": "2pct_gain_price_only",
+      "WTP_level_shock_pct": 2,
+      "FY2028_eps_usd": 8.391247252649627,
+      "DCF_target_usd": 145.683196562999,
+      "PE_target_usd": 217.68974620479983,
+      "peer_target_usd": 215.1921167734137,
+      "PE_TSR_pct": 24.424211839672427,
+      "ordinary_buy_numeric_boundary_usd": 192.31900000000002,
+      "ordinary_buy_numeric_pass": true
+    }
+  ],
+  "finding": "Under the base erosion scale, price-only erosion reduces the P/E target below the revised ordinary BUY numerical boundary; shared and volume-only cases remain above it. Intrinsic value remains below the reference price.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
+    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+    "https://www.sec.gov/Archives/edgar/data/878927/000095017024116488/odfl-ex99_1.htm",
+    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+    "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results",
+    "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119828/tm2628363d1_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+    "https://investors.xpo.com/node/21906/ixbrl-viewer",
+    "https://stockanalysis.com/stocks/xpo/transcripts/719847-q3-2026/",
+    "https://www.sec.gov/Archives/edgar/data/1177702/000095017024117401/saia-20240930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+    "https://www.freightwaves.com/news/ltl-survey-old-dominion-daylight-transport-take-home-top-honors-again",
+    "https://www.sciencedirect.com/science/article/pii/S1366554509001240"
+  ],
+  "limitations": "M29 shocks are conditional, not forecasts or probabilities. Aggregate yields are mix-affected; causal WTP and elasticity unverified. M33 boundary applied retrospectively, not M29's original hurdle. Physical investment held fixed; no rating adopted."
+}

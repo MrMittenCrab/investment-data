@@ -1,0 +1,39 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Recent regional share growth is below reverse-solved intrinsic valuation requirements",
+  "definition": "Annual relative share growth, percent. Historical fixed 2025 regional weights; reverse-solved M25 favorable and candidate cases refer to the earlier 15% price-appreciation diagnostic, not M33's revised TSR rule.",
+  "data": [
+    {
+      "case": "2010–2015",
+      "relative_share_growth_pct": 7.948160107005986,
+      "classification": "historical fixed-weight proxy"
+    },
+    {
+      "case": "2015–2020",
+      "relative_share_growth_pct": 2.728697496180832,
+      "classification": "historical fixed-weight proxy"
+    },
+    {
+      "case": "2020–2025",
+      "relative_share_growth_pct": 1.8261846222950684,
+      "classification": "historical fixed-weight proxy"
+    },
+    {
+      "case": "M25 favorable assumptions",
+      "relative_share_growth_pct": 4.263487869268767,
+      "classification": "reverse-solved requirement"
+    },
+    {
+      "case": "M25 candidate assumptions",
+      "relative_share_growth_pct": 5.927474193170357,
+      "classification": "reverse-solved requirement"
+    }
+  ],
+  "finding": "Recent relative share growth of 1.83% is materially below the recorded reverse-solved requirements of 4.26% and 5.93%.",
+  "sources": [
+    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
+    "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15"
+  ],
+  "limitations": "Fixed regional weights are a proxy, not actual national historical shares. Reverse-solved growth is conditional on model inputs; not a forecast or updated M33 threshold. Exact reverse-solve implementation not re-executed."
+}
