@@ -1,0 +1,193 @@
+{
+  "ticker": "3382.T",
+  "as_of": "2024-11-18",
+  "sources": [
+    {
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+      "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+      "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+    },
+    {
+      "title": "FINA5220 Financial Data Analysis Assignment Five",
+      "locator": "Q2",
+      "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+    },
+    {
+      "title": "3382.T model register",
+      "locator": "M01, M03, M04 and M05",
+      "role": "Prior valuation and financing calculations; internal provenance only"
+    }
+  ],
+  "limitations": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates.",
+  "model_module": "06",
+  "title": "A lower standalone fallback makes J. Ito's financing risk more consequential",
+  "definition": "Break-even Ito closing probabilities for distinct common fallback values and ACT closing-probability scenarios; actual and hypothetical offers.",
+  "data": [
+    {
+      "label": "Unaffected share price",
+      "value": 1801,
+      "relative_threshold": 0.628428927680798,
+      "relative_threshold_40pct": 0.47288421842747236,
+      "thresholds": [
+        {
+          "act_probability": 0.25,
+          "ito_min_probability": 0.1571072319201995,
+          "ito_min_probability_40pct": 0.11822105460686809
+        },
+        {
+          "act_probability": 0.5,
+          "ito_min_probability": 0.314214463840399,
+          "ito_min_probability_40pct": 0.23644210921373618
+        },
+        {
+          "act_probability": 0.75,
+          "ito_min_probability": 0.47132169576059857,
+          "ito_min_probability_40pct": 0.35466316382060425
+        },
+        {
+          "act_probability": 0.8,
+          "ito_min_probability": 0.5027431421446384,
+          "ito_min_probability_40pct": 0.3783073747419779
+        },
+        {
+          "act_probability": 1,
+          "ito_min_probability": 0.628428927680798,
+          "ito_min_probability_40pct": 0.47288421842747236
+        }
+      ]
+    },
+    {
+      "label": "Illustrative weaker standalone outcome",
+      "value": 2000,
+      "relative_threshold": 0.5758007117437722,
+      "relative_threshold_40pct": 0.4186070578495292,
+      "thresholds": [
+        {
+          "act_probability": 0.25,
+          "ito_min_probability": 0.14395017793594306,
+          "ito_min_probability_40pct": 0.1046517644623823
+        },
+        {
+          "act_probability": 0.5,
+          "ito_min_probability": 0.2879003558718861,
+          "ito_min_probability_40pct": 0.2093035289247646
+        },
+        {
+          "act_probability": 0.75,
+          "ito_min_probability": 0.4318505338078292,
+          "ito_min_probability_40pct": 0.3139552933871469
+        },
+        {
+          "act_probability": 0.8,
+          "ito_min_probability": 0.4606405693950178,
+          "ito_min_probability_40pct": 0.33488564627962336
+        },
+        {
+          "act_probability": 1,
+          "ito_min_probability": 0.5758007117437722,
+          "ito_min_probability_40pct": 0.4186070578495292
+        }
+      ]
+    },
+    {
+      "label": "Case SOTP",
+      "value": 2399.21677032942,
+      "relative_threshold": 0.4074269858374897,
+      "relative_threshold_40pct": 0.26724123607287315,
+      "thresholds": [
+        {
+          "act_probability": 0.25,
+          "ito_min_probability": 0.10185674645937243,
+          "ito_min_probability_40pct": 0.06681030901821829
+        },
+        {
+          "act_probability": 0.5,
+          "ito_min_probability": 0.20371349291874485,
+          "ito_min_probability_40pct": 0.13362061803643657
+        },
+        {
+          "act_probability": 0.75,
+          "ito_min_probability": 0.3055702393781173,
+          "ito_min_probability_40pct": 0.20043092705465487
+        },
+        {
+          "act_probability": 0.8,
+          "ito_min_probability": 0.3259415886699918,
+          "ito_min_probability_40pct": 0.21379298885829853
+        },
+        {
+          "act_probability": 1,
+          "ito_min_probability": 0.4074269858374897,
+          "ito_min_probability_40pct": 0.26724123607287315
+        }
+      ]
+    },
+    {
+      "label": "Case DCF (base)",
+      "value": 2412.10002175366,
+      "relative_threshold": 0.39973812764841116,
+      "relative_threshold_40pct": 0.2610325445082232,
+      "thresholds": [
+        {
+          "act_probability": 0.25,
+          "ito_min_probability": 0.09993453191210279,
+          "ito_min_probability_40pct": 0.0652581361270558
+        },
+        {
+          "act_probability": 0.5,
+          "ito_min_probability": 0.19986906382420558,
+          "ito_min_probability_40pct": 0.1305162722541116
+        },
+        {
+          "act_probability": 0.75,
+          "ito_min_probability": 0.2998035957363084,
+          "ito_min_probability_40pct": 0.19577440838116741
+        },
+        {
+          "act_probability": 0.8,
+          "ito_min_probability": 0.31979050211872895,
+          "ito_min_probability_40pct": 0.20882603560657859
+        },
+        {
+          "act_probability": 1,
+          "ito_min_probability": 0.39973812764841116,
+          "ito_min_probability_40pct": 0.2610325445082232
+        }
+      ]
+    },
+    {
+      "label": "Illustrative stronger standalone outcome",
+      "value": 2600,
+      "relative_threshold": 0.2596273291925466,
+      "relative_threshold_40pct": 0.15683625994296865,
+      "thresholds": [
+        {
+          "act_probability": 0.25,
+          "ito_min_probability": 0.06490683229813665,
+          "ito_min_probability_40pct": 0.03920906498574216
+        },
+        {
+          "act_probability": 0.5,
+          "ito_min_probability": 0.1298136645962733,
+          "ito_min_probability_40pct": 0.07841812997148433
+        },
+        {
+          "act_probability": 0.75,
+          "ito_min_probability": 0.19472049689440996,
+          "ito_min_probability_40pct": 0.11762719495722648
+        },
+        {
+          "act_probability": 0.8,
+          "ito_min_probability": 0.20770186335403729,
+          "ito_min_probability_40pct": 0.12546900795437493
+        },
+        {
+          "act_probability": 1,
+          "ito_min_probability": 0.2596273291925466,
+          "ito_min_probability_40pct": 0.15683625994296865
+        }
+      ]
+    }
+  ],
+  "finding": "At ACT 80%, required Ito probability rises from 32.0% with DCF fallback to 50.3% with the unaffected share price."
+}
