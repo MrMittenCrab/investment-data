@@ -809,7 +809,7 @@
         "03",
         "04"
       ],
-      "method": "Other funding=reported consideration-new debt. Gross debt=existing lease-inclusive debt+incremental borrowing. Net debt=gross debt-case cash. Leverage divides by Exhibit 9 forecast EBITDA; separately use Exhibit 11 implied EBITDA. Interest=new debt*coupon. EBIT/new interest is incremental-only coverage. Cash remaining=case full-year FCFF-new interest or level debt service; optional interest-only full tax shield. Annual payment=D*r/(1-(1+r)^(-n)), D/n if r=0. Maximum borrowing=first-year FCFF/payment per unit of debt. Reverse-solve rate for 20-year debt service equal to first-year FCFF by bisection. All outputs JPY billions unless identified.",
+      "method": "Other funding=reported consideration-new debt. Gross debt=existing lease-inclusive debt+incremental borrowing. Net debt=gross debt-case cash. Leverage divides by Exhibit 9 forecast EBITDA; separately use Exhibit 11 implied EBITDA. Interest=new debt*coupon. EBIT/new interest is incremental-only coverage. Cash remaining=case full-year FCFF-new interest or level debt service; optional interest-only full tax shield. Annual payment=D*r/(1-(1+r)^(-n)), D/n if r=0. Maximum borrowing=first-year FCFF/payment per unit of debt. Reverse-solve rate for 20-year debt service equal to first-year FCFF by bisection. All outputs JPY billions unless identified. First-year full-shield amortization sensitivity subtracts D*r*tax from cash debt service, not principal; illustrative reserve reduces first-year FCFF available to new lenders.",
       "inputs": {
         "reported_consideration_jpy_bn": 9000,
         "exploratory_new_debt_jpy_bn": 6000,
@@ -896,7 +896,23 @@
             "level_debt_service_10y_jpy_bn": 600,
             "level_debt_service_15y_jpy_bn": 400,
             "max_new_debt_20y_jpy_bn": 7170,
-            "min_other_funding_20y_jpy_bn": 1830
+            "min_other_funding_20y_jpy_bn": 1830,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 300,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 58.5,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 7170
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 6170
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 5170
+              }
+            ]
           },
           {
             "rate_pct": 1,
@@ -909,7 +925,23 @@
             "level_debt_service_10y_jpy_bn": 633.492459307028,
             "level_debt_service_15y_jpy_bn": 432.7426811094456,
             "max_new_debt_20y_jpy_bn": 6469.33073840796,
-            "min_other_funding_20y_jpy_bn": 2530.66926159204
+            "min_other_funding_20y_jpy_bn": 2530.66926159204,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 312.6918893433079,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 45.80811065669212,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 6469.330738407961
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 5567.053090094438
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 4664.775441780915
+              }
+            ]
           },
           {
             "rate_pct": 2,
@@ -922,7 +954,23 @@
             "level_debt_service_10y_jpy_bn": 667.9591671918981,
             "level_debt_service_15y_jpy_bn": 466.9528335014644,
             "max_new_debt_20y_jpy_bn": 5861.98885403807,
-            "min_other_funding_20y_jpy_bn": 3138.01114596193
+            "min_other_funding_20y_jpy_bn": 3138.01114596193,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 327.34030875174204,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 31.159691248257957,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 5861.98885403807
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 5044.417186808213
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 4226.845519578357
+              }
+            ]
           },
           {
             "rate_pct": 3,
@@ -935,7 +983,23 @@
             "level_debt_service_10y_jpy_bn": 703.3830396309571,
             "level_debt_service_15y_jpy_bn": 502.59948277372797,
             "max_new_debt_20y_jpy_bn": 5333.574737473303,
-            "min_other_funding_20y_jpy_bn": 3666.425262526697
+            "min_other_funding_20y_jpy_bn": 3666.425262526697,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 343.89424558115456,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 14.605754418845436,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 5333.574737473303
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 4589.700994450527
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 3845.827251427751
+              }
+            ]
           },
           {
             "rate_pct": 4,
@@ -948,7 +1012,23 @@
             "level_debt_service_10y_jpy_bn": 739.7456659808186,
             "level_debt_service_15y_jpy_bn": 539.6466022258389,
             "max_new_debt_20y_jpy_bn": 4872.131994670919,
-            "min_other_funding_20y_jpy_bn": 4127.868005329081
+            "min_other_funding_20y_jpy_bn": 4127.868005329081,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 362.2905019717731,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -3.7905019717730966,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 4872.131994670919
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 4192.615677422534
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 3513.0993601741493
+              }
+            ]
           },
           {
             "rate_pct": 5,
@@ -961,7 +1041,23 @@
             "level_debt_service_10y_jpy_bn": 777.0274497927396,
             "level_debt_service_15y_jpy_bn": 578.053725655466,
             "max_new_debt_20y_jpy_bn": 4467.702407800587,
-            "min_other_funding_20y_jpy_bn": 4532.297592199413
+            "min_other_funding_20y_jpy_bn": 4532.297592199413,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 382.4555231441477,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -23.95552314414772,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 4467.702407800587
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 3844.5918906735874
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 3221.4813735465877
+              }
+            ]
           },
           {
             "rate_pct": 6,
@@ -974,7 +1070,23 @@
             "level_debt_service_10y_jpy_bn": 815.2077493223023,
             "level_debt_service_15y_jpy_bn": 617.7765837318759,
             "max_new_debt_20y_jpy_bn": 4111.966756855647,
-            "min_other_funding_20y_jpy_bn": 4888.033243144353
+            "min_other_funding_20y_jpy_bn": 4888.033243144353,
+            "level_debt_service_20y_after_first_year_full_tax_shield_jpy_bn": 404.30734186110845,
+            "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -45.807341861108455,
+            "max_debt_20y_no_shield_by_legacy_reserve": [
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                "max_new_debt_jpy_bn": 4111.966756855646
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                "max_new_debt_jpy_bn": 3538.470695927383
+              },
+              {
+                "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                "max_new_debt_jpy_bn": 2964.97463499912
+              }
+            ]
           }
         ],
         "amortization_matrix": [
@@ -1235,7 +1347,7 @@
           "role": "Case-reported transaction facts and operating forecasts"
         }
       ],
-      "limitation": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used."
+      "limitation": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations."
     }
   ]
 }
