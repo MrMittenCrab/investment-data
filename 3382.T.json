@@ -1338,8 +1338,8 @@
         }
       },
       "status": "adopted_as_conditional_financing_screen_not_probability_estimate",
-      "validation": "Arithmetic and reverse annuity checks: zero-coupon payment equals D/n; payment increases with rate and falls with tenor; 20-year reverse-rate payment equals first-year FCFF to floating point precision. Original group workbook unchanged. No actual financing documentation validated.",
-      "artifact": "3382.T_Q2_Financing_Feasibility.xlsx (standalone working model, subject to file delivery)",
+      "validation": "Arithmetic and reverse annuity checks: zero-coupon payment equals D/n; payment increases with rate and falls with tenor; 20-year reverse-rate payment equals first-year FCFF to floating point precision. Original group workbook unchanged. No actual financing documentation validated. Standalone workbook exported; calculated funding/leverage, 20-year repayment, tax-shield and maturity/reserve grids inspected against independent JS results. No formula error strings detected; sensitivity-sheet rendering inspected. Source references in cells and notes rather than individual comments. Workbook does not model actual financing commitments or a closing probability.",
+      "artifact": "3382.T_Q2_Financing_Feasibility.xlsx",
       "source": [
         {
           "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
