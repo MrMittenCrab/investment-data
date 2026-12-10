@@ -32,8 +32,67 @@
   ],
   "finding": "Consensus roll is the largest gross positive contributor; median compression offsets part of the EPS advantage.",
   "sources": [
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!B30:B35",
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Pitch Market!A62:E64"
+    {
+      "title": "InsiderStreet equity factsheet",
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "01"
+      ]
+    },
+    {
+      "title": "GuruFocus ODFL forward P/E",
+      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "07"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 results",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    }
   ],
-  "limitations": "Conditional exit multiple and earnings forecast; consensus vintage unverified. Report chart axis starts at $150."
+  "limitations": "Conditional exit multiple and earnings forecast; consensus vintage unverified. Report chart axis starts at $150.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "36",
+      "35",
+      "25",
+      "30",
+      "01",
+      "07"
+    ],
+    "source_use": "Dated consensus estimates, original supplied price archive and historical forward multiple series; the earnings roll, forecast advantage and selected exit multiple are author analysis.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!B30:B35",
+        "role": "original workbook calculation lineage"
+      },
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Pitch Market!A62:E64",
+        "role": "original workbook calculation lineage"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

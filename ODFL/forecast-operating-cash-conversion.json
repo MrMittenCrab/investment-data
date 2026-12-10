@@ -42,7 +42,153 @@
   ],
   "finding": "FCFF grows more slowly than after-tax EBIT as reinvestment rises.",
   "sources": [
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!A6:T10"
+    {
+      "title": "ODFL Q3 2026 results",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25",
+        "23"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2022 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2025 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "Q3 2026 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20",
+        "23"
+      ]
+    },
+    {
+      "title": "2011 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312512087645/d265073d10k.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2017 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/169/old-dominion-freight-line-announces-revenue-growth-of-19-5",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2018 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/191/old-dominion-freight-line-announces-revenue-growth-of-15-2",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2020 release",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-21-004197/odfl-ex991_6.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2021 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/260/old-dominion-freight-line-reports-fourth-quarter-2021",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2022 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2023 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/300/old-dominion-freight-line-reports-fourth-quarter-2023",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2024 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2025 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/339/old-dominion-freight-line-reports-fourth-quarter-2025",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    }
   ],
-  "limitations": "Proposed recovery forecast, not reported results. Excludes FY2026 stub."
+  "limitations": "Proposed recovery forecast, not reported results. Excludes FY2026 stub.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "35",
+      "25",
+      "20",
+      "23"
+    ],
+    "source_use": "Historical operating, reinvestment and shipment inputs from issuer disclosures; forecast NOPAT, reinvestment and FCFF are author calculations from the recovery model.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!A6:T10",
+        "role": "original workbook calculation lineage"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

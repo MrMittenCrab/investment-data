@@ -28,9 +28,161 @@
   ],
   "finding": "The equal-weight adjusted multiple is 15.68× versus 12.04× observed.",
   "sources": [
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Pitch Competition!A31:F33",
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!J7",
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!B29"
+    {
+      "title": "ODFL Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26"
+      ]
+    },
+    {
+      "title": "XPO FY25 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26",
+        "27"
+      ]
+    },
+    {
+      "title": "Saia Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26",
+        "27"
+      ]
+    },
+    {
+      "title": "ODFL 2025 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "27"
+      ]
+    },
+    {
+      "title": "Saia 2025 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526067030/saia-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "27"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "27"
+      ]
+    },
+    {
+      "title": "29 October 2026 investor presentation",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119829/tm2628363d2_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "27"
+      ]
+    },
+    {
+      "title": "ODFL quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/ODFL/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/XPO/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "SAIA quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/SAIA/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ARCB quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/ARCB/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO historical closing price",
+      "url": "https://stockanalysis.com/stocks/xpo/history/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "Saia historical closing price",
+      "url": "https://www.stocknear.com/stocks/SAIA/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ArcBest historical closing price",
+      "url": "https://stockanalysis.com/stocks/arcb/history/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    }
   ],
-  "limitations": "Peer historical EBIT/EBITDA proxies for forward ratios; differing segment and lease definitions. Common EV/EBIT assumption conditional."
+  "limitations": "Peer historical EBIT/EBITDA proxies for forward ratios; differing segment and lease definitions. Common EV/EBIT assumption conditional.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "35",
+      "26",
+      "27",
+      "04"
+    ],
+    "source_use": "Issuer filings provide peer EBIT and EBITDA inputs; archived forward estimates and prices underpin observed multiples; equivalent multiples and ODFL forward conversion are author calculations.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Pitch Competition!A31:F33",
+        "role": "original workbook calculation lineage"
+      },
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!J7",
+        "role": "original workbook calculation lineage"
+      },
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!B29",
+        "role": "original workbook calculation lineage"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

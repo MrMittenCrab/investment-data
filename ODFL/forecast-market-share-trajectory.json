@@ -139,7 +139,59 @@
   ],
   "finding": "Forecast share increases to 17.14% in 2046 and 19.28% in 2058.",
   "sources": [
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!A5:I37"
+    {
+      "title": "ODFL March 2026 investor presentation, slide 15",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "January 16, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    }
   ],
-  "limitations": "National market-size and regional growth proxy; all modeled, not observed market shares."
+  "limitations": "National market-size and regional growth proxy; all modeled, not observed market shares.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "35",
+      "25"
+    ],
+    "source_use": "ODFL March 2026 presentation supplies regional share observations and FedEx Freight information statements supply market growth benchmarks; national forecast trajectory is an author estimate.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!A5:I37",
+        "role": "original workbook calculation lineage"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

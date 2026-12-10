@@ -32,7 +32,97 @@
   ],
   "finding": "Approximately 80% of modeled EV comes from periods after FY2031.",
   "sources": [
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!A16:B21"
+    {
+      "title": "ODFL March 2026 investor presentation, slide 15",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "January 16, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2022 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2025 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "Q3 2026 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "FRED DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "source_type": "official_data_distributor",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    }
   ],
-  "limitations": "All cash flows and terminal economics are model estimates; explicit forecast through 2058."
+  "limitations": "All cash flows and terminal economics are model estimates; explicit forecast through 2058.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "35",
+      "25",
+      "20",
+      "02"
+    ],
+    "source_use": "Industry/market share disclosures, historical capital requirements and discount-rate inputs; present values by phase are model outputs, not externally reported values.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!A16:B21",
+        "role": "original workbook calculation lineage"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }
