@@ -1,0 +1,70 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "sources": [
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Summary,C Reconciliation",
+    "https://github.com/MrMittenCrab/model-data/blob/a49c9b4ae778870edb89eac79be13eaed1272ffc/ODFL.json"
+  ],
+  "title": "Group base and recovery forecast on a common valuation basis",
+  "definition": "FY2028 operating forecasts; 12-month target 30 Nov 2027 at common 24.813356× forward P/E. Total return includes annualized $1.16 dividend; reference price $175.89. Spot DCF as of 30 Nov 2026. Values use indicated units; percent differences are percentage points.",
+  "data": [
+    {
+      "measure": "Revenue ($m)",
+      "unit": "USD million",
+      "group_base": 6800,
+      "recovery_forecast": 7243.410634445735,
+      "recovery_minus_base": 443.410634445735
+    },
+    {
+      "measure": "EBIT margin",
+      "unit": "percentage points / percent",
+      "group_base": 28.499999999999996,
+      "recovery_forecast": 29.671727266637976,
+      "recovery_minus_base": 1.1717272666379785
+    },
+    {
+      "measure": "Gross capex ($m)",
+      "unit": "USD million",
+      "group_base": 544,
+      "recovery_forecast": 724.3410634445736,
+      "recovery_minus_base": 180.3410634445736
+    },
+    {
+      "measure": "FCFF ($m)",
+      "unit": "USD million",
+      "group_base": 1318.426,
+      "recovery_forecast": 1317.2010455460306,
+      "recovery_minus_base": -1.2249544539693034
+    },
+    {
+      "measure": "Diluted EPS ($)",
+      "unit": "USD/share",
+      "group_base": 7.0733,
+      "recovery_forecast": 7.951778049276438,
+      "recovery_minus_base": 0.8784780492764384
+    },
+    {
+      "measure": "12-month target · common P/E",
+      "unit": "USD/share",
+      "group_base": 175.5123133990501,
+      "recovery_forecast": 197.310302272531,
+      "recovery_minus_base": 21.797988873480904
+    },
+    {
+      "measure": "Total return · common P/E",
+      "unit": "percentage points / percent",
+      "group_base": 0.44477423335613775,
+      "recovery_forecast": 12.837740788294404,
+      "recovery_minus_base": 12.392966554938267
+    },
+    {
+      "measure": "Spot DCF ($/share)",
+      "unit": "USD/share",
+      "group_base": 91.64405720681425,
+      "recovery_forecast": 126.11325814978474,
+      "recovery_minus_base": 34.46920094297049
+    }
+  ],
+  "finding": "Recovery EPS exceeds group base by $0.88 but FY2028 FCFF is essentially unchanged because capex absorbs incremental operating cash flow.",
+  "limitations": "Independent forecasts, not adopted as a common base. Spot DCF forecast horizons differ (2031 vs 2058); conditional target, no guaranteed dividend or final rating."
+}
