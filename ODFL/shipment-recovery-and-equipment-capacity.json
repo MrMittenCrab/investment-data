@@ -1,0 +1,59 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Forecast shipment recovery relative to installed equipment throughput benchmarks",
+  "definition": "Million annual LTL shipments; 2026 estimate equals 9M2026 8.068m plus Q4 2025 2.561m × 0.988. FY2027–28 shipments grow 5.8714885% annually, followed by 4%, 3% and 3%. Equipment throughput benchmarks apply 2022 observed shipments per tractor and combined trailer to 2025 installed counts. Illustrative terminal growth headroom = 2025 shipments × 1.35.",
+  "data": [
+    {
+      "year": 2026,
+      "shipment_forecast_m": 10.598268,
+      "tractor_throughput_benchmark_m": 11.733189285080718,
+      "trailer_throughput_benchmark_m": 12.866427304847807,
+      "illustrative_terminal_headroom_m": 14.9472
+    },
+    {
+      "year": 2027,
+      "shipment_forecast_m": 11.220544089468815,
+      "tractor_throughput_benchmark_m": 11.733189285080718,
+      "trailer_throughput_benchmark_m": 12.866427304847807,
+      "illustrative_terminal_headroom_m": 14.9472
+    },
+    {
+      "year": 2028,
+      "shipment_forecast_m": 11.879357048124616,
+      "tractor_throughput_benchmark_m": 11.733189285080718,
+      "trailer_throughput_benchmark_m": 12.866427304847807,
+      "illustrative_terminal_headroom_m": 14.9472
+    },
+    {
+      "year": 2029,
+      "shipment_forecast_m": 12.354531330049602,
+      "tractor_throughput_benchmark_m": 11.733189285080718,
+      "trailer_throughput_benchmark_m": 12.866427304847807,
+      "illustrative_terminal_headroom_m": 14.9472
+    },
+    {
+      "year": 2030,
+      "shipment_forecast_m": 12.72516726995109,
+      "tractor_throughput_benchmark_m": 11.733189285080718,
+      "trailer_throughput_benchmark_m": 12.866427304847807,
+      "illustrative_terminal_headroom_m": 14.9472
+    },
+    {
+      "year": 2031,
+      "shipment_forecast_m": 13.106922288049622,
+      "tractor_throughput_benchmark_m": 11.733189285080718,
+      "trailer_throughput_benchmark_m": 12.866427304847807,
+      "illustrative_terminal_headroom_m": 14.9472
+    }
+  ],
+  "finding": "Forecast demand exceeds the historical throughput benchmark of the 2025 tractor fleet in 2028, before the illustrative terminal threshold.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+    "https://www.benzinga.com/news/26/10/62661061/old-dominion-freight-line-q3-2026-earnings-call-transcript",
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Forecast not observed shipments. 2025 fleet used as proxy for 2026; 2022 throughput not engineering capacity. Management reports excess door capacity, not equivalent shipment capacity; 35% growth is an illustrative interpretation, not a measured physical limit."
+}

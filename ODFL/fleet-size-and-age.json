@@ -1,0 +1,51 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Fleet size, equipment age and service-center count",
+  "definition": "Calendar-year shipment totals in millions; fleet and service-center counts at December 31. Age in years; shipments per tractor = annual shipments / year-end tractors.",
+  "data": [
+    {
+      "year": 2022,
+      "shipments_m": 12.989,
+      "service_centers": 255,
+      "tractors": 11274,
+      "tractor_age_years": 5.4,
+      "linehaul_trailers": 31252,
+      "linehaul_age_years": 7.7,
+      "pd_trailers": 14315,
+      "pd_age_years": 7.7,
+      "shipments_per_tractor": 1152.1199219442967
+    },
+    {
+      "year": 2024,
+      "shipments_m": 12.011,
+      "service_centers": 261,
+      "tractors": 11284,
+      "tractor_age_years": 4.3,
+      "linehaul_trailers": 31451,
+      "linehaul_age_years": 7.3,
+      "pd_trailers": 15263,
+      "pd_age_years": 7,
+      "shipments_per_tractor": 1064.427507975895
+    },
+    {
+      "year": 2025,
+      "shipments_m": 11.072,
+      "service_centers": 260,
+      "tractors": 10184,
+      "tractor_age_years": 3.9,
+      "linehaul_trailers": 30824,
+      "linehaul_age_years": 7.7,
+      "pd_trailers": 14313,
+      "pd_age_years": 6.6,
+      "shipments_per_tractor": 1087.1956009426551
+    }
+  ],
+  "finding": "The average tractor age fell while the fleet contracted; less recent investment is not proof of deteriorating equipment, but reduced installed capacity matters during recovery.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+    "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm",
+    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm"
+  ],
+  "limitations": "Year-end fleet counts are not period-average deployed equipment. Annual throughput varies by distance, freight mix, network balance and utilization."
+}
