@@ -16,10 +16,11 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M28 tests convergence beyond embedded FY27 margins; relative valuation discount reverses under historically referenced peer improvements even with conditional capital charge. No unconditional BUY adopted.",
+    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M29 confirms durable service differentiation but no identified incremental willingness-to-pay premium; linked price-volume erosion invalidates relative BUY targets at small shocks. No unconditional BUY adopted; further isolated pricing advocacy subordinated.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
-    "competitor_convergence_diagnostic": "28"
+    "competitor_convergence_diagnostic": "28",
+    "pricing_power_diagnostic": "29"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -1462,6 +1463,200 @@
       "limitation": "Historical replay and restoration are diagnostic targets, not estimates of convergence probability. Fixed XPO segment weights/residual, mismatched consolidation scope, shipment mix, future capital returns and terminal assumptions unverified; capital charge may overlap growth capex and is explicitly conditional. No modeled feedback from peers' growth to ODFL share/pricing. Relative parity is same-date conditional market-price diagnostic, not intrinsic value or a 12-month forecast. No rating adopted.",
       "artifact": "28_ODFL_Competitive_Convergence.html",
       "sha256": "3b107bf5526eb991c9ce7d127429ced26e08a7da07b5883a2426676cab5ff8c6"
+    },
+    {
+      "id": "29",
+      "title": "Pricing power and customer economics",
+      "parents": [
+        "13",
+        "14",
+        "23",
+        "25",
+        "26",
+        "28"
+      ],
+      "method": "Retain exact M28 engine and M25/M26 baseline. Matched calendar-quarter ex-fuel yield comparison is mix-affected. Customer total-cost mechanism; link WTP level shift s to price multiplier (1+s)^a and volume multiplier (1+s)^(elasticity*(1-a)); phase shock over two years, maintain permanent level shift not extra annual growth. EBIT adjustment=.45*base exfuel revenue*(volume-1)+price retention*base exfuel revenue*volume*(price-1); fuel scales with volume. Explicit physical investment and D&A fixed, NWC adjusted by .025*change in revenue differential; terminal base reinvestment retained with NWC adjustment. Positive WTP shock only price-only, no additional volumes without capital model. No change to principal assumptions.",
+      "inputs": {
+        "q3_yield_columns": [
+          "year",
+          "ODFL_exfuel_usd_per_cwt",
+          "XPO_exfuel_usd_per_cwt",
+          "SAIA_exfuel_usd_per_cwt"
+        ],
+        "q3_yield_rows": [
+          [
+            2023,
+            26.29,
+            22.81,
+            21.39
+          ],
+          [
+            2024,
+            27.49,
+            24.34,
+            21.75
+          ],
+          [
+            2025,
+            28.78,
+            25.77,
+            21.72
+          ],
+          [
+            2026,
+            30.25,
+            26.7,
+            21.25
+          ]
+        ],
+        "observed_relative_yield_ratio_change_2023_25": -0.0310283511290812,
+        "diagnostic_shock": -0.0310283511290812,
+        "phase_years": 2,
+        "pass_to_price": 0.5,
+        "conditional_elasticity": 1,
+        "incremental_price_retention": 1,
+        "volume_incremental_ebit": 0.45,
+        "odfl_on_time_pct": 99,
+        "odfl_claims_ratio_pct": 0.1,
+        "xpo_claims_ratio_2025_pct": 0.3,
+        "xpo_claims_ratio_q3_2026_pct_upper": 0.2,
+        "illustrative_same_weight_lb": 1486,
+        "peer_ev_ebit": 18.903542678165245
+      },
+      "outputs": {
+        "odfl_premiums_vs_xpo": [
+          0.15256466462078033,
+          0.12941659819227613,
+          0.11680248350795508,
+          0.13295880149812733
+        ],
+        "odfl_premiums_vs_saia": [
+          0.2290790088826553,
+          0.26390804597701134,
+          0.3250460405156539,
+          0.42352941176470593
+        ],
+        "illustrative_price_gap_usd": 52.753,
+        "case_columns": [
+          "case",
+          "dcf_target",
+          "pe_target",
+          "peer_target",
+          "eps_2028"
+        ],
+        "cases": [
+          [
+            "baseline",
+            136.471237564561,
+            206.28882611906084,
+            203.98974328697835,
+            7.951778049276438
+          ],
+          [
+            "price_only",
+            122.17964264504937,
+            188.60123853831576,
+            186.61018438616713,
+            7.269977811642395
+          ],
+          [
+            "shared",
+            126.15678388251258,
+            193.50365324158415,
+            191.4305857017081,
+            7.458950304041961
+          ],
+          [
+            "volume_only",
+            130.07240152724347,
+            198.32941170772554,
+            196.1762305161489,
+            7.644967942341118
+          ],
+          [
+            "shared_elasticity_2",
+            123.09197554093032,
+            189.6925010559529,
+            187.6881385565506,
+            7.3120425104290225
+          ],
+          [
+            "shared_45pct_price_retention",
+            130.06808163052062,
+            198.32941170772554,
+            196.17515917293196,
+            7.644967942341118
+          ],
+          [
+            "shared_5pct_multiple_compression",
+            126.15678388251258,
+            183.82847057950494,
+            182.07248473302718,
+            7.458950304041961
+          ],
+          [
+            "5pct_erosion_shared",
+            119.88131270227355,
+            185.72516386496142,
+            183.78932462641922,
+            7.159114281678541
+          ],
+          [
+            "2pct_gain_price_only",
+            145.683196562999,
+            217.68974620479983,
+            215.1921167734137,
+            8.391247252649627
+          ]
+        ],
+        "reverse_price_only_pe_hurdle_shock": -0.007043863282724938,
+        "reverse_price_only_peer_hurdle_shock": -0.0030640708222353097,
+        "reverse_price_only_dcf_hurdle_shock": 0.14286269065373924,
+        "reverse_price_only_dcf_spot_match_shock": 0.12021042261270243,
+        "reverse_price_only_dcf_hurdle_45pct_retention_shock": 0.3186456229376763,
+        "reverse_full_retention_dcf_buy_margin_2028": 0.37045999833939774
+      },
+      "status": "pricing_power_diagnostic_not_adopted",
+      "validation": "Exact M28 HTML SHA-256 matched register; embedded engine retained; zero-shock M25/M26 targets exactly reproduced; independent Python matched 45 outputs across 9 cases; Node roots checked; Chromium default/edit/invalid/reset and 32 annual rows passed via set_content. Historical raw modules incomplete. Economic parameters remain unverified.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000095017024116488/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+        "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119828/tm2628363d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+        "https://investors.xpo.com/node/21906/ixbrl-viewer",
+        "https://stockanalysis.com/stocks/xpo/transcripts/719847-q3-2026/",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000095017024117401/saia-20240930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+        "https://www.freightwaves.com/news/ltl-survey-old-dominion-daylight-transport-take-home-top-honors-again",
+        "https://www.sciencedirect.com/science/article/pii/S1366554509001240"
+      ],
+      "limitation": "Aggregate yield not matched-lane base price; claims/revenue not frequency; no causal WTP or elasticity identified. Historical relative yield contraction scales hypothetical shock only; fixed physical investment, phased level shock, post-2031 exfuel share, incremental price/volume EBIT retention and terminal investment remain diagnostic. Upside reverse tests deliberately relax inherited margin ceiling, not forecasts. Inherited timing and repurchase approximations unchanged. No probability or rating adopted.",
+      "artifact": "29_ODFL_Pricing_Power_and_Customer_Economics.html",
+      "sha256": "a6a771b9aacb7870226ee70008e6e7cfd54b49ba85cc45a6ef35056e01148883"
     }
   ],
   "unresolved": [
@@ -1474,11 +1669,12 @@
     "M26: obtain consistent forward EBIT/EBITDA and comparable peer cash-flow forecasts; establish economic justification of market multiple, not simply relative pricing. Browser interaction test not completed.",
     "M27: recover full original HTML bytes for 01–16 and revision files; identifiers now recorded. Reconcile exact historical assumptions, output timing and conflicting unit economics; do not substitute inferred findings.",
     "M27: use consistent forward GAAP/adjusted measures and independent peer-specific margin, capital and growth forecasts before treating controlled DCF differences as intrinsic mispricing; XPO segment scope and lease treatment require explicit validation.",
-    "M28: historical-reference competitor improvements reverse relative discount; determine independently attainable incremental margins and associated reinvestment with comparable segment and cohort evidence before adoption. Consider competitor growth feedback on ODFL share and pricing. Do not equate conditional parity price with 12-month target."
+    "M28: historical-reference competitor improvements reverse relative discount; determine independently attainable incremental margins and associated reinvestment with comparable segment and cohort evidence before adoption. Consider competitor growth feedback on ODFL share and pricing. Do not equate conditional parity price with 12-month target.",
+    "M29: service advantage evidenced; matched-lane rate/choice/retention, customer disruption loss and causal WTP elasticity not disclosed. Do not add a pricing premium already embedded in yield. Small erosion breaks conditional BUY; DCF requires extraordinary uplift. Subordinate further isolated service-premium optimization; revisit overall decision criteria and remaining material specification risk."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M28 preserved all M01–27 entries, reproduced M27 calculations with exact source hash, cross-checked new outputs in Python and tested browser interactions. Missing original HTML 01–16 remains flagged.",
+    "validation": "M29 preserved all M01–28 entries; exact M28 engine recovered; zero-shock reconciliation, independent Python and browser interaction checks passed. Original HTML 01–16 unavailable.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
