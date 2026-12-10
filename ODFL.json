@@ -3566,8 +3566,46 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "6e93c4d1c70a04f955f96ff6f525c8b250294bcf",
-    "exhibits": 29,
-    "note": "Eight additional self-contained datasets; one archived macro observation and dependent YoY values reconciled to uploaded EIC. No images or workbook stored in repository."
+    "snapshot_commit": "ccf66ed4d48a743ff62e0dd49f63e2c021f1fafa",
+    "exhibits": 31,
+    "note": "29 previous standalone exhibits plus two verified M36 group-base/recovery comparison and FY2028 EPS bridge datasets; report figures use workbook data. No images or workbook stored in repository."
+  },
+  "report_synthesis": {
+    "artifact": "ODFL_Equity_Research_Report_Provisional.docx",
+    "sha256": "71b946936a2156c5f8fe4818deb17c0584737e574eb11e98592bd38eac639cb0",
+    "as_of": "2026-11-30",
+    "workbook": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx",
+    "workbook_sha256": "fd9a2e9a6f152417a31ddbf750b6fd5b1ae159cc0fa80957d5b7b6cb8aea4cd0",
+    "model_module": "36",
+    "pages": 15,
+    "new_figures": [
+      {
+        "dataset": "revenue-growth-composition",
+        "worksheet": "Pitch Earnings A7:I9"
+      },
+      {
+        "dataset": "operating-margins-by-carrier",
+        "worksheet": "Pitch Competition A7:D10"
+      },
+      {
+        "dataset": "shipment-recovery-and-equipment-capacity",
+        "worksheet": "Pitch Capacity A30:E35"
+      },
+      {
+        "dataset": "fy2028-earnings-bridge-group-base-to-recovery",
+        "worksheet": "C Reconciliation B41:B47"
+      },
+      {
+        "dataset": "earnings-surprises-and-market-reactions",
+        "worksheet": "Pitch Market A28:M31"
+      },
+      {
+        "dataset": "valuation-method-reconciliation",
+        "worksheet": "Pitch Market A97:D102"
+      }
+    ],
+    "status": "provisional_report_no_new_valuation",
+    "validation": "Workbook hash matches M36; 16 cached valuation tie-outs and EPS reconciliation verified; DCF bridge component sum and EV-to-equity bridge checked; report rendered to 15 pages and visually reviewed. Preserved original business, industry and Member B forecast content; updated stale handoff text and cutoff note. No new forecasts or rating adopted.",
+    "limitations": "Original HTML 01–16 unavailable; historical forecast vintages and economic validation remain incomplete. Report uses current integrated workbook rather than initiating another model. Group base remains independent, and final group rating is unresolved."
   }
 }
