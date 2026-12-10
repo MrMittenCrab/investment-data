@@ -1,0 +1,106 @@
+{
+  "ticker": "3382.T",
+  "as_of": "2024-11-18",
+  "sources": [
+    {
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+      "locator": "pp.8–9 bidder funding and regulation; p.3 Table A debt/EBITDA target; Exhibit 4 p.16 balance sheet; Exhibit 7 p.19 ACT rating; Exhibit 9 p.21 forecast EBITDA; Exhibit 11 p.23 EBIT and annual FCFF",
+      "role": "Case-reported transaction facts and operating forecasts"
+    }
+  ],
+  "limitations": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations.",
+  "model_module": "05",
+  "title": "Conventional amortization consumes or exceeds the target's entire forecast FCFF before legacy debt service",
+  "definition": "Case Exhibit 11 annual FCFF vs level annual debt service on ¥6tn at illustrative coupons and maturities. Full tax-shield sensitivity first year only; no shield in base.",
+  "data": {
+    "years": [
+      "FY2024 ending Feb 2025",
+      "FY2025 ending Feb 2026",
+      "FY2026 ending Feb 2027",
+      "FY2027 ending Feb 2028",
+      "FY2028 ending Feb 2029"
+    ],
+    "fcff_jpy_bn": [
+      358.5,
+      368.6,
+      388.5,
+      376.1,
+      371.5
+    ],
+    "scenarios": [
+      {
+        "rate_pct": 0,
+        "initial_new_interest_jpy_bn": 0,
+        "EBIT_to_new_interest_x": null,
+        "level_debt_service_10y_jpy_bn": 600,
+        "level_debt_service_15y_jpy_bn": 400,
+        "level_debt_service_20y_jpy_bn": 300,
+        "remaining_fcff_20y_before_legacy_jpy_bn": 58.5,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 58.5
+      },
+      {
+        "rate_pct": 1,
+        "initial_new_interest_jpy_bn": 60,
+        "EBIT_to_new_interest_x": 9.69,
+        "level_debt_service_10y_jpy_bn": 633.492459307028,
+        "level_debt_service_15y_jpy_bn": 432.7426811094456,
+        "level_debt_service_20y_jpy_bn": 332.4918893433079,
+        "remaining_fcff_20y_before_legacy_jpy_bn": 26.00811065669211,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 45.80811065669212
+      },
+      {
+        "rate_pct": 2,
+        "initial_new_interest_jpy_bn": 120,
+        "EBIT_to_new_interest_x": 4.845,
+        "level_debt_service_10y_jpy_bn": 667.9591671918981,
+        "level_debt_service_15y_jpy_bn": 466.9528335014644,
+        "level_debt_service_20y_jpy_bn": 366.94030875174207,
+        "remaining_fcff_20y_before_legacy_jpy_bn": -8.440308751742066,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 31.159691248257957
+      },
+      {
+        "rate_pct": 3,
+        "initial_new_interest_jpy_bn": 180,
+        "EBIT_to_new_interest_x": 3.23,
+        "level_debt_service_10y_jpy_bn": 703.3830396309571,
+        "level_debt_service_15y_jpy_bn": 502.59948277372797,
+        "level_debt_service_20y_jpy_bn": 403.29424558115454,
+        "remaining_fcff_20y_before_legacy_jpy_bn": -44.79424558115454,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 14.605754418845436
+      },
+      {
+        "rate_pct": 4,
+        "initial_new_interest_jpy_bn": 240,
+        "EBIT_to_new_interest_x": 2.4225,
+        "level_debt_service_10y_jpy_bn": 739.7456659808186,
+        "level_debt_service_15y_jpy_bn": 539.6466022258389,
+        "level_debt_service_20y_jpy_bn": 441.4905019717731,
+        "remaining_fcff_20y_before_legacy_jpy_bn": -82.99050197177309,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -3.7905019717730966
+      },
+      {
+        "rate_pct": 5,
+        "initial_new_interest_jpy_bn": 300,
+        "EBIT_to_new_interest_x": 1.938,
+        "level_debt_service_10y_jpy_bn": 777.0274497927396,
+        "level_debt_service_15y_jpy_bn": 578.053725655466,
+        "level_debt_service_20y_jpy_bn": 481.4555231441477,
+        "remaining_fcff_20y_before_legacy_jpy_bn": -122.95552314414772,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -23.95552314414772
+      },
+      {
+        "rate_pct": 6,
+        "initial_new_interest_jpy_bn": 360,
+        "EBIT_to_new_interest_x": 1.615,
+        "level_debt_service_10y_jpy_bn": 815.2077493223023,
+        "level_debt_service_15y_jpy_bn": 617.7765837318759,
+        "level_debt_service_20y_jpy_bn": 523.1073418611085,
+        "remaining_fcff_20y_before_legacy_jpy_bn": -164.60734186110847,
+        "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -45.807341861108455
+      }
+    ],
+    "principal_only_years_at_mean_fcff": 16.10133104336625,
+    "level_20y_max_rate_pct_before_legacy": 1.7600925014752162
+  },
+  "finding": "At 3%, 20-year debt service is ¥403.3bn versus annual forecast FCFF ¥358.5–388.5bn. Full first-year interest tax shield would leave only ¥14.6bn before legacy service."
+}
