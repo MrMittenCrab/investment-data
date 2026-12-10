@@ -1,0 +1,66 @@
+{
+  "ticker": "ODFL",
+  "title": "Carrier redistribution did not produce sustained higher top-ten concentration",
+  "as_of": "2026-11-30",
+  "definition": "Reported survey revenue USD m, CR10 and ODFL survey share percent, 2020–25.",
+  "data": [
+    {
+      "year": 2020,
+      "market_usd_m": 42105,
+      "top10_usd_m": 32192,
+      "ODFL_LTL_usd_m": 3961,
+      "CR10_pct": 76.46,
+      "ODFL_share_pct": 9.41
+    },
+    {
+      "year": 2021,
+      "market_usd_m": 50702,
+      "top10_usd_m": 38713,
+      "ODFL_LTL_usd_m": 5177,
+      "CR10_pct": 76.35,
+      "ODFL_share_pct": 10.21
+    },
+    {
+      "year": 2022,
+      "market_usd_m": 57678,
+      "top10_usd_m": 43963,
+      "ODFL_LTL_usd_m": 6177,
+      "CR10_pct": 76.22,
+      "ODFL_share_pct": 10.71
+    },
+    {
+      "year": 2023,
+      "market_usd_m": 52349,
+      "top10_usd_m": 39164,
+      "ODFL_LTL_usd_m": 5805,
+      "CR10_pct": 74.81,
+      "ODFL_share_pct": 11.09
+    },
+    {
+      "year": 2024,
+      "market_usd_m": 52803,
+      "top10_usd_m": 40140,
+      "ODFL_LTL_usd_m": 5761,
+      "CR10_pct": 76.02,
+      "ODFL_share_pct": 10.91
+    },
+    {
+      "year": 2025,
+      "market_usd_m": 51807,
+      "top10_usd_m": 39185,
+      "ODFL_LTL_usd_m": 5446,
+      "CR10_pct": 75.64,
+      "ODFL_share_pct": 10.51
+    }
+  ],
+  "finding": "CR10 remained near 75–76%; ODFL share rose through 2023 and then declined to 10.51% in 2025.",
+  "sources": [
+    {
+      "title": "11_ODFL_Industry_Consolidation.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read",
+      "module": "11"
+    },
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Survey scope and carrier composition differ across years; concentration is revenue-based, not lane capacity. Source survey observations as archived, not reverified."
+}

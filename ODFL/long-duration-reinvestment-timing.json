@@ -1,0 +1,70 @@
+{
+  "ticker": "ODFL",
+  "title": "Long-duration DCF remains sensitive to reinvestment and risk",
+  "as_of": "2026-11-30",
+  "definition": "Historical M08/M09 scenarios, spot and 12-month prices USD; growth and ROIC percent. M09 contemporaneous delta-NOPAT reinvestment; different timing and WACC distinguish scenarios.",
+  "data": [
+    {
+      "scenario": "Neutral extension",
+      "end_year": 2046,
+      "market_CAGR_pct": 4,
+      "end_share_pct": 15,
+      "incremental_ROIC_pct": 20,
+      "M08_spot_DCF_usd": 99.79,
+      "M09_spot_DCF_usd": 100.96,
+      "M09_12m_DCF_usd": 110.32,
+      "industry_WACC_spot_DCF_usd": 124.75,
+      "industry_WACC_12m_DCF_usd": 135.07,
+      "peak_capex_sales_pct": 12.37
+    },
+    {
+      "scenario": "Favorable",
+      "end_year": 2046,
+      "market_CAGR_pct": 5,
+      "end_share_pct": 20,
+      "incremental_ROIC_pct": 25,
+      "M08_spot_DCF_usd": 137.43,
+      "M09_spot_DCF_usd": 139.8,
+      "M09_12m_DCF_usd": 153.02,
+      "industry_WACC_spot_DCF_usd": 176.86,
+      "industry_WACC_12m_DCF_usd": 191.75,
+      "peak_capex_sales_pct": 13.58
+    },
+    {
+      "scenario": "Stretch",
+      "end_year": 2051,
+      "market_CAGR_pct": 5.5,
+      "end_share_pct": 25,
+      "incremental_ROIC_pct": 30,
+      "M08_spot_DCF_usd": 168.3,
+      "M09_spot_DCF_usd": 171.6,
+      "M09_12m_DCF_usd": 187.97,
+      "industry_WACC_spot_DCF_usd": 222.94,
+      "industry_WACC_12m_DCF_usd": 241.87,
+      "peak_capex_sales_pct": 13.24
+    },
+    {
+      "scenario": "Extreme",
+      "end_year": 2051,
+      "market_CAGR_pct": 6,
+      "end_share_pct": 30,
+      "incremental_ROIC_pct": 30,
+      "M08_spot_DCF_usd": 196.63,
+      "M09_spot_DCF_usd": 201.74,
+      "M09_12m_DCF_usd": 221.09,
+      "industry_WACC_spot_DCF_usd": 266.9,
+      "industry_WACC_12m_DCF_usd": 289.68,
+      "peak_capex_sales_pct": 14.78
+    }
+  ],
+  "finding": "The favorable case improves from $137.43 spot to $139.80 spot after reinvestment timing revision; $153.02 at 12 months remains below the original hurdle.",
+  "sources": [
+    {
+      "title": "09_ODFL_Model_Validation_and_Decision.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read",
+      "module": "9"
+    },
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Historical model, not principal forecast. Spot and target-date prices are distinct. Constant net cash/shares and assumed interim distributions; scenario inputs not probabilities."
+}

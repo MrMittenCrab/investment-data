@@ -1,0 +1,58 @@
+{
+  "ticker": "ODFL",
+  "title": "Higher relative yields have not prevented a decline in shipment share among three carriers",
+  "as_of": "2026-11-30",
+  "definition": "Daily shipments and sample share among ODFL, XPO and Saia; ex-fuel yield USD per cwt; unavailable observations null.",
+  "data": [
+    {
+      "period": "FY 2024",
+      "ODFL_shipments_day": 47288,
+      "XPO_shipments_day": 51508,
+      "SAIA_shipments_day": 35386,
+      "ODFL_sample_share_pct": 35.24,
+      "ODFL_exfuel_usd_cwt": 27.13,
+      "XPO_exfuel_usd_cwt": 23.94,
+      "SAIA_exfuel_usd_cwt": 21.9
+    },
+    {
+      "period": "FY 2025",
+      "ODFL_shipments_day": 43762,
+      "XPO_shipments_day": 49420,
+      "SAIA_shipments_day": 35292,
+      "ODFL_sample_share_pct": 34.06,
+      "ODFL_exfuel_usd_cwt": 28.42,
+      "XPO_exfuel_usd_cwt": 25.39,
+      "SAIA_exfuel_usd_cwt": 21.58
+    },
+    {
+      "period": "Q3 2025",
+      "ODFL_shipments_day": 44201,
+      "XPO_shipments_day": 50094,
+      "SAIA_shipments_day": 36450,
+      "ODFL_sample_share_pct": 33.81,
+      "ODFL_exfuel_usd_cwt": 28.78,
+      "XPO_exfuel_usd_cwt": null,
+      "SAIA_exfuel_usd_cwt": 21.72
+    },
+    {
+      "period": "Q3 2026",
+      "ODFL_shipments_day": 43332,
+      "XPO_shipments_day": 52988,
+      "SAIA_shipments_day": 36730,
+      "ODFL_sample_share_pct": 32.57,
+      "ODFL_exfuel_usd_cwt": 30.25,
+      "XPO_exfuel_usd_cwt": null,
+      "SAIA_exfuel_usd_cwt": 21.25
+    }
+  ],
+  "finding": "ODFL sample shipment share falls from 35.24% FY2024 to 32.57% Q3 2026 despite higher reported yields.",
+  "sources": [
+    {
+      "title": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read",
+      "module": "14"
+    },
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Not national market share or customer wallet share; no matched-lane/account observations; Q3 and full-year periods differ."
+}

@@ -12,26 +12,30 @@
     },
     {
       "stage": 1,
-      "label": "M25 intermediate stage 1",
+      "label": "Regional share rate; 5% industry growth, peak k",
       "target_price_usd": 156.8510525362514,
       "change_from_previous_usd": -23.023872931110617
     },
     {
       "stage": 2,
-      "label": "M25 intermediate stage 2",
+      "label": "3.9% industry growth; peak k",
       "target_price_usd": 142.13440710688621,
       "change_from_previous_usd": -14.716645429365173
     },
     {
       "stage": 3,
-      "label": "M25 consolidated DCF",
+      "label": "3.9% industry growth; normalized k",
       "target_price_usd": 136.471237564561,
       "change_from_previous_usd": -5.663169542325221
     }
   ],
-  "finding": "Cumulative change: $-43.40 per share; M25 revises regional share trajectory, industry growth and net capital intensity.",
+  "finding": "Recalibrating share growth, then industry growth, then capital intensity reduces the 12-month DCF from $179.87 to $136.47. Attribution is sequential and order-dependent.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json"
+    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
+    {
+      "title": "25_ODFL_Consolidated_Valuation.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read"
+    }
   ],
-  "limitations": "Exact attribution of each intermediate step to a specific parameter is not recovered from the register; labels deliberately do not assign causal increments. Recorded outputs, not a new DCF execution."
+  "limitations": "Stage labels verified against original M25 HTML definitions of old, step1, step2 and current. Recorded outputs not newly re-executed; interactions make attribution order-dependent."
 }

@@ -1,0 +1,58 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL's operating margin reflects both yield and lower combined labor and purchased transport costs",
+  "as_of": "2026-11-30",
+  "definition": "FY2025 operating expense composition as percent of revenue; FedEx fiscal year ends May; scope follows source table.",
+  "data": [
+    {
+      "carrier": "ODFL",
+      "revenue_usd_m": 5496.4,
+      "EBIT_margin_pct": 24.76,
+      "labor_pct": 47.95,
+      "purchased_transport_pct": 2,
+      "combined_pct": 49.95,
+      "DA_pct": 6.63,
+      "residual_pct": 18.65
+    },
+    {
+      "carrier": "XPO North American LTL",
+      "revenue_usd_m": 4832,
+      "EBIT_margin_pct": 15.5,
+      "labor_pct": 52.15,
+      "purchased_transport_pct": 2.55,
+      "combined_pct": 54.7,
+      "DA_pct": 7.88,
+      "residual_pct": 21.92
+    },
+    {
+      "carrier": "Saia",
+      "revenue_usd_m": 3234.3,
+      "EBIT_margin_pct": 10.89,
+      "labor_pct": 48.85,
+      "purchased_transport_pct": 7.25,
+      "combined_pct": 56.1,
+      "DA_pct": 7.69,
+      "residual_pct": 25.33
+    },
+    {
+      "carrier": "FedEx Freight (FY May)",
+      "revenue_usd_m": 8892,
+      "EBIT_margin_pct": 16.75,
+      "labor_pct": 43.47,
+      "purchased_transport_pct": 9.08,
+      "combined_pct": 52.54,
+      "DA_pct": 4.68,
+      "residual_pct": 26.03
+    }
+  ],
+  "finding": "ODFL's combined labor/purchased transport is 49.95% versus XPO 54.70% and Saia 56.10%; residual costs also differ.",
+  "sources": [
+    {
+      "title": "13_ODFL_Comparative_Unit_Economics.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read",
+      "module": "13"
+    },
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Consolidated/segment and fiscal-year scope vary; residual category not a matched cost measure; mix and haul differences not controlled."
+}

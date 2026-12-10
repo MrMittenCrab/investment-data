@@ -1,0 +1,42 @@
+{
+  "ticker": "ODFL",
+  "title": "Unit revenue and cost growth spreads vary across the cycle",
+  "as_of": "2026-11-30",
+  "definition": "Revenue and cost per shipment CAGR (percent) or year-on-year Q3 growth; spread in percentage points.",
+  "data": [
+    {
+      "period": "2020–2022",
+      "revenue_per_shipment_growth_pct": 14.22,
+      "cost_per_shipment_growth_pct": 9.08,
+      "spread_pp": 5.14
+    },
+    {
+      "period": "2022–2025",
+      "revenue_per_shipment_growth_pct": 0.99,
+      "cost_per_shipment_growth_pct": 3.16,
+      "spread_pp": -2.17
+    },
+    {
+      "period": "2020–2025",
+      "revenue_per_shipment_growth_pct": 6.09,
+      "cost_per_shipment_growth_pct": 5.49,
+      "spread_pp": 0.6
+    },
+    {
+      "period": "Q3 2025–Q3 2026",
+      "revenue_per_shipment_growth_pct": 15.38,
+      "cost_per_shipment_growth_pct": 11.04,
+      "spread_pp": 4.35
+    }
+  ],
+  "finding": "The 2020–25 spread of 0.60pp masks a negative 2022–25 spread of 2.17pp.",
+  "sources": [
+    {
+      "title": "13_ODFL_Comparative_Unit_Economics.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read",
+      "module": "13"
+    },
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Gross revenue per shipment is mix/fuel affected; not matched-lane price or long-term cost efficiency estimate."
+}

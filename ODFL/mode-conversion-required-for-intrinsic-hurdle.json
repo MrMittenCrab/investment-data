@@ -1,0 +1,28 @@
+{
+  "ticker": "ODFL",
+  "title": "Truckload conversion required to clear the original hurdle exceeds demonstrated adoption",
+  "as_of": "2026-11-30",
+  "definition": "Historical M16 reverse-solved cumulative permanent conversion of counterfactual annual truckload spending, at 20% ODFL capture; old $202.27 price hurdle.",
+  "data": [
+    {
+      "core_share_2046_pct": 18,
+      "capture_pct": 20,
+      "required_conversion_pct": 7.83
+    },
+    {
+      "core_share_2046_pct": 20,
+      "capture_pct": 20,
+      "required_conversion_pct": 4.62
+    }
+  ],
+  "finding": "Higher existing-market share reduces the incremental conversion needed, but no empirical permanent conversion estimate supports either threshold.",
+  "sources": [
+    {
+      "title": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
+      "location": "ChatGPT Library / Rulesmith; original HTML source read",
+      "module": "16"
+    },
+    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+  ],
+  "limitations": "Additional conversion beyond existing growth; conditional timing, price parity, operating margin and investment assumptions; not annual adoption or current principal forecast."
+}
