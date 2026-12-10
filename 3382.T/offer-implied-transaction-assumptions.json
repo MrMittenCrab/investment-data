@@ -1,0 +1,81 @@
+{
+  "ticker": "3382.T",
+  "title": "Matching J. Ito requires a transaction multiple above the broad retail benchmark and an overseas multiple beyond the SOTP stress grid",
+  "as_of": "2024-11-18",
+  "definition": "Acquisition premium over ¥1,801 unaffected price; implied EV/forecast FY24 EBITDA and required overseas segment multiple at fixed domestic multiples, other segments and net debt.",
+  "data": {
+    "offers": [
+      {
+        "bidder": "ACT",
+        "offer_jpy_per_share": 2809,
+        "premium_to_unaffected_pct": 55.968906163242636,
+        "implied_EV_jpy_bn": 10216.3214,
+        "implied_EV_EBITDA": 9.270709074410163,
+        "required_overseas_multiple_by_domestic_multiple": [
+          {
+            "domestic_multiple": 6,
+            "overseas_multiple": 11.671483053435116
+          },
+          {
+            "domestic_multiple": 7,
+            "overseas_multiple": 11.129498320610688
+          },
+          {
+            "domestic_multiple": 8,
+            "overseas_multiple": 10.58751358778626
+          }
+        ]
+      },
+      {
+        "bidder": "J. Ito",
+        "offer_jpy_per_share": 3405,
+        "premium_to_unaffected_pct": 89.06163242642977,
+        "implied_EV_jpy_bn": 11768.663,
+        "implied_EV_EBITDA": 10.679367513611616,
+        "required_overseas_multiple_by_domestic_multiple": [
+          {
+            "domestic_multiple": 6,
+            "overseas_multiple": 14.041470229007635
+          },
+          {
+            "domestic_multiple": 7,
+            "overseas_multiple": 13.499485496183206
+          },
+          {
+            "domestic_multiple": 8,
+            "overseas_multiple": 12.95750076335878
+          }
+        ]
+      }
+    ],
+    "benchmarks": {
+      "acquisition_premium_median_pct": 34,
+      "acquisition_premium_upper_quartile_pct": 50,
+      "ACT_precedent_median": 8.3,
+      "broader_transaction_multiple_range": [
+        6,
+        10
+      ],
+      "analyst_overseas_multiple_range": [
+        6.6,
+        10.2
+      ],
+      "sotp_full_grid_max_jpy_per_share": 3164.2094755432695
+    }
+  },
+  "finding": "ACT implies 9.27x transaction EV/EBITDA and J. Ito 10.68x. At domestic 7x, required overseas multiples are 11.13x and 13.50x, compared with analysts' 10.2x upper bound.",
+  "sources": [
+    {
+      "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+      "locator": "Table B p.10; pp.10–11 benchmark ranges; Exhibits 8–11 pp.20–23; revision 2026-01-26",
+      "role": "Historical offers, comparable transaction metrics, analyst segment multiples, DCF stress scenarios"
+    },
+    {
+      "title": "FINA5220_Assignment_5_Q3.xlsx",
+      "locator": "Ex 8 Price Premia F7:F9; Ex 9 Multiples F8:F15; Ex 10 SoTP Valuation E9:G19; Ex 11 DCF Valuation D32",
+      "role": "Stored source inputs and valuation output reconciliation"
+    }
+  ],
+  "limitations": "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here.",
+  "model_module": "04"
+}
