@@ -1,0 +1,43 @@
+{
+  "ticker": "3382.T",
+  "as_of": "2024-11-18",
+  "sources": [
+    {
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+      "locator": "pp.8–9 bidder funding and regulation; p.3 Table A debt/EBITDA target; Exhibit 4 p.16 balance sheet; Exhibit 7 p.19 ACT rating; Exhibit 9 p.21 forecast EBITDA; Exhibit 11 p.23 EBIT and annual FCFF",
+      "role": "Case-reported transaction facts and operating forecasts"
+    }
+  ],
+  "limitations": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations.",
+  "model_module": "05",
+  "title": "The proposed MBO requires ¥3tn of additional funding and raises gross leverage to 9.41x",
+  "definition": "Reported rounded consideration and exploratory debt in JPY bn; gross debt includes leases; cash held constant, incremental borrowing, Exhibit 9 forecast EBITDA denominator.",
+  "data": {
+    "funding": {
+      "reported_consideration_jpy_bn": 9000,
+      "exploratory_new_debt_jpy_bn": 6000,
+      "other_funding_residual_jpy_bn": 3000,
+      "debt_fraction_pct": 66.66666666666667,
+      "new_debt_to_EBITDA": 5.44464609800363
+    },
+    "leverage": [
+      {
+        "scenario": "Standalone",
+        "gross_debt_jpy_bn": 4370,
+        "net_debt_jpy_bn": 2900,
+        "gross_debt_ebitda": 3.9655172413793105,
+        "net_debt_ebitda": 2.6315789473684212
+      },
+      {
+        "scenario": "MBO, new borrowing incremental",
+        "gross_debt_jpy_bn": 10370,
+        "net_debt_jpy_bn": 8900,
+        "gross_debt_ebitda": 9.41016333938294,
+        "net_debt_ebitda": 8.07622504537205
+      }
+    ],
+    "alternative_dcf_ebitda_jpy_bn": 1000.2,
+    "pro_forma_gross_to_dcf_ebitda": 10.367926414717056
+  },
+  "finding": "¥6tn prospective borrowing funds two-thirds of the reported ¥9tn consideration. With legacy debt unchanged gross debt/EBITDA rises from 3.97x to 9.41x."
+}
