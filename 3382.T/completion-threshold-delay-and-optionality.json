@@ -1,0 +1,98 @@
+{
+  "ticker": "3382.T",
+  "as_of": "2024-11-18",
+  "sources": [
+    {
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+      "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+      "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+    },
+    {
+      "title": "FINA5220 Financial Data Analysis Assignment Five",
+      "locator": "Q2",
+      "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+    },
+    {
+      "title": "3382.T model register",
+      "locator": "M01, M03, M04 and M05",
+      "role": "Prior valuation and financing calculations; internal provenance only"
+    }
+  ],
+  "limitations": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates.",
+  "model_module": "06",
+  "title": "Preserving ACT as an alternative lowers the hurdle for pursuing J. Ito",
+  "definition": "Separate illustrative sensitivities: discount successful cash offers at 5% with fixed present fallback, or retain an ACT rescue opportunity conditional on Ito failure with no delay/cost.",
+  "data": {
+    "timing": [
+      {
+        "ACT_years": 0.5,
+        "Ito_years": 0.5,
+        "discount_rate_pct": 5,
+        "ACT_offer_PV": 2741.3033049124297,
+        "Ito_offer_PV": 3322.939748389755,
+        "relative_threshold": 0.36142833204539765,
+        "ito_threshold_if_ACT_80pct": 0.28914266563631813
+      },
+      {
+        "ACT_years": 0.5,
+        "Ito_years": 1,
+        "discount_rate_pct": 5,
+        "ACT_offer_PV": 2741.3033049124297,
+        "Ito_offer_PV": 3242.8571428571427,
+        "relative_threshold": 0.3962689874045182,
+        "ito_threshold_if_ACT_80pct": 0.3170151899236146
+      },
+      {
+        "ACT_years": 0.5,
+        "Ito_years": 1.5,
+        "discount_rate_pct": 5,
+        "ACT_offer_PV": 2741.3033049124297,
+        "Ito_offer_PV": 3164.7045222759575,
+        "relative_threshold": 0.4374187012306026,
+        "ito_threshold_if_ACT_80pct": 0.3499349609844821
+      },
+      {
+        "ACT_years": 0.5,
+        "Ito_years": 2,
+        "discount_rate_pct": 5,
+        "ACT_offer_PV": 2741.3033049124297,
+        "Ito_offer_PV": 3088.4353741496598,
+        "relative_threshold": 0.48674563882033867,
+        "ito_threshold_if_ACT_80pct": 0.38939651105627093
+      }
+    ],
+    "sequential": [
+      {
+        "conditional_ACT_close_after_Ito_failure": 0,
+        "ACT_first_expected_value": 2729.620004350732,
+        "Ito_failure_expected_value": 2412.10002175366,
+        "ito_min_probability": 0.31979050211872895
+      },
+      {
+        "conditional_ACT_close_after_Ito_failure": 0.2,
+        "ACT_first_expected_value": 2729.620004350732,
+        "Ito_failure_expected_value": 2491.480017402928,
+        "ito_min_probability": 0.2606839384846176
+      },
+      {
+        "conditional_ACT_close_after_Ito_failure": 0.4,
+        "ACT_first_expected_value": 2729.620004350732,
+        "Ito_failure_expected_value": 2570.860013052196,
+        "ito_min_probability": 0.190327755272174
+      },
+      {
+        "conditional_ACT_close_after_Ito_failure": 0.6,
+        "ACT_first_expected_value": 2729.620004350732,
+        "Ito_failure_expected_value": 2650.240008701464,
+        "ito_min_probability": 0.10517250061532508
+      },
+      {
+        "conditional_ACT_close_after_Ito_failure": 0.8,
+        "ACT_first_expected_value": 2729.620004350732,
+        "Ito_failure_expected_value": 2729.620004350732,
+        "ito_min_probability": 0
+      }
+    ]
+  },
+  "finding": "With ACT closing probability 80%, a 40% conditional ACT rescue probability reduces the Ito threshold from 32.0% to 19.0%, absent timing and cost effects."
+}
