@@ -1,0 +1,579 @@
+{
+  "ticker": "ODFL",
+  "id": "38",
+  "title": "Competitive capture and weight-specific economics",
+  "parents": [
+    "25",
+    "29",
+    "32",
+    "33",
+    "37"
+  ],
+  "as_of": "2026-12-09",
+  "status": "competitive_and_unit_economics_diagnostic_not_adopted",
+  "parent_register": {
+    "path": "ODFL_M37.json",
+    "commit": "99fde4b21ab14aa6bbadf339058d3dec313ac66c"
+  },
+  "method": "Reported carrier KPIs; two-carrier shares use only ODFL and XPO NA LTL and are not national or industrial share. Sequential FY2028 ex-fuel revenue bridge: count, then weight, then realized yield; interaction terms assigned to later drivers. Separate incremental EBIT fractions are scenario inputs, not estimated margins. Inherited 30% margin ceiling applied before fixed normalization reduction.",
+  "inputs": {
+    "carrier_metrics": [
+      {
+        "carrier": "ODFL",
+        "q3_2025": {
+          "shipments_per_day": 44201,
+          "pounds_per_day": 64462000,
+          "weight_lb": 1458,
+          "exfuel_yield_per_cwt": 28.78,
+          "operating_margin_pct": 25.7
+        },
+        "q3_2026": {
+          "shipments_per_day": 43332,
+          "pounds_per_day": 64388000,
+          "weight_lb": 1486,
+          "exfuel_yield_per_cwt": 30.25,
+          "operating_margin_pct": 28.5
+        },
+        "november_yoy": {
+          "shipments_pct": -0.8,
+          "tons_pct": 3.2,
+          "weight_pct": 4.1
+        }
+      },
+      {
+        "carrier": "XPO North American LTL",
+        "q3_2025": {
+          "shipments_per_day": 50094,
+          "pounds_per_day": 65236000,
+          "weight_lb": 1302,
+          "exfuel_yield_per_cwt": 25.77
+        },
+        "q3_2026": {
+          "shipments_per_day": 52988,
+          "pounds_per_day": 68494000,
+          "weight_lb": 1293,
+          "exfuel_yield_per_cwt": 26.7
+        },
+        "november_yoy": {
+          "shipments_pct": 9.7,
+          "tons_pct": 8.6,
+          "weight_pct": -1
+        }
+      }
+    ],
+    "scenario": {
+      "shipment_growth_pct": 4,
+      "weight_growth_pct": 2,
+      "realized_yield_growth_pct": 4,
+      "shipment_incremental_ebit_pct": 45,
+      "yield_incremental_ebit_pct": 45,
+      "weight_incremental_ebit_pct": 45
+    },
+    "input_lineage": "M37 inputs.sensitivity; provisional Dec 9 close, inherited share count, tax, margin cap, exit PE and fixed normalization EBIT reduction."
+  },
+  "outputs": {
+    "carrier_metrics": [
+      {
+        "carrier": "ODFL",
+        "q3_2025": {
+          "shipments_per_day": 44201,
+          "pounds_per_day": 64462000,
+          "weight_lb": 1458,
+          "exfuel_yield_per_cwt": 28.78,
+          "operating_margin_pct": 25.7
+        },
+        "q3_2026": {
+          "shipments_per_day": 43332,
+          "pounds_per_day": 64388000,
+          "weight_lb": 1486,
+          "exfuel_yield_per_cwt": 30.25,
+          "operating_margin_pct": 28.5
+        },
+        "november_yoy": {
+          "shipments_pct": -0.8,
+          "tons_pct": 3.2,
+          "weight_pct": 4.1
+        }
+      },
+      {
+        "carrier": "XPO North American LTL",
+        "q3_2025": {
+          "shipments_per_day": 50094,
+          "pounds_per_day": 65236000,
+          "weight_lb": 1302,
+          "exfuel_yield_per_cwt": 25.77
+        },
+        "q3_2026": {
+          "shipments_per_day": 52988,
+          "pounds_per_day": 68494000,
+          "weight_lb": 1293,
+          "exfuel_yield_per_cwt": 26.7
+        },
+        "november_yoy": {
+          "shipments_pct": 9.7,
+          "tons_pct": 8.6,
+          "weight_pct": -1
+        }
+      }
+    ],
+    "two_carrier_share": [
+      {
+        "period": "q3_2025",
+        "odfl_two_carrier_shipment_share_pct": 46.87523198472878,
+        "odfl_two_carrier_weight_share_pct": 49.70161451988466
+      },
+      {
+        "period": "q3_2026",
+        "odfl_two_carrier_shipment_share_pct": 44.987541528239205,
+        "odfl_two_carrier_weight_share_pct": 48.45502024352433
+      }
+    ],
+    "illustrative_scenario": {
+      "shipment_growth_pct": 4,
+      "weight_growth_pct": 2,
+      "realized_yield_growth_pct": 4,
+      "shipment_incremental_ebit_pct": 45,
+      "weight_incremental_ebit_pct": 45,
+      "yield_incremental_ebit_pct": 45,
+      "normalization_ebit_reduction_m": 0,
+      "count_revenue_delta_m": 393.2433425923206,
+      "weight_revenue_delta_m": 210.58103889280972,
+      "yield_revenue_delta_m": 442.51541212150727,
+      "fy28_ebit_m": 2116.127417122987,
+      "fy28_revenue_m": 7124.110669254317,
+      "eps": 7.829249418817831,
+      "target": 194.26995570312104,
+      "tsr_pct": 10.325141528238158
+    },
+    "weight_conversion_scenarios": [
+      {
+        "weight_conversion_pct": 20,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 20,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2063.4821573997842,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.634472457016648,
+          "target": 189.43688554314423,
+          "tsr_pct": 7.596751463895357
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 20,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2000.1633651337443,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.400205553456026,
+          "target": 183.62393738644835,
+          "tsr_pct": 4.315195543890904
+        }
+      },
+      {
+        "weight_conversion_pct": 30,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 30,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2084.5402612890653,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.712383241737121,
+          "target": 191.37011360713495,
+          "tsr_pct": 8.688107489632468
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 30,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2021.2214690230253,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.478116338176498,
+          "target": 185.55716545043904,
+          "tsr_pct": 5.406551569628015
+        }
+      },
+      {
+        "weight_conversion_pct": 35,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 35,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2095.069313233706,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.751338634097358,
+          "target": 192.33672763913032,
+          "tsr_pct": 9.233785502501025
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 35,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2031.750520967666,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.517071730536736,
+          "target": 186.52377948243443,
+          "tsr_pct": 5.952229582496593
+        }
+      },
+      {
+        "weight_conversion_pct": 40,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 40,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2105.5983651783463,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.790294026457594,
+          "target": 193.30334167112565,
+          "tsr_pct": 9.77946351536958
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 40,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2042.2795729123063,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.556027122896971,
+          "target": 187.49039351442977,
+          "tsr_pct": 6.497907595365127
+        }
+      },
+      {
+        "weight_conversion_pct": 45,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 45,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2116.127417122987,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.829249418817831,
+          "target": 194.26995570312104,
+          "tsr_pct": 10.325141528238158
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 45,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2052.808624856947,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.594982515257208,
+          "target": 188.45700754642516,
+          "tsr_pct": 7.0435856082337045
+        }
+      },
+      {
+        "weight_conversion_pct": 60,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 60,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2137.2332007762952,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.907336609156311,
+          "target": 196.20756098257172,
+          "tsr_pct": 11.418968602558287
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 60,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2073.9144085102553,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.6730697055956885,
+          "target": 190.39461282587584,
+          "tsr_pct": 8.137412682553835
+        }
+      },
+      {
+        "weight_conversion_pct": 100,
+        "base": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 100,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2137.2332007762952,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.907336609156311,
+          "target": 196.20756098257172,
+          "tsr_pct": 11.418968602558287
+        },
+        "normalized": {
+          "shipment_growth_pct": 4,
+          "weight_growth_pct": 2,
+          "realized_yield_growth_pct": 4,
+          "shipment_incremental_ebit_pct": 45,
+          "weight_incremental_ebit_pct": 100,
+          "yield_incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 63.318792266039964,
+          "count_revenue_delta_m": 393.2433425923206,
+          "weight_revenue_delta_m": 210.58103889280972,
+          "yield_revenue_delta_m": 442.51541212150727,
+          "fy28_ebit_m": 2073.9144085102553,
+          "fy28_revenue_m": 7124.110669254317,
+          "eps": 7.6730697055956885,
+          "target": 190.39461282587584,
+          "tsr_pct": 8.137412682553835
+        }
+      }
+    ],
+    "yield_mix_scenarios": [
+      {
+        "shipment_growth_pct": 4,
+        "weight_growth_pct": 2,
+        "realized_yield_growth_pct": 2,
+        "shipment_incremental_ebit_pct": 45,
+        "weight_incremental_ebit_pct": 45,
+        "yield_incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "count_revenue_delta_m": 393.2433425923206,
+        "weight_revenue_delta_m": 210.58103889280972,
+        "yield_revenue_delta_m": 219.08851286407923,
+        "fy28_ebit_m": 2015.5853124571443,
+        "fy28_revenue_m": 6900.683769996889,
+        "eps": 7.457263682915416,
+        "target": 185.03974108481262,
+        "tsr_pct": 5.11445245840163
+      },
+      {
+        "shipment_growth_pct": 4,
+        "weight_growth_pct": 2,
+        "realized_yield_growth_pct": 3,
+        "shipment_incremental_ebit_pct": 45,
+        "weight_incremental_ebit_pct": 45,
+        "yield_incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "count_revenue_delta_m": 393.2433425923206,
+        "weight_revenue_delta_m": 210.58103889280972,
+        "yield_revenue_delta_m": 330.2596641936242,
+        "fy28_ebit_m": 2065.6123305554393,
+        "fy28_revenue_m": 7011.854921326434,
+        "eps": 7.642353672866858,
+        "target": 189.6324449604272,
+        "tsr_pct": 7.7071496897522795
+      },
+      {
+        "shipment_growth_pct": 4,
+        "weight_growth_pct": 2,
+        "realized_yield_growth_pct": 4,
+        "shipment_incremental_ebit_pct": 45,
+        "weight_incremental_ebit_pct": 45,
+        "yield_incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "count_revenue_delta_m": 393.2433425923206,
+        "weight_revenue_delta_m": 210.58103889280972,
+        "yield_revenue_delta_m": 442.51541212150727,
+        "fy28_ebit_m": 2116.127417122987,
+        "fy28_revenue_m": 7124.110669254317,
+        "eps": 7.829249418817831,
+        "target": 194.26995570312104,
+        "tsr_pct": 10.325141528238158
+      }
+    ],
+    "thresholds": {
+      "required_ebit_m": 2109.8536953320313,
+      "weight_conversion_pct_at_45pct_other_drivers": 42.02075655816809,
+      "minimum_realized_yield_growth_pct": 3.876328547369712,
+      "normalized_minimum_realized_yield_growth_pct": 5.11783138344738,
+      "max_normalized_tsr_at_fixed_revenue_and_margin_ceiling_pct": 8.137412682553835
+    }
+  },
+  "decision": "ODFL can benefit from industrial freight expansion without beating XPO's shipment growth. Observed two-carrier share fell and XPO growth was stronger; no relative capture advantage established. Heavier shipments can improve trailer load efficiency but may dilute yield and add weight-dependent costs. Do not equate shipment, weight and yield conversion or treat the weight scenario as validated. Keep principal forecast and November valuation intact.",
+  "validation": "Reconstructed M37 baseline EPS within 1e-10; recomputed two-carrier shares using matched daily shipment and pounds denominators; separate sequential revenue bridge and bisection thresholds; pitch JSON retrieved at pinned commit.",
+  "limitations": "No industrial-segment shipment series or lane/customer cost data. Weight can reflect demand, mode shift or mix; revenue per hundredweight is not matched-lane base pricing. No estimate of causal weight/yield elasticity or incremental weight margin. Provisional December price retained; no full revaluation or rating adopted.",
+  "sources": [
+    {
+      "title": "ODFL Q3 2026 operating statistics, October 28",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Shipment counts, weight, yield, reported margin",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 Form 10-Q, MD&A pp. 11–14",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Inverse weight/yield relationship; lane length and mix; laden load, pickup/delivery and dock productivity; customer profitability",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 results, October 29",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "North American LTL operating metrics, earnings and profitable share gains",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 call transcript",
+      "url": "https://stockanalysis.com/stocks/odfl/transcripts/718508-q3-2026/",
+      "source_type": "secondary_transcript_provider",
+      "role": "Management attributes part of rising weight to truckload constraints and units per pallet; spare capacity and retail growth; transcript excerpt consulted",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 call transcript",
+      "url": "https://stockanalysis.com/stocks/xpo/transcripts/719847-q3-2026/",
+      "source_type": "secondary_transcript_provider",
+      "role": "Local channel expansion; 30% more small/medium customer onboardings; excerpt consulted",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 call transcript via Stocknear",
+      "url": "https://www.stocknear.com/stocks/XPO/insider/transcripts",
+      "source_type": "secondary_transcript_provider",
+      "role": "Truckload substitution tends to be heavier and shorter-haul; repricing commentary; excerpt consulted",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "ODFL December 3 operating update",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/356/old-dominion-freight-line-provides-update-for-fourth",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "November weight, counts and tonnage; QTD yield",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "XPO December 3 operating update",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-provides-north-american-ltl-operating-data-november-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "November shipment/tonnage/weight comparison",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "Mastio 2026 survey reporting, October 6",
+      "url": "https://www.freightwaves.com/news/ltl-survey-old-dominion-daylight-transport-take-home-top-honors-again",
+      "source_type": "secondary_reporting",
+      "role": "ODFL quality leadership and XPO improvement; secondary survey reporting",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "Keaton (1993), economies of traffic density in LTL networks",
+      "url": "https://www.sciencedirect.com/science/article/pii/096585649390031F",
+      "source_type": "academic_research",
+      "role": "Operations model: pickup/delivery, terminal handling and linehaul costs; abstract consulted",
+      "original_modules": [
+        "38"
+      ]
+    },
+    {
+      "title": "Özkaya et al. (2010), estimating and benchmarking LTL rates",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554509001240",
+      "source_type": "academic_research",
+      "role": "Empirical market rates depend on shipment characteristics; abstract consulted",
+      "original_modules": [
+        "38"
+      ]
+    }
+  ],
+  "pitch_exhibit": {
+    "path": "ODFL/competitive-capture-and-weight-economics.json",
+    "commit": "a95e82f59835b6b77d1bc941d58f4dd86e0f9cc3",
+    "url": "https://github.com/MrMittenCrab/pitch-data/blob/a95e82f59835b6b77d1bc941d58f4dd86e0f9cc3/ODFL/competitive-capture-and-weight-economics.json"
+  }
+}
