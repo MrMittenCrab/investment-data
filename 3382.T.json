@@ -7,14 +7,15 @@
   "currency": "JPY",
   "units": "JPY/share for prices, JPY billions for target financials, USD millions for ACT financials, shares in millions, _pct percentage points",
   "principal": {
-    "status": "inputs_extracted_no_recommendation",
+    "status": "conditional_valuation_diagnostic_completed",
     "reference_price": 2556,
     "rating": null,
-    "decision_note": "FDA Assignment 5 Q1 compares cash offers conditional on closing against case valuation benchmarks; Q2 evaluates relative closing feasibility and expected shareholder value. No investment rating or new valuation adopted.",
+    "decision_note": "M03 reproduces case standalone DCF and establishes operating thresholds for matching the two live offers. Conditional valuation preference is distinct from closing-risk recommendation; Q2 unresolved.",
     "decision_policy": {
       "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
       "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
-    }
+    },
+    "valuation": "03"
   },
   "inputs": {
     "source": {
@@ -234,7 +235,7 @@
     "fx": "Q3 uses 147.666 August FX; Table B November FX 154.415. Do not silently overwrite.",
     "ito_quote": "Workbook Exhibit 8 H27 says $22.30, PDF Exhibit 8 says $22.00, Table B $22.05; use Table B for common-date comparison.",
     "financing": "Committed debt/equity schedule, borrowing rates, debt service, exact closing probabilities unavailable.",
-    "validation": "Extracted stored workbook values and source text; original valuation formulas not independently recalculated; no Excel modifications yet."
+    "validation": "M03 original DCF base and growth grid independently reproduced; integrated workbook export did not preserve original native DCF what-if table, so standalone worksheet with sourced inputs delivered. Member B original workbook unchanged."
   },
   "modules": [
     {
@@ -335,6 +336,149 @@
       "artifact": null,
       "source": "HBS case pp.8–9,12",
       "limitation": "Funding structure incomplete."
+    },
+    {
+      "id": "03",
+      "title": "Standalone operating-performance thresholds",
+      "parents": [
+        "01"
+      ],
+      "method": "Reproduce Exhibit 11 exactly; FCFF_i=Revenue_0*(1+r)^i*m*(1-tax)+DA_i-deltaNWC_i-capex_i; TV=FCFF_4*(1+g)/(WACC-g); discount periods i+0.5. Equity/share=(PV FCFF+PV TV-net debt)*1000/shares_m. DCF affine in margin at fixed growth/WACC; reverse-solve required margin=(offer-DCF(0))/(DCF(1)-DCF(0)). Growth reverse-solved by bisection. Implied EV/EBITDA uses case net debt and forecast EBITDA.",
+      "inputs": {
+        "revenue0_jpy_bn": 11628.9,
+        "da_jpy_bn": [
+          418.8,
+          424.2,
+          420,
+          415,
+          410
+        ],
+        "nwc_outflow_jpy_bn": [
+          42.9,
+          53.2,
+          38.9,
+          45.3,
+          43.9
+        ],
+        "capex_outflow_jpy_bn": [
+          407,
+          395.9,
+          390,
+          395,
+          400
+        ],
+        "tax_pct": 33,
+        "terminal_growth_pct": 1,
+        "wacc_pct": 5,
+        "net_debt_jpy_bn": 2900,
+        "shares_m": 2604.6,
+        "forecast_ebitda_jpy_bn": 1102,
+        "source_offer_jpy_per_share": [
+          2809,
+          3405
+        ]
+      },
+      "outputs": {
+        "base_dcf_jpy_per_share": 2412.100021753662,
+        "base_reconciliation_difference": 2.2737367544323206e-12,
+        "fy23_actual_ebit_margin_pct": 4.657082487741848,
+        "h1_fy24_actual_ebit_margin_pct": 3.0982676926349852,
+        "case_margin_pct": 5,
+        "offers": [
+          {
+            "bidder": "ACT",
+            "offer_jpy_per_share": 2809,
+            "premium_to_dcf_pct": 16.454540635416137,
+            "required_ebit_margin_pct": 5.517933514730912,
+            "increase_vs_fy23_bps": 86.08510269890651,
+            "implied_ev_ebitda": 9.270709074410163,
+            "required_revenue_growth_at_5pct_ebit_margin_pct": 3.767498556023041
+          },
+          {
+            "bidder": "J. Ito",
+            "offer_jpy_per_share": 3405,
+            "premium_to_dcf_pct": 41.16330041423708,
+            "required_ebit_margin_pct": 6.295682045087434,
+            "increase_vs_fy23_bps": 163.85995573455858,
+            "implied_ev_ebitda": 10.679367513611616,
+            "required_revenue_growth_at_5pct_ebit_margin_pct": 7.55867623314982
+          }
+        ],
+        "growth_sensitivity": [
+          {
+            "revenue_growth_pct": 0,
+            "ACT_required_ebit_margin_pct": 5.7207898927758665,
+            "Ito_required_ebit_margin_pct": 6.527130875266273,
+            "case_margin_dcf_jpy_per_share": 2276.2343519392825
+          },
+          {
+            "revenue_growth_pct": 1,
+            "ACT_required_ebit_margin_pct": 5.517933514730912,
+            "Ito_required_ebit_margin_pct": 6.295682045087434,
+            "case_margin_dcf_jpy_per_share": 2412.100021753662
+          },
+          {
+            "revenue_growth_pct": 2,
+            "ACT_required_ebit_margin_pct": 5.3236549211792035,
+            "Ito_required_ebit_margin_pct": 6.074020031599404,
+            "case_margin_dcf_jpy_per_share": 2551.927369164615
+          },
+          {
+            "revenue_growth_pct": 3,
+            "ACT_required_ebit_margin_pct": 5.137544018921839,
+            "Ito_required_ebit_margin_pct": 5.861676939278936,
+            "case_margin_dcf_jpy_per_share": 2695.7939393820247
+          },
+          {
+            "revenue_growth_pct": 4,
+            "ACT_required_ebit_margin_pct": 4.959211835190905,
+            "Ito_required_ebit_margin_pct": 5.658208969942442,
+            "case_margin_dcf_jpy_per_share": 2843.778034154406
+          }
+        ],
+        "wacc_sensitivity": [
+          {
+            "wacc_pct": 4.5,
+            "ACT_required_ebit_margin_pct": 4.890929314400848,
+            "Ito_required_ebit_margin_pct": 5.573085397780131,
+            "case_margin_dcf_jpy_per_share": 2904.2950947751783
+          },
+          {
+            "wacc_pct": 5,
+            "ACT_required_ebit_margin_pct": 5.517933514730912,
+            "Ito_required_ebit_margin_pct": 6.295682045087434,
+            "case_margin_dcf_jpy_per_share": 2412.100021753662
+          },
+          {
+            "wacc_pct": 5.5,
+            "ACT_required_ebit_margin_pct": 6.142037810341054,
+            "Ito_required_ebit_margin_pct": 7.014929062794419,
+            "case_margin_dcf_jpy_per_share": 2029.2298590457772
+          },
+          {
+            "wacc_pct": 6,
+            "ACT_required_ebit_margin_pct": 6.7632718178386275,
+            "Ito_required_ebit_margin_pct": 7.730860832513629,
+            "case_margin_dcf_jpy_per_share": 1722.8880376966613
+          }
+        ]
+      },
+      "status": "adopted_as_conditional_diagnostic_not_forecast",
+      "validation": "Independent Python and JavaScript DCF match original case base value; Excel formula outputs checked against numerical reconstruction. Original DCF sensitivity table export failed preservation check, so standalone worksheet delivered; no changes to original group workbook.",
+      "artifact": "3382.T_Q1_Standalone_Thresholds.xlsx",
+      "source": [
+        {
+          "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+          "locator": "Table B p.10, Exhibit 3 p.15, Exhibit 9 p.21, Exhibit 11 p.23; case revision 2026-01-26",
+          "role": "Source offers, historical performance, forecast and valuation convention"
+        },
+        {
+          "title": "FINA5220_Assignment_5_Q3.xlsx",
+          "locator": "Ex 3 S&i Inc Statement E30:F30; Ex 9 Multiples F9; Ex 11 DCF Valuation D9:D32 and E8:I26",
+          "role": "Exact workbook data and formulas"
+        }
+      ],
+      "limitation": "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here."
     }
   ]
 }
