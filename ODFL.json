@@ -161,7 +161,7 @@
         "direct_external_sources": [
           {
             "url": "https://fred.stlouisfed.org/graph/?g=BLcd",
-            "title": "https://fred.stlouisfed.org/graph/?g=BLcd",
+            "title": "fred.stlouisfed.org — ?g=BLcd",
             "source_type": "official_data_distributor",
             "source_context": [
               {
@@ -206,7 +206,7 @@
           },
           {
             "url": "https://stockanalysis.com/stocks/odfl/forecast/",
-            "title": "https://stockanalysis.com/stocks/odfl/forecast/",
+            "title": "stockanalysis.com — forecast",
             "source_type": "third_party_data_provider",
             "source_context": [
               {
@@ -1497,7 +1497,7 @@
           {
             "url": "https://fintel.io/doc/sec-old-dominion-freight-line-inc-878927-10k-2026-february-24-20508-7559",
             "title": "ODFL FY2025 Form 10-K / results",
-            "source_type": "third_party_data_provider",
+            "source_type": "third_party_mirror_of_issuer_document",
             "source_context": [
               {
                 "artifact": "04_Relative_Valuation_Second_Level_Updated.html",
@@ -1952,7 +1952,8 @@
                 "source_id": "S32",
                 "original_context": "TTM revenue and historical financial cross-check only. Page post-cutoff; do not use its current quotes or estimates."
               }
-            ]
+            ],
+            "cutoff_note": "Original workbook S32: retrospective TTM financial cross-check only; page post-cutoff, do not use current quotes or estimates."
           },
           {
             "url": "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
@@ -2635,7 +2636,7 @@
           {
             "url": "https://www.financecharts.com/stocks/ODFL/income-statement/eps-diluted-last-quarters",
             "title": "FinanceCharts quarterly diluted EPS YoY",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_data_provider",
             "source_context": [
               {
                 "artifact": "07_Target_Price_and_Conclusion.html",
@@ -2659,7 +2660,7 @@
           {
             "url": "https://tickerstat.com/ODFL/eps",
             "title": "TickerStat historical reported quarterly diluted EPS growth",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_data_provider",
             "source_context": [
               {
                 "artifact": "07_Target_Price_and_Conclusion.html",
@@ -2707,7 +2708,7 @@
           {
             "url": "https://superworth.ai/ODFL/forward-pe",
             "title": "Superworth forward P/E",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_data_provider",
             "source_context": [
               {
                 "artifact": "07_Target_Price_and_Conclusion.html",
@@ -2885,7 +2886,7 @@
           {
             "url": "https://6ix.com/deck/dacmo9h8/old-dominion-freight-line-investor-presentation-november-2026",
             "title": "ODFL November 2026 presentation, slides 3, 7, 9, 11, 12, 15",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_mirror_of_issuer_document",
             "source_context": [
               {
                 "artifact": "08_Long_Duration_Thesis.html",
@@ -3126,7 +3127,7 @@
           {
             "url": "https://www.cbo.gov/publication/62758",
             "title": "CBO, alternative interest rate and budget scenarios",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
                 "artifact": "09_ODFL_Model_Validation_and_Decision.html",
@@ -3186,7 +3187,7 @@
           {
             "url": "https://6ix.com/deck/dacmo9h8/old-dominion-freight-line-investor-presentation-november-2026",
             "title": "ODFL November 2026 investor presentation",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_mirror_of_issuer_document",
             "source_context": [
               {
                 "artifact": "09_ODFL_Model_Validation_and_Decision.html",
@@ -3564,7 +3565,7 @@
           {
             "url": "https://www.scmr.com/article/top_50_trucking_companies_2022_pedal_to_the_metal/Trucking",
             "title": "2020–21 carrier rankings, SJ Consulting / SCMR",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "original_survey_republished_by_trade_media",
             "source_context": [
               {
                 "artifact": "11_ODFL_Industry_Consolidation.html",
@@ -3732,7 +3733,7 @@
           {
             "url": "https://fintel.io/doc/sec-old-dominion-freight-line-inc-878927-10k-2026-february-24-20508-7559",
             "title": "ODFL 2025 10-K",
-            "source_type": "third_party_data_provider",
+            "source_type": "third_party_mirror_of_issuer_document",
             "source_context": [
               {
                 "artifact": "11_ODFL_Industry_Consolidation.html",
@@ -3948,7 +3949,7 @@
           {
             "url": "https://legiscan.com/CA/text/SB415/id/3272024",
             "title": "SB 415 chaptered text, §§65098.1–65098.1.6",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_mirror_of_legislation",
             "source_context": [
               {
                 "artifact": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
@@ -4508,7 +4509,7 @@
           {
             "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/old-dominion-odfl-q3-2026-earnings-call-transcript/",
             "title": "ODFL Q3 2026 earnings call, Oct 28, transcript",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_transcript_or_report",
             "source_context": [
               {
                 "artifact": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
@@ -4520,7 +4521,7 @@
           {
             "url": "https://beta.earningswhispers.com/transcript/ODFL/Q32026",
             "title": "ODFL Q3 2026 earnings call, transcript, contractual volumes",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_transcript_or_report",
             "source_context": [
               {
                 "artifact": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
@@ -4696,7 +4697,7 @@
         "direct_external_sources": [
           {
             "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892715000006/a201410-k.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/878927/000087892715000006/a201410-k.htm",
+            "title": "ODFL FY2014 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4707,7 +4708,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892716000055/a201510-k.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/878927/000087892716000055/a201510-k.htm",
+            "title": "ODFL FY2015 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4718,7 +4719,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/878927/000156459020006626/odfl-10k_20191231.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/878927/000156459020006626/odfl-10k_20191231.htm",
+            "title": "ODFL FY2019 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4729,7 +4730,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/878927/000156459021008056/odfl-10k_20201231.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/878927/000156459021008056/odfl-10k_20201231.htm",
+            "title": "ODFL FY2020 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4773,7 +4774,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088516000260/unp-20151231x10k.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/100885/000010088516000260/unp-20151231x10k.htm",
+            "title": "Union Pacific FY2015 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4784,7 +4785,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000032/a2026-01x278xkex991earning.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000032/a2026-01x278xkex991earning.htm",
+            "title": "Union Pacific FY2025 results, SEC exhibit",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4795,8 +4796,8 @@
           },
           {
             "url": "https://www.cn.ca/en/newsroom/news/2026/01/cn-announces-solid-fourth-quarter-and-year-end-results",
-            "title": "https://www.cn.ca/en/newsroom/news/2026/01/cn-announces-solid-fourth-quarter-and-year-end-results",
-            "source_type": "external_secondary_or_unclassified",
+            "title": "Canadian National Railway full-year results release",
+            "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
                 "artifact": "15_ODFL_Competitive_Advantage_Duration.html",
@@ -4806,8 +4807,8 @@
           },
           {
             "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/consilient-observer/the-neglected-value-driver.html",
-            "title": "https://www.morganstanley.com/im/en-us/individual-investor/insights/consilient-observer/the-neglected-value-driver.html",
-            "source_type": "original_rating_policy",
+            "title": "www.morganstanley.com — the-neglected-value-driver.html",
+            "source_type": "methodology_or_research",
             "source_context": [
               {
                 "artifact": "15_ODFL_Competitive_Advantage_Duration.html",
@@ -4817,7 +4818,7 @@
           },
           {
             "url": "https://ideas.repec.org/a/ucp/jnlbus/v73y2000i2p161-75.html",
-            "title": "https://ideas.repec.org/a/ucp/jnlbus/v73y2000i2p161-75.html",
+            "title": "ideas.repec.org — v73y2000i2p161-75.html",
             "source_type": "external_secondary_or_unclassified",
             "source_context": [
               {
@@ -4828,7 +4829,7 @@
           },
           {
             "url": "https://www.sciencedirect.com/science/article/pii/S0148296317304344",
-            "title": "https://www.sciencedirect.com/science/article/pii/S0148296317304344",
+            "title": "www.sciencedirect.com — S0148296317304344",
             "source_type": "methodology_or_research",
             "source_context": [
               {
@@ -4839,7 +4840,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
+            "title": "Union Pacific FY2025 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -4953,8 +4954,8 @@
         "direct_external_sources": [
           {
             "url": "https://www.supplychain247.com/article/top-50-trucking-companies-2025-ranking",
-            "title": "https://www.supplychain247.com/article/top-50-trucking-companies-2025-ranking",
-            "source_type": "external_secondary_or_unclassified",
+            "title": "SJ Consulting industry rankings via Supply Chain 24/7",
+            "source_type": "original_survey_republished_by_trade_media",
             "source_context": [
               {
                 "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
@@ -4975,7 +4976,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/878927/000156459020006626/odfl-10k_20191231.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/878927/000156459020006626/odfl-10k_20191231.htm",
+            "title": "ODFL FY2019 Form 10-K",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -5019,7 +5020,7 @@
           },
           {
             "url": "https://www.marketbeat.com/earnings/reports/2026-10-28-old-dominion-freight-line-inc-stock/",
-            "title": "https://www.marketbeat.com/earnings/reports/2026-10-28-old-dominion-freight-line-inc-stock/",
+            "title": "www.marketbeat.com — 2026-10-28-old-dominion-freight-line-inc-stock",
             "source_type": "third_party_transcript_or_report",
             "source_context": [
               {
@@ -5030,8 +5031,8 @@
           },
           {
             "url": "https://www.marketscreener.com/quote/stock/XPO-INC-11890333/news/XPO-First-Quarter-2025-Earnings-Transcript-49793859/",
-            "title": "https://www.marketscreener.com/quote/stock/XPO-INC-11890333/news/XPO-First-Quarter-2025-Earnings-Transcript-49793859/",
-            "source_type": "external_secondary_or_unclassified",
+            "title": "www.marketscreener.com — XPO-First-Quarter-2025-Earnings-Transcript-49793859",
+            "source_type": "third_party_transcript_or_report",
             "source_context": [
               {
                 "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
@@ -5041,7 +5042,7 @@
           },
           {
             "url": "https://www.marketbeat.com/earnings/reports/2026-2-5-xpo-logistics-inc-stock/",
-            "title": "https://www.marketbeat.com/earnings/reports/2026-2-5-xpo-logistics-inc-stock/",
+            "title": "www.marketbeat.com — 2026-2-5-xpo-logistics-inc-stock",
             "source_type": "third_party_transcript_or_report",
             "source_context": [
               {
@@ -5052,7 +5053,7 @@
           },
           {
             "url": "https://www.census.gov/retail/eCommerce.html",
-            "title": "https://www.census.gov/retail/eCommerce.html",
+            "title": "US Census Bureau, quarterly retail e-commerce sales",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -5063,7 +5064,7 @@
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926060233/tm2520565d15_ex99-1.htm",
-            "title": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926060233/tm2520565d15_ex99-1.htm",
+            "title": "FedEx Freight separation-related SEC exhibit",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -5074,7 +5075,7 @@
           },
           {
             "url": "https://press.aboutamazon.com/2026/6/amazon-supply-chain-services-launches-less-than-truckload-freight-offering-for-all-businesses",
-            "title": "https://press.aboutamazon.com/2026/6/amazon-supply-chain-services-launches-less-than-truckload-freight-offering-for-all-businesses",
+            "title": "press.aboutamazon.com — amazon-supply-chain-services-launches-less-than-truckload-freight-offering-for-all-businesses",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -5085,8 +5086,8 @@
           },
           {
             "url": "https://www.odfl.com/us/en/resources/freight-knowledge/odfl-blog/2024-mid-year-update.html",
-            "title": "https://www.odfl.com/us/en/resources/freight-knowledge/odfl-blog/2024-mid-year-update.html",
-            "source_type": "external_secondary_or_unclassified",
+            "title": "www.odfl.com — 2024-mid-year-update.html",
+            "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
                 "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
@@ -5096,8 +5097,8 @@
           },
           {
             "url": "https://www.flockfreight.com/company/press-releases/flock-freight-secures-60-million-series-e-funding-to-continue-scaling-shared-truckload",
-            "title": "https://www.flockfreight.com/company/press-releases/flock-freight-secures-60-million-series-e-funding-to-continue-scaling-shared-truckload",
-            "source_type": "external_secondary_or_unclassified",
+            "title": "www.flockfreight.com — flock-freight-secures-60-million-series-e-funding-to-continue-scaling-shared-truckload",
+            "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
                 "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
@@ -5107,7 +5108,7 @@
           },
           {
             "url": "https://www.census.gov/newsroom/press-releases/2025/cfs-shipments-of-goods.html",
-            "title": "https://www.census.gov/newsroom/press-releases/2025/cfs-shipments-of-goods.html",
+            "title": "US Census Bureau, Commodity Flow Survey shipments release",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -5118,7 +5119,7 @@
           },
           {
             "url": "https://data.census.gov/table/CFSAREA2022.CF2200A10",
-            "title": "https://data.census.gov/table/CFSAREA2022.CF2200A10",
+            "title": "US Census Bureau, Commodity Flow Survey 2022, CF2200A10",
             "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
@@ -5129,8 +5130,8 @@
           },
           {
             "url": "https://www.odfl.com/us/en/about/ODFL-news/ODFL-press-releases/OD-announces-new-service-od-critical.html",
-            "title": "https://www.odfl.com/us/en/about/ODFL-news/ODFL-press-releases/OD-announces-new-service-od-critical.html",
-            "source_type": "external_secondary_or_unclassified",
+            "title": "www.odfl.com — OD-announces-new-service-od-critical.html",
+            "source_type": "primary_issuer_government_or_original_survey",
             "source_context": [
               {
                 "artifact": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
@@ -5243,7 +5244,7 @@
                 "original_context": "[1] ODFL 2025 Form 10-K , Item 1 and Item 1A. [2] XPO 2025 Form 10-K , Item 1 and Item 1A. [3] C.H. Robinson, December 2026 North America LTL market update . [4] ODFL 2025 results, February 4, 2026 . Valuation anchors and assumptions: recovered prior Modules 14 and 16 summaries, not independently reconciled against original files."
               }
             ],
-            "cutoff_note": "Post-cutoff release/context; not eligible as 30 Nov 2026 forecast input without independently establishing availability."
+            "cutoff_note": "December 2026 industry update; post-cutoff context only; not eligible evidence for the 30 November forecast."
           },
           {
             "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
@@ -7332,7 +7333,7 @@
           {
             "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/xpo-xpo-q3-2026-earnings-call-transcript/",
             "title": "XPO Q3 2026 call transcript, outsourced miles",
-            "source_type": "external_secondary_or_unclassified",
+            "source_type": "third_party_transcript_or_report",
             "source_context": [
               {
                 "artifact": "28_ODFL_Competitive_Convergence.html",
@@ -10257,12 +10258,103 @@
           "16"
         ]
       },
-      "sources": [],
+      "sources": [
+        "https://fred.stlouisfed.org/graph/?g=BLcd",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm?lfrom=202213444",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+        "https://stockanalysis.com/stocks/odfl/forecast/",
+        "https://analystradar.com/stock/ODFL",
+        "https://fred.stlouisfed.org/series/DGS10",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm",
+        "https://fred.stlouisfed.org/series/SOFR",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+        "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+        "https://www.statmuse.com/money/ask/s-and-p-500-price-from-1st-jan-2021-to-dec-31-2021",
+        "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closes-in-2022",
+        "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closing-for-2023",
+        "https://www.statmuse.com/money/ask/s-and-p-500-monthly-values-2024",
+        "https://www.statmuse.com/money/ask?q=s%26p+500+2025+monthly+value",
+        "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closes-in-2026",
+        "https://historyofmarket.com/sp500/years/2026/10/",
+        "https://historyofmarket.com/sp500/years/2026/09/",
+        "https://www.statmuse.com/money/ask?q=s%26p+500+close+each+day+november+2026",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/",
+        "https://www.federalreserve.gov/releases/g17/20261117/default.htm",
+        "https://www.bts.gov/newsroom/september-2026-freight-transportation-services-index-tsi-rose-04-august-2026-and-fell-15-0",
+        "https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/october-2026",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000011/odfl-20260331.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+        "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+        "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx",
+        "https://fred.stlouisfed.org/data/IPMAN",
+        "https://fred.stlouisfed.org/data/TSIFRGHT",
+        "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS",
+        "https://www.federalreserve.gov/RELEASES/g17/Revisions/20261124/DefaultRev.htm",
+        "https://fred.stlouisfed.org/graph/?g=nVxf",
+        "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-fourth-quarter-results-2",
+        "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+        "https://tradytics.com/research/ODFL/fundamentals",
+        "https://tradytics.com/research/XPO/fundamentals",
+        "https://tradytics.com/research/SAIA/fundamentals",
+        "https://tradytics.com/research/ARCB/fundamentals",
+        "https://stockanalysis.com/stocks/odfl/financials/ratios/",
+        "https://stockanalysis.com/stocks/xpo/financials/ratios/",
+        "https://stockanalysis.com/stocks/saia/financials/ratios/",
+        "https://stockanalysis.com/stocks/arcb/financials/ratios/",
+        "https://stockanalysis.com/stocks/xpo/history/",
+        "https://www.stocknear.com/stocks/SAIA/history",
+        "https://stockanalysis.com/stocks/arcb/history/",
+        "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
+        "https://www.trefis.com/stock/odfl/articles/621364/what-is-behind-the-move-in-old-dominion-stock/2026-10-29",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-20-006626/odfl-10k_20191231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-22-006303/odfl-10k_20211231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-25-026661/odfl-20241231.htm",
+        "https://ir.odfl.com/sec-filings/annual-reports/content/0000878927-26-000007/0000878927-26-000007.pdf",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312512087645/d265073d10k.htm",
+        "https://ir.odfl.com/news-events/press-releases/detail/169/old-dominion-freight-line-announces-revenue-growth-of-19-5",
+        "https://ir.odfl.com/news-events/press-releases/detail/191/old-dominion-freight-line-announces-revenue-growth-of-15-2",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-21-004197/odfl-ex991_6.htm",
+        "https://ir.odfl.com/news-events/press-releases/detail/260/old-dominion-freight-line-reports-fourth-quarter-2021",
+        "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+        "https://ir.odfl.com/news-events/press-releases/detail/300/old-dominion-freight-line-reports-fourth-quarter-2023",
+        "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+        "https://ir.odfl.com/news-events/press-releases/detail/339/old-dominion-freight-line-reports-fourth-quarter-2025",
+        "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+        "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+        "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/growthvaluedrivers.htm",
+        "https://ir.odfl.com/news-events/press-releases/detail/347/old-dominion-freight-line-reports-second-quarter-2026",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-034576/odfl-ex99_1.htm",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/normearn.htm",
+        "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-value-cyclical-companies",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+        "https://www.dbs.com/content/article/pdf/CIO/2024/202405/CIOIndustryGuide_May2024.pdf#page=65",
+        "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/equity-research/disclosures-and-definitions",
+        "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+        "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+        "https://morgans.com.au/research/policies",
+        "https://www.citivelocity.com/rendition/authfilelinksvcs/eppublic/V1/file?paramData=ZmlsZU5hbWU9L1MzL0dETVMvcHViRGlzY2xvc3VyZUh0bWxzL2dkbV9kaXNfY3ZfVEVBTS5odG1s",
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm"
+      ],
       "limitation": "Original HTML 01–16 unavailable; archived secondary diagnostics are snapshots, and original data-provider vintages, economic assumptions, exit multiple, cash/share timing and replacement costs remain provisional. Corrected macro transcription follows uploaded workbook rather than independently verified historical FRED vintage. Rating not adopted; report not edited. Excel workbook delivered separately; repository contains JSON only.",
       "artifact": "ODFL_Integrated_Equity_Research_Model_Revised.xlsx",
       "sha256": "6fa14139ad5f622147c180df6a692f43ab8753397c829e2953da2aa0c849e79f",
       "source_attribution": {
-        "status": "original_source_register_recovered_not_live_reverified",
+        "status": "workbook_calculation_inherits_external_evidence_no_standalone_external_forecast",
         "original_artifacts": [],
         "direct_external_sources": [],
         "inherited_model_modules": [
@@ -10304,7 +10396,847 @@
             "role": "original calculation or workbook, not external evidence"
           }
         ],
-        "citation_rule": "Cite original external disclosures/data for observed inputs; cite 'Author analysis based on [identified sources]' for modeled forecasts, scenario outputs, sensitivities and reverse solves. Do not attribute forecasts to external issuers."
+        "citation_rule": "Cite original external disclosures/data for observed inputs; cite 'Author analysis based on [identified sources]' for modeled forecasts, scenario outputs, sensitivities and reverse solves. Do not attribute forecasts to external issuers. Group B and Part C forecast values are separately authored; external filings and benchmarks are not independent validation of those forecasts.",
+        "inherited_external_sources": [
+          {
+            "url": "https://fred.stlouisfed.org/graph/?g=BLcd",
+            "title": "fred.stlouisfed.org — ?g=BLcd",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm?lfrom=202213444",
+            "title": "Damodaran, implied equity risk premium",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+            "title": "ODFL Q3 2026 Form 10-Q",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02",
+              "03",
+              "20",
+              "23",
+              "32",
+              "34"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/odfl/forecast/",
+            "title": "stockanalysis.com — forecast",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://analystradar.com/stock/ODFL",
+            "title": "Analyst Radar, historical 6 November 2026 snapshot",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "04"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/series/DGS10",
+            "title": "FRED DGS10",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm",
+            "title": "Damodaran ERP",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/series/SOFR",
+            "title": "FRED SOFR",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+            "title": "Damodaran industry beta",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02"
+            ]
+          },
+          {
+            "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+            "title": "InsiderStreet equity factsheet",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "02",
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask/s-and-p-500-price-from-1st-jan-2021-to-dec-31-2021",
+            "title": "2021",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closes-in-2022",
+            "title": "2022",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closing-for-2023",
+            "title": "2023",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-values-2024",
+            "title": "2024",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask?q=s%26p+500+2025+monthly+value",
+            "title": "2025",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closes-in-2026",
+            "title": "2026",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://historyofmarket.com/sp500/years/2026/10/",
+            "title": "October 2026 close",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://historyofmarket.com/sp500/years/2026/09/",
+            "title": "September/August closes",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.statmuse.com/money/ask?q=s%26p+500+close+each+day+november+2026",
+            "title": "November close",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "02"
+            ]
+          },
+          {
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/",
+            "title": "ISM, October 2026 manufacturing report (2 Nov 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "23"
+            ]
+          },
+          {
+            "url": "https://www.federalreserve.gov/releases/g17/20261117/default.htm",
+            "title": "Federal Reserve, G.17 October release (17 Nov 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://www.bts.gov/newsroom/september-2026-freight-transportation-services-index-tsi-rose-04-august-2026-and-fell-15-0",
+            "title": "BTS, September 2026 freight TSI release (12 Nov 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/october-2026",
+            "title": "Cass, October 2026 transportation index report (November 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000011/odfl-20260331.htm",
+            "title": "ODFL, Q1 2026 Form 10-Q",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm",
+            "title": "ODFL, Q2 2026 Form 10-Q",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "32"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+            "title": "ODFL, 2025 Form 10-K, Properties and MD&A",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "20"
+            ]
+          },
+          {
+            "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+            "title": "XPO, Q3 2026 earnings release (29 Oct 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+            "title": "Saia, Q3 2026 earnings release (29 Oct 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "04"
+            ]
+          },
+          {
+            "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx",
+            "title": "ArcBest, Q3 2026 earnings release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "04"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/data/IPMAN",
+            "title": "FRED IPMAN, monthly historical table (July 2026 vintage retrieved)",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/data/TSIFRGHT",
+            "title": "FRED TSIFRGHT, monthly historical table (July 2026 vintage retrieved)",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS",
+            "title": "FRED FRGSHPUSM649NCIS, monthly historical table (July 2026 vintage retrieved)",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://www.federalreserve.gov/RELEASES/g17/Revisions/20261124/DefaultRev.htm",
+            "title": "Fed, annual industrial production revision (24 Nov 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/graph/?g=nVxf",
+            "title": "FRED, manufacturing production YoY, updated 24 Nov 2026",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+            "title": "ODFL, Q3 earnings release (28 Oct 2026)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "03",
+              "04",
+              "20",
+              "23",
+              "25"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+            "title": "ODFL Q3 2026 Form 10-Q, 4 Nov 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04",
+              "26"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
+            "title": "ODFL FY2025 Form 10-K / results",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm",
+            "title": "XPO Q3 2026 Form 10-Q",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+            "title": "XPO FY2025 Form 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04",
+              "26"
+            ]
+          },
+          {
+            "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-fourth-quarter-results-2",
+            "title": "Saia FY2025 results, 10 Feb 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+            "title": "ArcBest FY2025 release, 30 Jan 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/ODFL/fundamentals",
+            "title": "ODFL quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/XPO/fundamentals",
+            "title": "XPO quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/SAIA/fundamentals",
+            "title": "SAIA quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/ARCB/fundamentals",
+            "title": "ARCB quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/odfl/financials/ratios/",
+            "title": "ODFL historical FY ratios, Fiscal.ai via Stock Analysis (Aug 2026 vintage)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/xpo/financials/ratios/",
+            "title": "XPO historical FY ratios",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/saia/financials/ratios/",
+            "title": "Saia historical FY ratios",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/arcb/financials/ratios/",
+            "title": "ArcBest historical FY ratios",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/xpo/history/",
+            "title": "XPO historical closing price",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.stocknear.com/stocks/SAIA/history",
+            "title": "Saia historical closing price",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/arcb/history/",
+            "title": "ArcBest historical closing price",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
+            "title": "Howard Marks, I Beg to Differ, 26 July 2022",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.trefis.com/stock/odfl/articles/621364/what-is-behind-the-move-in-old-dominion-stock/2026-10-29",
+            "title": "Trefis, 29 October 2026",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-20-006626/odfl-10k_20191231.htm",
+            "title": "2019 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+            "title": "2022 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-22-006303/odfl-10k_20211231.htm",
+            "title": "2021 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-25-026661/odfl-20241231.htm",
+            "title": "2024 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/annual-reports/content/0000878927-26-000007/0000878927-26-000007.pdf",
+            "title": "2025 annual report, shareholder letter p. 3",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312512087645/d265073d10k.htm",
+            "title": "2011 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/169/old-dominion-freight-line-announces-revenue-growth-of-19-5",
+            "title": "2017 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/191/old-dominion-freight-line-announces-revenue-growth-of-15-2",
+            "title": "2018 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-21-004197/odfl-ex991_6.htm",
+            "title": "2020 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/260/old-dominion-freight-line-reports-fourth-quarter-2021",
+            "title": "2021 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+            "title": "2022 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/300/old-dominion-freight-line-reports-fourth-quarter-2023",
+            "title": "2023 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+            "title": "2024 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/339/old-dominion-freight-line-reports-fourth-quarter-2025",
+            "title": "2025 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+            "title": "ODFL March 2026 investor presentation, slide 15",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+            "title": "FedEx Freight May 13, 2026 information statement",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+            "title": "January 16, 2026 information statement",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+            "title": "2025 Form 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25",
+              "34"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+            "title": "Saia Q3 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "26"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/growthvaluedrivers.htm",
+            "title": "Damodaran, growth value drivers",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "26"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/347/old-dominion-freight-line-reports-second-quarter-2026",
+            "title": "ODFL Q2 2026 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+            "title": "ODFL Q3 2026 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30",
+              "32"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-034576/odfl-ex99_1.htm",
+            "title": "ODFL Q2 2023 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/normearn.htm",
+            "title": "Damodaran, Normalizing earnings",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-value-cyclical-companies",
+            "title": "McKinsey, How to value cyclical companies",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+            "title": "Q2 2026 earnings release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "32"
+            ]
+          },
+          {
+            "url": "https://www.dbs.com/content/article/pdf/CIO/2024/202405/CIOIndustryGuide_May2024.pdf#page=65",
+            "title": "DBS, CIO Industry Guide, 22 May 2024, rating definitions",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/equity-research/disclosures-and-definitions",
+            "title": "Raymond James US research definitions",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+            "title": "Morgan Stanley disclosures",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+            "title": "UBS, Equity Research Ratings System, 24 October 2025",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://morgans.com.au/research/policies",
+            "title": "Morgans, Research Policy and Coverage Standards, effective 2 June 2025",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.citivelocity.com/rendition/authfilelinksvcs/eppublic/V1/file?paramData=ZmlsZU5hbWU9L1MzL0dETVMvcHViRGlzY2xvc3VyZUh0bWxzL2dkbV9kaXNfY3ZfVEVBTS5odG1s",
+            "title": "Citi Research, ratings, 1 April 2026",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+            "title": "FINRA Rule 2241(c)(1)–(2)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+            "title": "ODFL dividend announcement, 22 October 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+            "title": "2022 Form 10-K, Tractors, Trailers and Maintenance; Properties",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "34"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm",
+            "title": "2024 Form 10-K, same sections",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "34"
+            ]
+          }
+        ]
       }
     },
     {
@@ -10384,12 +11316,79 @@
       },
       "status": "workbook_handoff_reconciled_rating_unvalidated",
       "validation": "Verified all 16 prior valuation tie-outs, additive EPS residual <1e-10, no cached formula errors, original chart count 18 and original formulas outside Summary and C Reconciliation unchanged. Part B numerical inputs and formulas unchanged; B Comparison terminology updated. Summary rendered.",
-      "sources": [],
+      "sources": [
+        "https://fred.stlouisfed.org/graph/?g=BLcd",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm?lfrom=202213444",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+        "https://stockanalysis.com/stocks/odfl/forecast/",
+        "https://analystradar.com/stock/ODFL",
+        "https://fred.stlouisfed.org/series/DGS10",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm",
+        "https://fred.stlouisfed.org/series/SOFR",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+        "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+        "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+        "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-fourth-quarter-results-2",
+        "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx",
+        "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+        "https://tradytics.com/research/ODFL/fundamentals",
+        "https://tradytics.com/research/XPO/fundamentals",
+        "https://tradytics.com/research/SAIA/fundamentals",
+        "https://tradytics.com/research/ARCB/fundamentals",
+        "https://stockanalysis.com/stocks/odfl/financials/ratios/",
+        "https://stockanalysis.com/stocks/xpo/financials/ratios/",
+        "https://stockanalysis.com/stocks/saia/financials/ratios/",
+        "https://stockanalysis.com/stocks/arcb/financials/ratios/",
+        "https://stockanalysis.com/stocks/xpo/history/",
+        "https://www.stocknear.com/stocks/SAIA/history",
+        "https://stockanalysis.com/stocks/arcb/history/",
+        "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
+        "https://www.trefis.com/stock/odfl/articles/621364/what-is-behind-the-move-in-old-dominion-stock/2026-10-29",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-20-006626/odfl-10k_20191231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-22-006303/odfl-10k_20211231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-25-026661/odfl-20241231.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+        "https://ir.odfl.com/sec-filings/annual-reports/content/0000878927-26-000007/0000878927-26-000007.pdf",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/",
+        "https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/october-2026",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312512087645/d265073d10k.htm",
+        "https://ir.odfl.com/news-events/press-releases/detail/169/old-dominion-freight-line-announces-revenue-growth-of-19-5",
+        "https://ir.odfl.com/news-events/press-releases/detail/191/old-dominion-freight-line-announces-revenue-growth-of-15-2",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-21-004197/odfl-ex991_6.htm",
+        "https://ir.odfl.com/news-events/press-releases/detail/260/old-dominion-freight-line-reports-fourth-quarter-2021",
+        "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+        "https://ir.odfl.com/news-events/press-releases/detail/300/old-dominion-freight-line-reports-fourth-quarter-2023",
+        "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+        "https://ir.odfl.com/news-events/press-releases/detail/339/old-dominion-freight-line-reports-fourth-quarter-2025",
+        "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+        "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+        "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+        "https://ir.odfl.com/news-events/press-releases/detail/347/old-dominion-freight-line-reports-second-quarter-2026",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-034576/odfl-ex99_1.htm",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/normearn.htm",
+        "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-value-cyclical-companies",
+        "https://www.dbs.com/content/article/pdf/CIO/2024/202405/CIOIndustryGuide_May2024.pdf#page=65",
+        "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/equity-research/disclosures-and-definitions",
+        "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+        "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+        "https://morgans.com.au/research/policies",
+        "https://www.citivelocity.com/rendition/authfilelinksvcs/eppublic/V1/file?paramData=ZmlsZU5hbWU9L1MzL0dETVMvcHViRGlzY2xvc3VyZUh0bWxzL2dkbV9kaXNfY3ZfVEVBTS5odG1s",
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm"
+      ],
       "limitation": "Part C not adopted as group base; shared anchor does not imply shared forecasts. B and C DCF explicit forecast horizons differ; common PE targets remain conditional. No new economic validation or rating. Other members' substantive assumptions preserved.",
       "artifact": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx",
       "sha256": "fd9a2e9a6f152417a31ddbf750b6fd5b1ae159cc0fa80957d5b7b6cb8aea4cd0",
       "source_attribution": {
-        "status": "original_source_register_recovered_not_live_reverified",
+        "status": "workbook_calculation_inherits_external_evidence_no_standalone_external_forecast",
         "original_artifacts": [],
         "direct_external_sources": [],
         "inherited_model_modules": [
@@ -10412,7 +11411,610 @@
             "role": "original calculation or workbook, not external evidence"
           }
         ],
-        "citation_rule": "Cite original external disclosures/data for observed inputs; cite 'Author analysis based on [identified sources]' for modeled forecasts, scenario outputs, sensitivities and reverse solves. Do not attribute forecasts to external issuers."
+        "citation_rule": "Cite original external disclosures/data for observed inputs; cite 'Author analysis based on [identified sources]' for modeled forecasts, scenario outputs, sensitivities and reverse solves. Do not attribute forecasts to external issuers. Group B and Part C forecast values are separately authored; external filings and benchmarks are not independent validation of those forecasts.",
+        "inherited_external_sources": [
+          {
+            "url": "https://fred.stlouisfed.org/graph/?g=BLcd",
+            "title": "fred.stlouisfed.org — ?g=BLcd",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm?lfrom=202213444",
+            "title": "Damodaran, implied equity risk premium",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+            "title": "ODFL Q3 2026 Form 10-Q",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "20",
+              "23"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/odfl/forecast/",
+            "title": "stockanalysis.com — forecast",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://analystradar.com/stock/ODFL",
+            "title": "Analyst Radar, historical 6 November 2026 snapshot",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "04"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/series/DGS10",
+            "title": "FRED DGS10",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm",
+            "title": "Damodaran ERP",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://fred.stlouisfed.org/series/SOFR",
+            "title": "FRED SOFR",
+            "source_type": "official_data_distributor",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+            "title": "Damodaran industry beta",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01"
+            ]
+          },
+          {
+            "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+            "title": "InsiderStreet equity factsheet",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "01",
+              "04"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+            "title": "ODFL Q3 2026 earnings release, 28 Oct 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04",
+              "20",
+              "23",
+              "25"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+            "title": "ODFL Q3 2026 Form 10-Q, 4 Nov 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
+            "title": "ODFL FY2025 Form 10-K / results",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm",
+            "title": "XPO Q3 2026 Form 10-Q",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+            "title": "XPO FY2025 Form 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+            "title": "Saia Q3 2026 release, 29 Oct",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-fourth-quarter-results-2",
+            "title": "Saia FY2025 results, 10 Feb 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx",
+            "title": "ArcBest Q3 2026 release, 4 Nov",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+            "title": "ArcBest FY2025 release, 30 Jan 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/ODFL/fundamentals",
+            "title": "ODFL quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/XPO/fundamentals",
+            "title": "XPO quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/SAIA/fundamentals",
+            "title": "SAIA quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://tradytics.com/research/ARCB/fundamentals",
+            "title": "ARCB quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/odfl/financials/ratios/",
+            "title": "ODFL historical FY ratios, Fiscal.ai via Stock Analysis (Aug 2026 vintage)",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/xpo/financials/ratios/",
+            "title": "XPO historical FY ratios",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/saia/financials/ratios/",
+            "title": "Saia historical FY ratios",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/arcb/financials/ratios/",
+            "title": "ArcBest historical FY ratios",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/xpo/history/",
+            "title": "XPO historical closing price",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.stocknear.com/stocks/SAIA/history",
+            "title": "Saia historical closing price",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://stockanalysis.com/stocks/arcb/history/",
+            "title": "ArcBest historical closing price",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
+            "title": "Howard Marks, I Beg to Differ, 26 July 2022",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://www.trefis.com/stock/odfl/articles/621364/what-is-behind-the-move-in-old-dominion-stock/2026-10-29",
+            "title": "Trefis, 29 October 2026",
+            "source_type": "third_party_data_provider",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "04"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-20-006626/odfl-10k_20191231.htm",
+            "title": "2019 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+            "title": "2022 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-22-006303/odfl-10k_20211231.htm",
+            "title": "2021 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-25-026661/odfl-20241231.htm",
+            "title": "2024 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+            "title": "2025 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/annual-reports/content/0000878927-26-000007/0000878927-26-000007.pdf",
+            "title": "2025 annual report, shareholder letter p. 3",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "20"
+            ]
+          },
+          {
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/",
+            "title": "ISM October 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/october-2026",
+            "title": "Cass October 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312512087645/d265073d10k.htm",
+            "title": "2011 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/169/old-dominion-freight-line-announces-revenue-growth-of-19-5",
+            "title": "2017 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/191/old-dominion-freight-line-announces-revenue-growth-of-15-2",
+            "title": "2018 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-21-004197/odfl-ex991_6.htm",
+            "title": "2020 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/260/old-dominion-freight-line-reports-fourth-quarter-2021",
+            "title": "2021 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+            "title": "2022 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/300/old-dominion-freight-line-reports-fourth-quarter-2023",
+            "title": "2023 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+            "title": "2024 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/339/old-dominion-freight-line-reports-fourth-quarter-2025",
+            "title": "2025 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "23"
+            ]
+          },
+          {
+            "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+            "title": "ODFL March 2026 investor presentation, slide 15",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+            "title": "FedEx Freight May 13, 2026 information statement",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+            "title": "January 16, 2026 information statement",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+            "title": "2025 Form 10-K",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "25"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/news-events/press-releases/detail/347/old-dominion-freight-line-reports-second-quarter-2026",
+            "title": "ODFL Q2 2026 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+            "title": "ODFL Q3 2026 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-034576/odfl-ex99_1.htm",
+            "title": "ODFL Q2 2023 release",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/normearn.htm",
+            "title": "Damodaran, Normalizing earnings",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-value-cyclical-companies",
+            "title": "McKinsey, How to value cyclical companies",
+            "source_type": "methodology_or_research",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "30"
+            ]
+          },
+          {
+            "url": "https://www.dbs.com/content/article/pdf/CIO/2024/202405/CIOIndustryGuide_May2024.pdf#page=65",
+            "title": "DBS, CIO Industry Guide, 22 May 2024, rating definitions",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.raymondjames.com/corporations-and-institutions/global-equities-and-investment-banking/equity-research/disclosures-and-definitions",
+            "title": "Raymond James US research definitions",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+            "title": "Morgan Stanley disclosures",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+            "title": "UBS, Equity Research Ratings System, 24 October 2025",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://morgans.com.au/research/policies",
+            "title": "Morgans, Research Policy and Coverage Standards, effective 2 June 2025",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.citivelocity.com/rendition/authfilelinksvcs/eppublic/V1/file?paramData=ZmlsZU5hbWU9L1MzL0dETVMvcHViRGlzY2xvc3VyZUh0bWxzL2dkbV9kaXNfY3ZfVEVBTS5odG1s",
+            "title": "Citi Research, ratings, 1 April 2026",
+            "source_type": "original_rating_policy",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+            "title": "FINRA Rule 2241(c)(1)–(2)",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          },
+          {
+            "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+            "title": "ODFL dividend announcement, 22 October 2026",
+            "source_type": "primary_issuer_government_or_original_survey",
+            "role": "inherited historical inputs / benchmark evidence",
+            "original_modules": [
+              "33"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -10481,6 +12083,14 @@
       "raw_byte_limitation": "Library materialization failed; retrieved source text may differ in encoding/line endings. No byte identity, hash or browser execution claimed.",
       "pitch_commit": "2d772fd213e32d12146769984ccf0511467e0464",
       "model_validation": "M10 matched 35/24/12 monthly OLS/relevered estimates independently recalculated; all other historical values are original-source transcription; no rating or principal forecast change."
+    },
+    "source_attribution_audit": {
+      "date": "2026-12-10",
+      "pitch_commit": "cf9499b9a896ed826320560daf240c485035e03a",
+      "model_modules": 36,
+      "pitch_exhibits": 50,
+      "scope": "Source identity and linkage reconciled to original research artifacts; external URL access and historical vintages not independently reverified.",
+      "original_data_unchanged": true
     }
   },
   "historical_consolidations": [
@@ -10545,9 +12155,9 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "df6f988fe0ab2c6a45d9359e6a04c66d21d9612b",
+    "snapshot_commit": "cf9499b9a896ed826320560daf240c485035e03a",
     "exhibits": 50,
-    "note": "Preserved all 44 existing datasets, including nine added in a separate investigation; added six workbook-derived datasets for revised analytical exhibits. No images or workbook stored in repository.",
+    "note": "All 50 existing exhibits retained; source attribution revised for every exhibit; original external evidence in sources, internal GitHub/workbook lineage separately recorded. No observations, assumptions, calculations, ratings or price targets changed.",
     "previous_snapshot": {
       "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
       "snapshot_commit": "ccf66ed4d48a743ff62e0dd49f63e2c021f1fafa",
@@ -10704,7 +12314,12 @@
       "ODFL/earnings-and-exit-multiple-return-sensitivity.json",
       "ODFL/peer-operating-profit-conversion-adjustment.json"
     ],
-    "preceding_commit": "2d772fd213e32d12146769984ccf0511467e0464"
+    "preceding_commit": "2d772fd213e32d12146769984ccf0511467e0464",
+    "source_attribution_previous_snapshot": {
+      "snapshot_commit": "df6f988fe0ab2c6a45d9359e6a04c66d21d9612b",
+      "exhibits": 50,
+      "note": "Preserved all 44 existing datasets, including nine added in a separate investigation; added six workbook-derived datasets for revised analytical exhibits. No images or workbook stored in repository."
+    }
   },
   "report_synthesis": {
     "artifact": "ODFL_Equity_Research_Report_Visual.docx",
@@ -11919,8 +13534,15 @@
     "coverage": {
       "modules": 36,
       "original_html_artifacts": 36,
-      "unique_external_urls": 205
+      "unique_external_urls": 205,
+      "pitch_datasets": 50,
+      "pitch_commit": "cf9499b9a896ed826320560daf240c485035e03a",
+      "workbook_register_rows": 154
     },
-    "limitations": "Source-level attribution recovered from original artifacts, not every cell-to-source mapping or live link verification. Vendor proxies, uploaded price archive and group forecast assumptions must remain labelled. Modules 35–36 inherit sources and are our calculations; no standalone external source for the group forecast."
+    "limitations": "Source-level attribution recovered from original artifacts, not every cell-to-source mapping or live link verification. Vendor proxies, uploaded price archive and group forecast assumptions must remain labelled. Modules 35–36 inherit sources and are our calculations; no standalone external source for the group forecast.",
+    "pitch_schema": {
+      "sources": "External URLs, titles, evidence type and source role; primary documents distinguished from providers and secondary references.",
+      "source_attribution": "Analysis type, original module linkage, source-use explanation, citation convention and internal lineage. Model forecasts require author analysis attribution."
+    }
   }
 }
