@@ -1,0 +1,53 @@
+{
+  "ticker": "3382.T",
+  "title": "Higher revenue growth reduces the operating-margin threshold for matching each offer",
+  "as_of": "2024-11-18",
+  "definition": "Required EBIT margin at each specified forecast revenue growth rate, case WACC 5% and terminal growth 1%.",
+  "data": [
+    {
+      "revenue_growth_pct": 0,
+      "ACT_required_ebit_margin_pct": 5.7207898927758665,
+      "Ito_required_ebit_margin_pct": 6.527130875266273,
+      "case_margin_dcf_jpy_per_share": 2276.2343519392825
+    },
+    {
+      "revenue_growth_pct": 1,
+      "ACT_required_ebit_margin_pct": 5.517933514730912,
+      "Ito_required_ebit_margin_pct": 6.295682045087434,
+      "case_margin_dcf_jpy_per_share": 2412.100021753662
+    },
+    {
+      "revenue_growth_pct": 2,
+      "ACT_required_ebit_margin_pct": 5.3236549211792035,
+      "Ito_required_ebit_margin_pct": 6.074020031599404,
+      "case_margin_dcf_jpy_per_share": 2551.927369164615
+    },
+    {
+      "revenue_growth_pct": 3,
+      "ACT_required_ebit_margin_pct": 5.137544018921839,
+      "Ito_required_ebit_margin_pct": 5.861676939278936,
+      "case_margin_dcf_jpy_per_share": 2695.7939393820247
+    },
+    {
+      "revenue_growth_pct": 4,
+      "ACT_required_ebit_margin_pct": 4.959211835190905,
+      "Ito_required_ebit_margin_pct": 5.658208969942442,
+      "case_margin_dcf_jpy_per_share": 2843.778034154406
+    }
+  ],
+  "finding": "At 4% growth, the ACT threshold is 4.96% while J. Ito still requires 5.66%.",
+  "sources": [
+    {
+      "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+      "locator": "Table B p.10, Exhibit 3 p.15, Exhibit 9 p.21, Exhibit 11 p.23; case revision 2026-01-26",
+      "role": "Source offers, historical performance, forecast and valuation convention"
+    },
+    {
+      "title": "FINA5220_Assignment_5_Q3.xlsx",
+      "locator": "Ex 3 S&i Inc Statement E30:F30; Ex 9 Multiples F9; Ex 11 DCF Valuation D9:D32 and E8:I26",
+      "role": "Exact workbook data and formulas"
+    }
+  ],
+  "limitations": "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here.",
+  "model_module": "03"
+}
