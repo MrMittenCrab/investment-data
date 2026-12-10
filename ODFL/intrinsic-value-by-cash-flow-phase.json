@@ -1,0 +1,38 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Enterprise value contribution by DCF phase",
+  "definition": "Present value as of 30 Nov 2026 in USD millions; percentage of modeled enterprise value.",
+  "data": [
+    {
+      "phase": "Dec 2026",
+      "present_value_usd_m": 80.15824013782132,
+      "share_of_EV_pct": 0.3138766362340192
+    },
+    {
+      "phase": "2027–31",
+      "present_value_usd_m": 5098.797575054688,
+      "share_of_EV_pct": 19.96542624868857
+    },
+    {
+      "phase": "2032–46",
+      "present_value_usd_m": 10902.250989331787,
+      "share_of_EV_pct": 42.69008229256113
+    },
+    {
+      "phase": "2047–58",
+      "present_value_usd_m": 4890.3883571051765,
+      "share_of_EV_pct": 19.1493556341431
+    },
+    {
+      "phase": "Terminal",
+      "present_value_usd_m": 4566.540170640746,
+      "share_of_EV_pct": 17.88125918837318
+    }
+  ],
+  "finding": "Approximately 80% of modeled EV comes from periods after FY2031.",
+  "sources": [
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!A16:B21"
+  ],
+  "limitations": "All cash flows and terminal economics are model estimates; explicit forecast through 2058."
+}

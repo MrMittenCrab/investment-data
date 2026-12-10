@@ -1,0 +1,145 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Modeled national LTL market-share trajectory",
+  "definition": "Forecast national LTL revenue share, percentage units; 2026 anchor through 2058, gains through 2046 then competitive fade.",
+  "data": [
+    {
+      "year": 2026,
+      "forecast_market_share_pct": 10.962812312134448
+    },
+    {
+      "year": 2027,
+      "forecast_market_share_pct": 11.60782487816209
+    },
+    {
+      "year": 2028,
+      "forecast_market_share_pct": 12.294993817003249
+    },
+    {
+      "year": 2029,
+      "forecast_market_share_pct": 12.660003302360845
+    },
+    {
+      "year": 2030,
+      "forecast_market_share_pct": 12.860943688057697
+    },
+    {
+      "year": 2031,
+      "forecast_market_share_pct": 13.066690382047238
+    },
+    {
+      "year": 2032,
+      "forecast_market_share_pct": 13.305312272447095
+    },
+    {
+      "year": 2033,
+      "forecast_market_share_pct": 13.548291839114862
+    },
+    {
+      "year": 2034,
+      "forecast_market_share_pct": 13.795708661264436
+    },
+    {
+      "year": 2035,
+      "forecast_market_share_pct": 14.047643771373075
+    },
+    {
+      "year": 2036,
+      "forecast_market_share_pct": 14.30417968172068
+    },
+    {
+      "year": 2037,
+      "forecast_market_share_pct": 14.565400411413718
+    },
+    {
+      "year": 2038,
+      "forecast_market_share_pct": 14.831391513902659
+    },
+    {
+      "year": 2039,
+      "forecast_market_share_pct": 15.102240105001924
+    },
+    {
+      "year": 2040,
+      "forecast_market_share_pct": 15.378034891421546
+    },
+    {
+      "year": 2041,
+      "forecast_market_share_pct": 15.658866199819856
+    },
+    {
+      "year": 2042,
+      "forecast_market_share_pct": 15.944826006386728
+    },
+    {
+      "year": 2043,
+      "forecast_market_share_pct": 16.236007966967065
+    },
+    {
+      "year": 2044,
+      "forecast_market_share_pct": 16.53250744773442
+    },
+    {
+      "year": 2045,
+      "forecast_market_share_pct": 16.834421556424733
+    },
+    {
+      "year": 2046,
+      "forecast_market_share_pct": 17.14184917414049
+    },
+    {
+      "year": 2047,
+      "forecast_market_share_pct": 17.45489098773566
+    },
+    {
+      "year": 2048,
+      "forecast_market_share_pct": 17.746865429524014
+    },
+    {
+      "year": 2049,
+      "forecast_market_share_pct": 18.016532753043084
+    },
+    {
+      "year": 2050,
+      "forecast_market_share_pct": 18.26273506885735
+    },
+    {
+      "year": 2051,
+      "forecast_market_share_pct": 18.484404617531506
+    },
+    {
+      "year": 2052,
+      "forecast_market_share_pct": 18.680571478342138
+    },
+    {
+      "year": 2053,
+      "forecast_market_share_pct": 18.85037063590969
+    },
+    {
+      "year": 2054,
+      "forecast_market_share_pct": 18.99304833273835
+    },
+    {
+      "year": 2055,
+      "forecast_market_share_pct": 19.107967642399988
+    },
+    {
+      "year": 2056,
+      "forecast_market_share_pct": 19.1946132057083
+    },
+    {
+      "year": 2057,
+      "forecast_market_share_pct": 19.2525950806054
+    },
+    {
+      "year": 2058,
+      "forecast_market_share_pct": 19.281651665518293
+    }
+  ],
+  "finding": "Forecast share increases to 17.14% in 2046 and 19.28% in 2058.",
+  "sources": [
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!A5:I37"
+  ],
+  "limitations": "National market-size and regional growth proxy; all modeled, not observed market shares."
+}

@@ -1,0 +1,39 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Price bridge from reference price to selected trading target",
+  "definition": "USD per share. Consensus earnings roll at unchanged FY-forward P/E; forecast EPS advantage at unchanged multiple; compression to selected exit multiple. Final target excludes dividends.",
+  "data": [
+    {
+      "step": "Reference price",
+      "amount_usd_per_share": 175.89,
+      "kind": "total"
+    },
+    {
+      "step": "Consensus earnings roll",
+      "amount_usd_per_share": 21.013407079646015,
+      "kind": "change"
+    },
+    {
+      "step": "Forecast EPS advantage",
+      "amount_usd_per_share": 9.385419039414842,
+      "kind": "change"
+    },
+    {
+      "step": "Multiple compression",
+      "amount_usd_per_share": -8.97852384652984,
+      "kind": "change"
+    },
+    {
+      "step": "Selected target",
+      "amount_usd_per_share": 197.310302272531,
+      "kind": "total"
+    }
+  ],
+  "finding": "Consensus roll is the largest gross positive contributor; median compression offsets part of the EPS advantage.",
+  "sources": [
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!B30:B35",
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Pitch Market!A62:E64"
+  ],
+  "limitations": "Conditional exit multiple and earnings forecast; consensus vintage unverified. Report chart axis starts at $150."
+}

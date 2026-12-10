@@ -1,0 +1,48 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Forecast after-tax operating profit, net reinvestment and free cash flow",
+  "definition": "FY2027–31 amounts in USD millions. FCFF = NOPAT − net reinvestment; conversion = FCFF/NOPAT × 100.",
+  "data": [
+    {
+      "year": 2027,
+      "nopat_usd_m": 1416.849375729167,
+      "net_reinvestment_usd_m": 205.85121770300958,
+      "fcff_usd_m": 1210.9981580261574,
+      "fcff_to_nopat_pct": 85.47119960461073
+    },
+    {
+      "year": 2028,
+      "nopat_usd_m": 1616.2322762880533,
+      "net_reinvestment_usd_m": 299.03123074202273,
+      "fcff_usd_m": 1317.2010455460306,
+      "fcff_to_nopat_pct": 81.49825151191772
+    },
+    {
+      "year": 2029,
+      "nopat_usd_m": 1748.2488593041523,
+      "net_reinvestment_usd_m": 392.365157846779,
+      "fcff_usd_m": 1355.8837014573733,
+      "fcff_to_nopat_pct": 77.55667588406433
+    },
+    {
+      "year": 2030,
+      "nopat_usd_m": 1845.2610674297441,
+      "net_reinvestment_usd_m": 411.53855278012963,
+      "fcff_usd_m": 1433.7225146496144,
+      "fcff_to_nopat_pct": 77.69754317998158
+    },
+    {
+      "year": 2031,
+      "nopat_usd_m": 1947.8976346080037,
+      "net_reinvestment_usd_m": 434.4543363264569,
+      "fcff_usd_m": 1513.443298281547,
+      "fcff_to_nopat_pct": 77.69624396027943
+    }
+  ],
+  "finding": "FCFF grows more slowly than after-tax EBIT as reinvestment rises.",
+  "sources": [
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Forecast!A6:T10"
+  ],
+  "limitations": "Proposed recovery forecast, not reported results. Excludes FY2026 stub."
+}

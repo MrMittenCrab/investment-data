@@ -1,0 +1,225 @@
+{
+  "ticker": "ODFL",
+  "as_of": "2026-11-30",
+  "title": "Total-return sensitivity to FY2028 EPS and exit P/E",
+  "definition": "Total return (%) = ((EPS × P/E + $1.16)/$175.89 − 1) × 100. Ordinary BUY screen strictly above 10% and cost of equity.",
+  "data": [
+    {
+      "FY2028_eps_usd": 7.3,
+      "exit_PE_x": 22,
+      "target_price_usd": 160.6,
+      "total_return_pct": -8.033429984649501,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.3,
+      "exit_PE_x": 23,
+      "target_price_usd": 167.9,
+      "total_return_pct": -3.88310876115753,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.3,
+      "exit_PE_x": 24,
+      "target_price_usd": 175.2,
+      "total_return_pct": 0.2672124623344132,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.3,
+      "exit_PE_x": 24.81335633990501,
+      "target_price_usd": 181.13750128130656,
+      "total_return_pct": 3.6429025421039114,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.3,
+      "exit_PE_x": 25.942477876106192,
+      "target_price_usd": 189.3800884955752,
+      "total_return_pct": 8.329119617701537,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.3,
+      "exit_PE_x": 27,
+      "target_price_usd": 197.1,
+      "total_return_pct": 12.718176132810271,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.59,
+      "exit_PE_x": 22,
+      "target_price_usd": 166.98,
+      "total_return_pct": -4.40616294274831,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.59,
+      "exit_PE_x": 23,
+      "target_price_usd": 174.57,
+      "total_return_pct": -0.09096594462447172,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.59,
+      "exit_PE_x": 24,
+      "target_price_usd": 182.16,
+      "total_return_pct": 4.224231053499366,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.59,
+      "exit_PE_x": 24.81335633990501,
+      "target_price_usd": 188.333374619879,
+      "total_return_pct": 7.734023889862414,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.59,
+      "exit_PE_x": 25.942477876106192,
+      "target_price_usd": 196.903407079646,
+      "total_return_pct": 12.60640575339474,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.59,
+      "exit_PE_x": 27,
+      "target_price_usd": 204.93,
+      "total_return_pct": 17.169822047870838,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.717511145715815,
+      "exit_PE_x": 22,
+      "target_price_usd": 169.78524520574794,
+      "total_return_pct": -2.8112768174723044,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.717511145715815,
+      "exit_PE_x": 23,
+      "target_price_usd": 177.50275635146374,
+      "total_return_pct": 1.5764150045277034,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.717511145715815,
+      "exit_PE_x": 24,
+      "target_price_usd": 185.22026749717958,
+      "total_return_pct": 5.964106826527711,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.717511145715815,
+      "exit_PE_x": 24.81335633990501,
+      "target_price_usd": 191.4973541158351,
+      "total_return_pct": 9.532863787500773,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.717511145715815,
+      "exit_PE_x": 25.942477876106192,
+      "target_price_usd": 200.2113621563355,
+      "total_return_pct": 14.487101117934785,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.717511145715815,
+      "exit_PE_x": 27,
+      "target_price_usd": 208.37280093432702,
+      "total_return_pct": 19.12718229252772,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.951778049276438,
+      "exit_PE_x": 22,
+      "target_price_usd": 174.93911708408163,
+      "total_return_pct": 0.11889083181625892,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.951778049276438,
+      "exit_PE_x": 23,
+      "target_price_usd": 182.89089513335807,
+      "total_return_pct": 4.639772092420301,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.951778049276438,
+      "exit_PE_x": 24,
+      "target_price_usd": 190.8426731826345,
+      "total_return_pct": 9.160653353024344,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 7.951778049276438,
+      "exit_PE_x": 24.81335633990501,
+      "target_price_usd": 197.310302272531,
+      "total_return_pct": 12.837740788294411,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.951778049276438,
+      "exit_PE_x": 25.942477876106192,
+      "target_price_usd": 206.28882611906084,
+      "total_return_pct": 17.942365182250768,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 7.951778049276438,
+      "exit_PE_x": 27,
+      "target_price_usd": 214.69800733046384,
+      "total_return_pct": 22.723297134836457,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 8.2,
+      "exit_PE_x": 22,
+      "target_price_usd": 180.39999999999998,
+      "total_return_pct": 3.2236056626300496,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 8.2,
+      "exit_PE_x": 23,
+      "target_price_usd": 188.6,
+      "total_return_pct": 7.885610324634726,
+      "ordinary_buy_screen_pass": false
+    },
+    {
+      "FY2028_eps_usd": 8.2,
+      "exit_PE_x": 24,
+      "target_price_usd": 196.79999999999998,
+      "total_return_pct": 12.54761498663936,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 8.2,
+      "exit_PE_x": 24.81335633990501,
+      "target_price_usd": 203.46952198722107,
+      "total_return_pct": 16.339486035147587,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 8.2,
+      "exit_PE_x": 25.942477876106192,
+      "target_price_usd": 212.72831858407076,
+      "total_return_pct": 21.60345590088737,
+      "ordinary_buy_screen_pass": true
+    },
+    {
+      "FY2028_eps_usd": 8.2,
+      "exit_PE_x": 27,
+      "target_price_usd": 221.39999999999998,
+      "total_return_pct": 26.53362897265336,
+      "ordinary_buy_screen_pass": true
+    }
+  ],
+  "finding": "At the selected EPS and exit P/E, conditional total return is 12.84%; the normalized EPS at the same multiple falls below 10%.",
+  "sources": [
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Valuation!B12:B41",
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#C Inputs!B5:B12",
+    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Pitch Earnings!B43"
+  ],
+  "limitations": "Sensitivity grid, not a probability distribution or new forecast. Dividend annualized; no rating adopted by arithmetic alone."
+}
