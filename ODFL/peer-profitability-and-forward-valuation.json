@@ -40,25 +40,200 @@
   "finding": "ODFL has a 29.20% forward EV/EBITDA premium to the mean of XPO and Saia (15.56× versus 12.04×) and substantially higher EBIT/EBITDA.",
   "sources": [
     {
-      "title": "Original Part C Peers worksheet, S11–S39",
-      "url": "ODFL_Part_C_Valuation.xlsx#Peers"
-    },
-    {
       "title": "ODFL Q3 filing",
-      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": []
     },
     {
       "title": "XPO Q3 filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "04"
+      ]
     },
     {
       "title": "Saia Q3 release",
-      "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results"
+      "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "04"
+      ]
     },
     {
       "title": "ArcBest Q3 release",
-      "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx"
+      "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 Form 10-Q, 4 Nov 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ODFL FY2025 Form 10-K / results",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "Saia FY2025 results, 10 Feb 2026",
+      "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-fourth-quarter-results-2",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ArcBest FY2025 release, 30 Jan 2026",
+      "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ODFL quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/ODFL/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/XPO/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "SAIA quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/SAIA/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ARCB quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/ARCB/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ODFL historical FY ratios, Fiscal.ai via Stock Analysis (Aug 2026 vintage)",
+      "url": "https://stockanalysis.com/stocks/odfl/financials/ratios/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO historical FY ratios",
+      "url": "https://stockanalysis.com/stocks/xpo/financials/ratios/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "Saia historical FY ratios",
+      "url": "https://stockanalysis.com/stocks/saia/financials/ratios/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ArcBest historical FY ratios",
+      "url": "https://stockanalysis.com/stocks/arcb/financials/ratios/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO historical closing price",
+      "url": "https://stockanalysis.com/stocks/xpo/history/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "Saia historical closing price",
+      "url": "https://www.stocknear.com/stocks/SAIA/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ArcBest historical closing price",
+      "url": "https://stockanalysis.com/stocks/arcb/history/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
     }
   ],
-  "limitations": "ODFL peer snapshot EPS $6.79 vs later dated proxy $6.78. Estimates, lease treatment, adjustments and ROIC definitions not fully verified; XPO Europe and ArcBest impairment distort comparability."
+  "limitations": "ODFL peer snapshot EPS $6.79 vs later dated proxy $6.78. Estimates, lease treatment, adjustments and ROIC definitions not fully verified; XPO Europe and ArcBest impairment distort comparability.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "04",
+      "26"
+    ],
+    "source_use": "Issuer financials; Fiscal.ai ROIC, public price and Tradytics forward estimates; calculated peer multiples, with retrospective vendor vintages unverified.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#Peers",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

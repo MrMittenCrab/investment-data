@@ -62,13 +62,118 @@
   "finding": "Original combined stress reduced the conditional target to $164.39. It is an earlier diagnostic, not the current model.",
   "sources": [
     {
-      "title": "Original Part C Risks worksheet, rows 19–24",
-      "url": "ODFL_Part_C_Valuation.xlsx#Risks"
+      "title": "InsiderStreet ODFL equity factsheet, 20 November 2026, pp. 12–13",
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "06",
+        "04"
+      ]
     },
     {
-      "title": "Historical register",
-      "url": "https://github.com/MrMittenCrab/model-data/blob/ace4ee747f5ab88a4c3c61112a055f4b515aedae/ODFL.json"
+      "title": "ODFL Q3 2026 earnings call, 28 October 2026",
+      "url": "https://stockanalysis.com/stocks/odfl/transcripts/718508-q3-2026/",
+      "source_type": "third_party_transcript_or_report",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "06"
+      ]
+    },
+    {
+      "title": "ODFL FY2022 earnings release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "06"
+      ]
+    },
+    {
+      "title": "ODFL FY2023 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017024020176/odfl-20231231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "06"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "06"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 Form 10-Q, filed 4 November",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "06"
+      ]
+    },
+    {
+      "title": "ODFL quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/ODFL/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "XPO quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/XPO/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "SAIA quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/SAIA/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
+    },
+    {
+      "title": "ARCB quarterly estimates, public snapshot (page ratios dated 27 Nov 2026)",
+      "url": "https://tradytics.com/research/ARCB/fundamentals",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "04"
+      ]
     }
   ],
-  "limitations": "Original scenario-specific forecast and shock mechanics; not current probabilities or principal assumptions. Superseded as valuation forecast, retained for narrative history."
+  "limitations": "Original scenario-specific forecast and shock mechanics; not current probabilities or principal assumptions. Superseded as valuation forecast, retained for narrative history.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "06",
+      "05",
+      "04"
+    ],
+    "source_use": "Original workbook supportive operating forecast, historical issuer disclosures and dated estimate inputs. Stress effects are author calculations, not external forecasts.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#Risks",
+        "role": "internal reproducibility"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/ace4ee747f5ab88a4c3c61112a055f4b515aedae/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

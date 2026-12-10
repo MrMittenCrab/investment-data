@@ -2,8 +2,42 @@
   "ticker": "ODFL",
   "as_of": "2026-11-30",
   "sources": [
-    "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Summary,C Reconciliation",
-    "https://github.com/MrMittenCrab/model-data/blob/a49c9b4ae778870edb89eac79be13eaed1272ffc/ODFL.json"
+    {
+      "title": "ODFL Q3 2026 results",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "ODFL dividend announcement, 22 October 2026",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "33"
+      ]
+    },
+    {
+      "title": "GuruFocus ODFL forward P/E",
+      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "07"
+      ]
+    }
   ],
   "title": "Group base and recovery forecast on a common valuation basis",
   "definition": "FY2028 operating forecasts; 12-month target 30 Nov 2027 at common 24.813356× forward P/E. Total return includes annualized $1.16 dividend; reference price $175.89. Spot DCF as of 30 Nov 2026. Values use indicated units; percent differences are percentage points.",
@@ -66,5 +100,29 @@
     }
   ],
   "finding": "Recovery EPS exceeds group base by $0.88 but FY2028 FCFF is essentially unchanged because capex absorbs incremental operating cash flow.",
-  "limitations": "Independent forecasts, not adopted as a common base. Spot DCF forecast horizons differ (2031 vs 2058); conditional target, no guaranteed dividend or final rating."
+  "limitations": "Independent forecasts, not adopted as a common base. Spot DCF forecast horizons differ (2031 vs 2058); conditional target, no guaranteed dividend or final rating.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "36",
+      "35",
+      "25",
+      "30",
+      "33"
+    ],
+    "source_use": "Independent group and recovery forecasts from integrated workbook; issuer filings support historical C inputs and dividend, and the historical multiple archive supports the exit-multiple benchmark. Group B assumptions remain group-authored.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Summary,C Reconciliation",
+        "role": "internal reproducibility"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/a49c9b4ae778870edb89eac79be13eaed1272ffc/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

@@ -48,11 +48,98 @@
   "finding": "ODFL sample shipment share falls from 35.24% FY2024 to 32.57% Q3 2026 despite higher reported yields.",
   "sources": [
     {
-      "title": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "14"
+      "title": "ODFL FY2025 10-K, Customers and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "ODFL FY2025 earnings release, Feb 4 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526036791/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    },
+    {
+      "title": "XPO FY2025 10-K, North American LTL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    },
+    {
+      "title": "Saia FY2025 10-K, operating statistics",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526067030/saia-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 release, Oct 28",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 release",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    },
+    {
+      "title": "Saia Q3 2026 release, Oct 29",
+      "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    },
+    {
+      "title": "ODFL 2024 full year release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "14"
+      ]
+    }
   ],
-  "limitations": "Not national market share or customer wallet share; no matched-lane/account observations; Q3 and full-year periods differ."
+  "limitations": "Not national market share or customer wallet share; no matched-lane/account observations; Q3 and full-year periods differ.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "14"
+    ],
+    "source_use": "FY and Q3 operating statistics from issuer disclosures; three-carrier sample share and yields, not national market share.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "14"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

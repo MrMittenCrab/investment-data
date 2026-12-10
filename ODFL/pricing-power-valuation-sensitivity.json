@@ -106,19 +106,141 @@
   ],
   "finding": "Under the base erosion scale, price-only erosion reduces the P/E target below the revised ordinary BUY numerical boundary; shared and volume-only cases remain above it. Intrinsic value remains below the reference price.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
-    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
-    "https://www.sec.gov/Archives/edgar/data/878927/000095017024116488/odfl-ex99_1.htm",
-    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
-    "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results",
-    "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119828/tm2628363d1_ex99-1.htm",
-    "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
-    "https://investors.xpo.com/node/21906/ixbrl-viewer",
-    "https://stockanalysis.com/stocks/xpo/transcripts/719847-q3-2026/",
-    "https://www.sec.gov/Archives/edgar/data/1177702/000095017024117401/saia-20240930.htm",
-    "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
-    "https://www.freightwaves.com/news/ltl-survey-old-dominion-daylight-transport-take-home-top-honors-again",
-    "https://www.sciencedirect.com/science/article/pii/S1366554509001240"
+    {
+      "title": "ODFL FY2025 10-K, properties and balance sheet",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2024 results",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017024116488/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 release",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "XPO Q3 2024 results, LTL summary financial and data tables",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926119828/tm2628363d1_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "XPO FY2025 10-K, North American LTL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "XPO Q2 2026 presentation, claims as share of LTL revenue",
+      "url": "https://investors.xpo.com/node/21906/ixbrl-viewer",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 call",
+      "url": "https://stockanalysis.com/stocks/xpo/transcripts/719847-q3-2026/",
+      "source_type": "third_party_transcript_or_report",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "Saia Q3 2024 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000095017024117401/saia-20240930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "Saia Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "FreightWaves, October 6 2026, Mastio survey",
+      "url": "https://www.freightwaves.com/news/ltl-survey-old-dominion-daylight-transport-take-home-top-honors-again",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "Özkaya et al., 2010, LTL rate benchmarking",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554509001240",
+      "source_type": "methodology_or_research",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "29"
+      ]
+    },
+    {
+      "title": "ODFL dividend announcement, 22 October 2026",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "33"
+      ]
+    }
   ],
-  "limitations": "M29 shocks are conditional, not forecasts or probabilities. Aggregate yields are mix-affected; causal WTP and elasticity unverified. M33 boundary applied retrospectively, not M29's original hurdle. Physical investment held fixed; no rating adopted."
+  "limitations": "M29 shocks are conditional, not forecasts or probabilities. Aggregate yields are mix-affected; causal WTP and elasticity unverified. M33 boundary applied retrospectively, not M29's original hurdle. Physical investment held fixed; no rating adopted.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "29",
+      "33",
+      "25"
+    ],
+    "source_use": "Company service and ex-fuel yield evidence, methodological literature and dividend; WTP shock and valuation sensitivity are analyst scenarios.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

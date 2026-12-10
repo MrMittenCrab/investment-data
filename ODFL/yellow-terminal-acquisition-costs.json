@@ -26,11 +26,62 @@
   "finding": "XPO paid $870m for 28 terminals; approximately 2,900 doors implied $300,000 cash consideration per door.",
   "sources": [
     {
-      "title": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "12"
+      "title": "XPO FY2023 10-K, Yellow asset acquisition",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600324000022/xpo-20231231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "12"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "XPO Q2 2024 10-Q, door count",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600324000073/xpo-20240630.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "12"
+      ]
+    },
+    {
+      "title": "Saia 8-K, December 5, 2023",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000095017023069432/saia-20231205.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "12"
+      ]
+    },
+    {
+      "title": "Transport Topics, Estes auction",
+      "url": "https://www.ttnews.com/articles/estes-yellow-terminals",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "12"
+      ]
+    }
   ],
-  "limitations": "Portfolio transaction prices are not greenfield costs or comparable appraisals; differences in site size, quality and location. Do not add property value to operating enterprise value."
+  "limitations": "Portfolio transaction prices are not greenfield costs or comparable appraisals; differences in site size, quality and location. Do not add property value to operating enterprise value.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "12"
+    ],
+    "source_use": "XPO FY2023 10-K and Q2 2024 10-Q, Saia 8-K, and Transport Topics reporting of Estes auction; per-terminal and per-door ratios calculated by author. Estes price is secondary reporting, not a primary filing.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "12"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

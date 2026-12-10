@@ -43,7 +43,155 @@
   ],
   "finding": "Trading scenarios and cash-flow valuations do not converge; preferred accumulation target remains provisional.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json"
+    {
+      "title": "ODFL March 2026 investor presentation, slide 15",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "January 16, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25",
+        "34"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26"
+      ]
+    },
+    {
+      "title": "XPO FY25 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26"
+      ]
+    },
+    {
+      "title": "Saia Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26"
+      ]
+    },
+    {
+      "title": "Damodaran, growth value drivers",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/growthvaluedrivers.htm",
+      "source_type": "methodology_or_research",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "26"
+      ]
+    },
+    {
+      "title": "Q3 2026 10-Q, cash flows and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "32"
+      ]
+    },
+    {
+      "title": "Q2 2026 10-Q, cash flows and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "32"
+      ]
+    },
+    {
+      "title": "ODFL dividend announcement, 22 October 2026",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000029/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "33"
+      ]
+    },
+    {
+      "title": "2022 Form 10-K, Tractors, Trailers and Maintenance; Properties",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "GuruFocus ODFL forward P/E",
+      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "07"
+      ]
+    },
+    {
+      "title": "InsiderStreet equity factsheet",
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "01"
+      ]
+    }
   ],
-  "limitations": "The trading outcomes are conditional; no probability calibration, final BUY rating or common market/intrinsic value established. Dividend not guaranteed."
+  "limitations": "The trading outcomes are conditional; no probability calibration, final BUY rating or common market/intrinsic value established. Dividend not guaranteed.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "25",
+      "26",
+      "30",
+      "32",
+      "33",
+      "34",
+      "36"
+    ],
+    "source_use": "Historical issuer/market inputs, industry growth and regional share evidence; target prices are author scenarios, not issuer targets; dividend and multiple conditional.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

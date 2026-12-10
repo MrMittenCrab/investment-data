@@ -99,25 +99,167 @@
   "finding": "ODFL gained 66.42% by 29 May 2026 versus 10.67% for the S&P 500, then declined despite positive reported Q2 and Q3 EPS growth.",
   "sources": [
     {
-      "title": "Original valuation workbook, Beta sheet, matched month-end price series",
-      "url": "ODFL_Part_C_Valuation.xlsx#Beta"
-    },
-    {
       "title": "ODFL 29 July 2026 earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "ODFL 28 October 2026 earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "S&P 500 price index (FRED)",
-      "url": "https://fred.stlouisfed.org/data/SP500"
+      "url": "https://fred.stlouisfed.org/data/SP500",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "Historical price observations",
-      "url": "https://chartexchange.com/symbol/nasdaq-odfl/historical/"
+      "url": "https://chartexchange.com/symbol/nasdaq-odfl/historical/",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
+    },
+    {
+      "title": "Q4 2025",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-036791/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "31"
+      ]
+    },
+    {
+      "title": "Q1 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000009/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "31"
+      ]
+    },
+    {
+      "title": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/odfl/history/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "31"
+      ]
+    },
+    {
+      "title": "2021",
+      "url": "https://www.statmuse.com/money/ask/s-and-p-500-price-from-1st-jan-2021-to-dec-31-2021",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "2022",
+      "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closes-in-2022",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "2023",
+      "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closing-for-2023",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "2024",
+      "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-values-2024",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "2025",
+      "url": "https://www.statmuse.com/money/ask?q=s%26p+500+2025+monthly+value",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "2026",
+      "url": "https://www.statmuse.com/money/ask/s-and-p-500-monthly-closes-in-2026",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "October 2026 close",
+      "url": "https://historyofmarket.com/sp500/years/2026/10/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "September/August closes",
+      "url": "https://historyofmarket.com/sp500/years/2026/09/",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "November close",
+      "url": "https://www.statmuse.com/money/ask?q=s%26p+500+close+each+day+november+2026",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
     }
   ],
-  "limitations": "Price returns exclude dividends; broad-market comparison is not risk-matched. The timing does not identify causes or the time at which analysts revised forecasts."
+  "limitations": "Price returns exclude dividends; broad-market comparison is not risk-matched. The timing does not identify causes or the time at which analysts revised forecasts.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "31",
+      "02",
+      "01"
+    ],
+    "source_use": "Archived supplied ODFL closes, historical S&P series and issuer results release dates; author indexed returns and timing comparison.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#Beta",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }
