@@ -4302,9 +4302,9 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "2d772fd213e32d12146769984ccf0511467e0464",
-    "exhibits": 44,
-    "note": "35 prior datasets retained; nine original-source historical exhibits added and M25 bridge labels corrected; no new forecasts or rating.",
+    "snapshot_commit": "df6f988fe0ab2c6a45d9359e6a04c66d21d9612b",
+    "exhibits": 50,
+    "note": "Preserved all 44 existing datasets, including nine added in a separate investigation; added six workbook-derived datasets for revised analytical exhibits. No images or workbook stored in repository.",
     "previous_snapshot": {
       "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
       "snapshot_commit": "ccf66ed4d48a743ff62e0dd49f63e2c021f1fafa",
@@ -4452,11 +4452,20 @@
         "module": "25",
         "reason": "Original source establishes sequential bridge stage labels."
       }
-    ]
+    ],
+    "latest_additions": [
+      "ODFL/forecast-operating-cash-conversion.json",
+      "ODFL/selected-trading-target-price-bridge.json",
+      "ODFL/intrinsic-value-by-cash-flow-phase.json",
+      "ODFL/forecast-market-share-trajectory.json",
+      "ODFL/earnings-and-exit-multiple-return-sensitivity.json",
+      "ODFL/peer-operating-profit-conversion-adjustment.json"
+    ],
+    "preceding_commit": "2d772fd213e32d12146769984ccf0511467e0464"
   },
   "report_synthesis": {
-    "artifact": "ODFL_Equity_Research_Report_Provisional.docx",
-    "sha256": "71b946936a2156c5f8fe4818deb17c0584737e574eb11e98592bd38eac639cb0",
+    "artifact": "ODFL_Equity_Research_Report_Visual.docx",
+    "sha256": "49e8dae02dc77be106b221ce12f85f074615cc15460fb137597e58da6e2fd3f4",
     "as_of": "2026-11-30",
     "workbook": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx",
     "workbook_sha256": "fd9a2e9a6f152417a31ddbf750b6fd5b1ae159cc0fa80957d5b7b6cb8aea4cd0",
@@ -4464,32 +4473,118 @@
     "pages": 15,
     "new_figures": [
       {
-        "dataset": "revenue-growth-composition",
-        "worksheet": "Pitch Earnings A7:I9"
+        "figure": 1,
+        "title": "Earnings quality",
+        "datasets": [
+          "revenue-growth-composition",
+          "disposal-adjusted-earnings-growth"
+        ]
       },
       {
-        "dataset": "operating-margins-by-carrier",
-        "worksheet": "Pitch Competition A7:D10"
+        "figure": 2,
+        "title": "Competitive margins and yield premium",
+        "datasets": [
+          "operating-margins-by-carrier",
+          "ex-fuel-yields-by-carrier"
+        ]
       },
       {
-        "dataset": "shipment-recovery-and-equipment-capacity",
-        "worksheet": "Pitch Capacity A30:E35"
+        "figure": 3,
+        "title": "Cost composition and shipment share",
+        "datasets": [
+          "carrier-unit-cost-composition",
+          "shipment-share-and-yield-premium"
+        ]
       },
       {
-        "dataset": "fy2028-earnings-bridge-group-base-to-recovery",
-        "worksheet": "C Reconciliation B41:B47"
+        "figure": 4,
+        "title": "Historical operating calibration",
+        "datasets": [
+          "shipment-recovery-after-contraction",
+          "historical-ex-fuel-yield-growth"
+        ]
       },
       {
-        "dataset": "earnings-surprises-and-market-reactions",
-        "worksheet": "Pitch Market A28:M31"
+        "figure": 5,
+        "title": "Network throughput and cash generation",
+        "datasets": [
+          "shipment-recovery-and-equipment-capacity",
+          "cash-generation-and-capital-expenditure"
+        ]
       },
       {
-        "dataset": "valuation-method-reconciliation",
-        "worksheet": "Pitch Market A97:D102"
+        "figure": 6,
+        "title": "Operating cash conversion",
+        "datasets": [
+          "forecast-operating-cash-conversion"
+        ]
+      },
+      {
+        "figure": 7,
+        "title": "Market anticipation and earnings reactions",
+        "datasets": [
+          "stock-performance-before-earnings-recovery",
+          "earnings-surprises-and-market-reactions"
+        ]
+      },
+      {
+        "figure": 8,
+        "title": "Earnings-regime multiple ranges",
+        "datasets": [
+          "forward-pe-by-earnings-regime"
+        ]
+      },
+      {
+        "figure": 9,
+        "title": "Price-target waterfall",
+        "datasets": [
+          "selected-trading-target-price-bridge"
+        ]
+      },
+      {
+        "figure": 10,
+        "title": "Profitability-adjusted peer valuation",
+        "datasets": [
+          "peer-profitability-and-forward-valuation",
+          "peer-operating-profit-conversion-adjustment"
+        ]
+      },
+      {
+        "figure": 11,
+        "title": "Cash-flow duration and share trajectory",
+        "datasets": [
+          "intrinsic-value-by-cash-flow-phase",
+          "forecast-market-share-trajectory"
+        ]
+      },
+      {
+        "figure": 12,
+        "title": "Capacity-based capex sensitivity",
+        "datasets": [
+          "capital-expenditure-and-intrinsic-value"
+        ]
+      },
+      {
+        "figure": 13,
+        "title": "Valuation outcomes",
+        "datasets": [
+          "valuation-method-reconciliation"
+        ]
+      },
+      {
+        "figure": 14,
+        "title": "Earnings and multiple return sensitivity",
+        "datasets": [
+          "earnings-and-exit-multiple-return-sensitivity"
+        ]
       }
     ],
-    "status": "provisional_report_no_new_valuation",
-    "validation": "Workbook hash matches M36; 16 cached valuation tie-outs and EPS reconciliation verified; DCF bridge component sum and EV-to-equity bridge checked; report rendered to 15 pages and visually reviewed. Preserved original business, industry and Member B forecast content; updated stale handoff text and cutoff note. No new forecasts or rating adopted.",
-    "limitations": "Original HTML 01–16 unavailable; historical forecast vintages and economic validation remain incomplete. Report uses current integrated workbook rather than initiating another model. Group base remains independent, and final group rating is unresolved."
+    "status": "unified_provisional_report_visual_revision_no_new_valuation",
+    "validation": "Verified workbook hash; FCFF/NOPAT identity, DCF phase sum, price bridge, peer adjusted multiple and selected EPS × exit P/E total return; six added pitch files committed and retrieved. Rendered report to 15 pages; analytical figures checked. Earlier group business and industry sections retained; no numerical forecast or rating policy modified.",
+    "limitations": "Proposed unified recovery forecast, conditional trading valuation; not evidence of group agreement or formal validated rating. Two additional figures' component datasets use newly recovered archival pitch evidence; historical provider vintages and cross-carrier cost/operating scopes remain limited.",
+    "previous_artifact": "ODFL_Equity_Research_Report_Provisional.docx",
+    "source_report": "ODFL_Equity_Research_Report_Unified.docx",
+    "source_report_sha256": "0073b67a273a70e1becbc629c4b85a61530e1c77c9dfb22f9d750f2734a7eb25",
+    "pitch_snapshot": "df6f988fe0ab2c6a45d9359e6a04c66d21d9612b"
   }
 }
