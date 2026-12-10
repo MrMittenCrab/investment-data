@@ -1,0 +1,185 @@
+{
+  "ticker": "ODFL",
+  "title": "Three-driver recovery and required ex-fuel revenue growth",
+  "as_of": "2026-12-09",
+  "definition": "Scenario calculations, not a new forecast. Identical growth in FY2027 and FY2028; ex-fuel revenue = shipment count × weight per shipment × ex-fuel revenue per unit weight; fuel revenue scales with count as inherited, not weight. EBIT uses inherited 45% incremental conversion and 30% ceiling; normalization subtracts fixed M32 EBIT reduction after ceiling. Shares, tax and exit P/E fixed.",
+  "inputs": {
+    "reference_price_usd": 177.14,
+    "dividend_usd": 1.16,
+    "exit_pe": 24.81335633990501,
+    "shares_m": 203.25419878075198,
+    "base_revenue_m": 5982.8164,
+    "base_exfuel_revenue_m": 4819.1586102,
+    "base_ebit_margin_pct": 27.5,
+    "tax_pct": 24.8,
+    "ebit_ceiling_pct": 30,
+    "tsr_floor_pct": 10,
+    "normalization_ebit_reduction_m": 63.318792266039964
+  },
+  "data": {
+    "original_forecast_repriced": {
+      "shipment_growth_pct": 5.8714885250006565,
+      "weight_growth_pct": 0,
+      "yield_per_weight_growth_pct": 4.856519664644532,
+      "incremental_ebit_pct": 45,
+      "normalization_ebit_reduction_m": 0,
+      "exfuel_growth_pct": 11.013158184469196,
+      "eps": 7.951778049276439,
+      "target": 197.310302272531,
+      "tsr_pct": 12.041493887620526
+    },
+    "illustrative_three_driver_scenario": {
+      "shipment_growth_pct": 4,
+      "weight_growth_pct": 2,
+      "yield_per_weight_growth_pct": 4,
+      "incremental_ebit_pct": 45,
+      "normalization_ebit_reduction_m": 0,
+      "exfuel_growth_pct": 10.3232,
+      "eps": 7.829249418817827,
+      "target": 194.26995570312096,
+      "tsr_pct": 10.325141528238092
+    },
+    "scenario_normalized": {
+      "shipment_growth_pct": 4,
+      "weight_growth_pct": 2,
+      "yield_per_weight_growth_pct": 4,
+      "incremental_ebit_pct": 45,
+      "normalization_ebit_reduction_m": 63.318792266039964,
+      "exfuel_growth_pct": 10.3232,
+      "eps": 7.594982515257205,
+      "target": 188.45700754642505,
+      "tsr_pct": 7.043585608233638
+    },
+    "threshold_cases": [
+      {
+        "shipment_growth_pct": 6.7214361986139055,
+        "weight_growth_pct": 0,
+        "yield_per_weight_growth_pct": 3.2519925218931434,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "exfuel_growth_pct": 10.192009323049799,
+        "eps": 7.8060378993751875,
+        "target": 193.6940000000001,
+        "tsr_pct": 10.000000000000053
+      },
+      {
+        "shipment_growth_pct": 5.088371877561249,
+        "weight_growth_pct": 0,
+        "yield_per_weight_growth_pct": 4.856519664644532,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "exfuel_growth_pct": 10.192009323049799,
+        "eps": 7.8060378993751875,
+        "target": 193.6940000000001,
+        "tsr_pct": 10.000000000000053
+      },
+      {
+        "shipment_growth_pct": 3.954725776462065,
+        "weight_growth_pct": 0,
+        "yield_per_weight_growth_pct": 6,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "exfuel_growth_pct": 10.192009323049799,
+        "eps": 7.8060378993751875,
+        "target": 193.6940000000001,
+        "tsr_pct": 10.000000000000053
+      },
+      {
+        "shipment_growth_pct": 2.8870301802519043,
+        "weight_growth_pct": 0,
+        "yield_per_weight_growth_pct": 7.1,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "exfuel_growth_pct": 10.192009323049799,
+        "eps": 7.8060378993751875,
+        "target": 193.6940000000001,
+        "tsr_pct": 10.000000000000053
+      }
+    ],
+    "normalized_threshold": {
+      "shipment_growth_pct": 6.344360739983201,
+      "weight_growth_pct": 0,
+      "yield_per_weight_growth_pct": 4.856519664644532,
+      "incremental_ebit_pct": 45,
+      "normalization_ebit_reduction_m": 63.318792266039964,
+      "exfuel_growth_pct": 11.508995531561016,
+      "eps": 7.806037899375188,
+      "target": 193.6940000000001,
+      "tsr_pct": 10.000000000000053
+    },
+    "price_discrepancy": {
+      "selected": 177.14,
+      "other_providers_reported": [
+        177.53,
+        177.81
+      ],
+      "status": "provisional; verify exchange or consolidated closing print before date migration"
+    }
+  },
+  "finding": "A 4% shipment, 2% weight, 4% yield scenario barely exceeds the numerical BUY floor at the provisional December 9 price. At inherited margin assumptions required ex-fuel growth is 10.19% annually; with fixed normalization stress 11.51%. No independent forecast or formal rating adopted.",
+  "sources": [
+    {
+      "title": "Schwab market snapshot as of 4 pm ET December 9",
+      "url": "https://www.schwab.wallst.com/Research/Public/stocks/summary/?symbol=odfl",
+      "source_type": "market_data_provider",
+      "role": "Selected provisional December close",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "MarketWatch December 9 closing report",
+      "url": "https://www.marketwatch.com/data-news/old-dominion-freight-line-inc-stock-outperforms-competitors-on-strong-trading-day-80d5ecd8-41d7344db19e",
+      "source_type": "secondary_reporting",
+      "role": "Corroboration of selected price",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "Yahoo Finance ODFL historical prices",
+      "url": "https://finance.yahoo.com/quote/ODFL/history/",
+      "source_type": "market_data_provider",
+      "role": "Conflicting retrieved price; not used in calculation",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "Stock Analysis ODFL historical prices",
+      "url": "https://stockanalysis.com/stocks/odfl/history/",
+      "source_type": "market_data_provider",
+      "role": "Conflicting retrieved price; not used in calculation",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL November operating metrics",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000037/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Context for weight versus shipment count, not inputs to scenario",
+      "original_modules": [
+        "37"
+      ]
+    }
+  ],
+  "limitations": "Repricing only, no WACC, cash-flow timing, consensus, share count or forward multiple refresh. Weight-specific costs and fuel response not independently modeled. Fixed shock is an illustrative EBIT reduction not a full fuel-normalized forecast. Strict BUY requires more than the displayed equality threshold and evidential validation.",
+  "source_attribution": {
+    "status": "calculation_reproduced_source_price_conflict_unresolved",
+    "analysis_type": "conditional_scenario",
+    "model_modules": [
+      "25",
+      "32",
+      "33",
+      "37"
+    ],
+    "citation_label": "Sources: market price providers, issuer disclosure; team calculations.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "Inherited assumptions and normalization stress"
+      }
+    ]
+  }
+}
