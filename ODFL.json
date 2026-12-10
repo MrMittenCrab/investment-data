@@ -16,11 +16,12 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M29 confirms durable service differentiation but no identified incremental willingness-to-pay premium; linked price-volume erosion invalidates relative BUY targets at small shocks. No unconditional BUY adopted; further isolated pricing advocacy subordinated.",
+    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M30 distinguishes consensus EPS roll, variant EPS and multiple risk; observed earnings already in positive-growth regime. Walk-forward multiple tests do not establish reliable exit forecast; unchanged P/E remains conditional. The original BUY threshold is not jointly substantiated. No formal new rating or execution policy adopted.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
-    "pricing_power_diagnostic": "29"
+    "pricing_power_diagnostic": "29",
+    "trading_horizon_diagnostic": "30"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -1657,6 +1658,403 @@
       "limitation": "Aggregate yield not matched-lane base price; claims/revenue not frequency; no causal WTP or elasticity identified. Historical relative yield contraction scales hypothetical shock only; fixed physical investment, phased level shock, post-2031 exfuel share, incremental price/volume EBIT retention and terminal investment remain diagnostic. Upside reverse tests deliberately relax inherited margin ceiling, not forecasts. Inherited timing and repurchase approximations unchanged. No probability or rating adopted.",
       "artifact": "29_ODFL_Pricing_Power_and_Customer_Economics.html",
       "sha256": "a6a771b9aacb7870226ee70008e6e7cfd54b49ba85cc45a6ef35056e01148883"
+    },
+    {
+      "id": "30",
+      "title": "Cyclical trading valuation and multiple risk",
+      "parents": [
+        "01",
+        "06",
+        "07",
+        "23",
+        "25",
+        "26",
+        "29"
+      ],
+      "method": "Retain exact M29 engine. Decompose 12m price ratio=(FY28 consensus/FY27 consensus)*(modeled FY28 EPS/FY28 consensus)*(exit PE/entry PE). Classify known EPS growth at entry: negative=contraction; first positive after negative=early recovery; other positive=growth (first series observation predecessor unknown). Use all 38 completed four-quarter PE pairs; no conditioning on future recovery. Expanding evaluation starts after 12 completed past pairs, minimum 4 same-regime pairs or pooled fallback. Compare unchanged, expanding pooled median, conditional median and fixed 50% shrink to pooled median. Match 20 archived quarter-end prices to 16 realized 12m price-return windows and S&P price comparator. Reconcile market/DCF premium and reverse conditional execution thresholds.",
+      "inputs": {
+        "history_start": "2016Q1",
+        "history_end": "2026Q2",
+        "forward_pe": [
+          15.87,
+          16.39,
+          17.27,
+          21.6,
+          21.41,
+          24.04,
+          23.7,
+          26.32,
+          23.87,
+          23.26,
+          20.96,
+          15.63,
+          17.92,
+          18.69,
+          20.12,
+          22.47,
+          22.73,
+          35.34,
+          30.3,
+          29.15,
+          33.11,
+          33.9,
+          32.89,
+          35.09,
+          28.49,
+          22.88,
+          20.49,
+          23.98,
+          27.25,
+          33.22,
+          32.26,
+          30.21,
+          33.33,
+          28.9,
+          28.99,
+          30.73,
+          29.42,
+          31.94,
+          24.97,
+          30.84,
+          37.49,
+          40.75
+        ],
+        "known_eps_yoy": [
+          0.053,
+          -0.013,
+          -0.0222,
+          0.0442,
+          -0.0269,
+          0.1117,
+          0.2232,
+          0.2018,
+          1.8815,
+          0.6636,
+          0.6658,
+          0.7036,
+          -0.1837,
+          0.2377,
+          0.0852,
+          -0.0304,
+          -0.0773,
+          0.0148,
+          -0.1322,
+          0.2515,
+          0.3394,
+          0.5295,
+          0.852,
+          0.4416,
+          0.4968,
+          0.5308,
+          0.4289,
+          0.362,
+          0.21,
+          -0.0105,
+          -0.1972,
+          -0.0809,
+          0.0094,
+          0.0374,
+          0.116,
+          -0.0717,
+          -0.1633,
+          -0.1119,
+          -0.1419,
+          -0.1049,
+          -0.1138,
+          -0.042
+        ],
+        "quarter_price_start": "2021Q4",
+        "quarter_price_end": "2026Q3",
+        "quarter_price_columns": [
+          "ODFL_close",
+          "SP500_close"
+        ],
+        "quarter_prices": [
+          [
+            179.19,
+            4766.18
+          ],
+          [
+            149.34,
+            4530.41
+          ],
+          [
+            128.14,
+            3785.38
+          ],
+          [
+            124.385,
+            3585.62
+          ],
+          [
+            141.89,
+            3839.5
+          ],
+          [
+            170.42,
+            4109.31
+          ],
+          [
+            184.875,
+            4450.38
+          ],
+          [
+            204.57,
+            4288.05
+          ],
+          [
+            202.665,
+            4769.83
+          ],
+          [
+            219.31,
+            5254.35
+          ],
+          [
+            176.6,
+            5460.48
+          ],
+          [
+            198.64,
+            5762.48
+          ],
+          [
+            176.4,
+            5881.63
+          ],
+          [
+            165.45,
+            5611.85
+          ],
+          [
+            162.3,
+            6204.95
+          ],
+          [
+            140.78,
+            6688.46
+          ],
+          [
+            156.8,
+            6845.5
+          ],
+          [
+            195.4,
+            6528.52
+          ],
+          [
+            216.6,
+            7499.36
+          ],
+          [
+            173.84,
+            7651.54
+          ]
+        ],
+        "latest_eps_yoy_pct": [
+          32.3,
+          28.9
+        ],
+        "latest_eps_quarters": [
+          "2026Q2",
+          "2026Q3"
+        ],
+        "current_entry_regime": "growth",
+        "minimum_completed_pairs": 12,
+        "minimum_same_regime_pairs": 4,
+        "fixed_shrink_weight": 0.5,
+        "consensus_2027": 6.78,
+        "consensus_2028": 7.59,
+        "reference_price": 175.89,
+        "hurdle_pct": 15
+      },
+      "outputs": {
+        "exact_M25_spot_dcf": 126.11325814978471,
+        "exact_M25_dcf_target": 136.471237564561,
+        "exact_M25_pe_target": 206.28882611906084,
+        "exact_M26_peer_target": 203.98974328697835,
+        "eps_2028": 7.951778049276438,
+        "consensus_roll_target": 196.903407079646,
+        "consensus_roll_return": 0.11946902654867242,
+        "variant_eps_pct": 0.047665092131283116,
+        "variant_dollars": 9.385419039414854,
+        "required_eps": 7.796999999999999,
+        "required_exit_pe": 25.437518344517372,
+        "required_consensus_exit_pe": 26.65,
+        "required_retention": 0.9805354163160374,
+        "consensus_entry_ceiling": 171.22035398230088,
+        "candidate_entry_ceiling": 179.38158792961815,
+        "regime_columns": [
+          "regime",
+          "n",
+          "exit_median",
+          "multiple_ratio_p25",
+          "multiple_ratio_median",
+          "multiple_ratio_p75"
+        ],
+        "regimes": [
+          [
+            "all",
+            38,
+            28.695,
+            0.8831132480336642,
+            1.0953344296367353,
+            1.2919213720987197
+          ],
+          [
+            "contraction",
+            13,
+            29.15,
+            1.017212843429328,
+            1.2684151785714284,
+            1.297285269247886
+          ],
+          [
+            "early_recovery",
+            6,
+            31.66,
+            0.9613282474879162,
+            1.0856638307223812,
+            1.2148322851153042
+          ],
+          [
+            "growth",
+            19,
+            23.98,
+            0.7771292516320669,
+            0.9564759564759565,
+            1.3044430797981725
+          ]
+        ],
+        "walk_n": 23,
+        "walk_recent_n": 15,
+        "walk_columns": [
+          "method",
+          "MAE_turns",
+          "median_abs_log_error",
+          "recent_MAE_turns",
+          "recent_median_abs_log_error"
+        ],
+        "walk": [
+          [
+            "unchanged",
+            5.996086956521739,
+            0.18546127679862248,
+            5.522666666666667,
+            0.14927583864188237
+          ],
+          [
+            "pooled_median",
+            6.750869565217392,
+            0.23911786551433578,
+            6.321666666666667,
+            0.23780911417066525
+          ],
+          [
+            "conditional_median",
+            7.293913043478261,
+            0.28414345794941726,
+            7.225666666666666,
+            0.25867675321685274
+          ],
+          [
+            "half_shrink",
+            5.547608695652174,
+            0.21545804961187234,
+            5.059833333333334,
+            0.1665418916121031
+          ]
+        ],
+        "return_columns": [
+          "regime",
+          "n",
+          "median_price_return",
+          "median_excess_return",
+          "hit_15pct_count",
+          "outperform_count"
+        ],
+        "returns": [
+          [
+            "all",
+            16,
+            0.056083390077115436,
+            -0.002748270446890133,
+            7,
+            8
+          ],
+          [
+            "contraction",
+            7,
+            -0.028987632595199764,
+            -0.27172935534451736,
+            3,
+            3
+          ],
+          [
+            "early_recovery",
+            1,
+            -0.24558843645980577,
+            -0.3136272994970988,
+            0,
+            0
+          ],
+          [
+            "growth",
+            8,
+            0.21401694349477174,
+            0.09712696260505771,
+            4,
+            5
+          ]
+        ],
+        "growth_median_change_target": 197.310302272531,
+        "growth_p25_change_target": 160.31308106196335,
+        "growth_p75_change_target": 269.0920316706974,
+        "growth_median_exit_target": 190.68363762164898,
+        "spot_market_to_dcf": 1.3946987222477072,
+        "target_market_to_dcf": 1.5115919647278862,
+        "constant_relative_premium_target": 190.33626065485652,
+        "constant_dollar_premium_target": 186.24797941477624,
+        "required_premium_increase": 0.06271658014123571,
+        "candidate_premium_increase": 0.08381254002426619,
+        "m29_joint_stress_target": 183.82847057950494,
+        "required_good_weight_m29": 0.8212260659903926
+      },
+      "status": "trading_horizon_diagnostic_not_adopted",
+      "validation": "Exact M29 source hash matched register; Node reproduced original five-year DCFs and M25/M26/M29 baseline; independently implemented Python comparison matched 741 numerical values from historical analysis and return bridge. Chromium default, three presets, invalid input, reset and 86 table rows passed via set_content. Historical raw modules incomplete; economic validation incomplete.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "ODFL_Part_C_Valuation.xlsx#History,Beta,Inputs,Sources",
+        "https://ir.odfl.com/news-events/press-releases/detail/347/old-dominion-freight-line-reports-second-quarter-2026",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-034576/odfl-ex99_1.htm",
+        "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/normearn.htm",
+        "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-value-cyclical-companies"
+      ],
+      "limitation": "Forward multiple vintages, reporting dates and FY/NTM basis not fully verified; representative known-EPS lag anchor checked. 4Q windows overlap and observations are not independent; historical prices/corporate actions unverified; S&P price benchmark not risk-matched; Q2 2026 reported earnings include disposal gain. Historical exit quartiles are not calibrated forecasts; conditional two-state weight is not a probability estimate. Fixed comparison candidates not optimized, and no uniquely superior exit multiple validated. Market/DCF premium ratio inherits provisional DCF; no rating adopted.",
+      "artifact": "30_ODFL_Cyclical_Trading_Valuation.html",
+      "sha256": "e7f3a7fd47f7e2afc96aa50d912f774c1b39ded137bcc1010997f4738965a3b2"
     }
   ],
   "unresolved": [
@@ -1670,11 +2068,12 @@
     "M27: recover full original HTML bytes for 01–16 and revision files; identifiers now recorded. Reconcile exact historical assumptions, output timing and conflicting unit economics; do not substitute inferred findings.",
     "M27: use consistent forward GAAP/adjusted measures and independent peer-specific margin, capital and growth forecasts before treating controlled DCF differences as intrinsic mispricing; XPO segment scope and lease treatment require explicit validation.",
     "M28: historical-reference competitor improvements reverse relative discount; determine independently attainable incremental margins and associated reinvestment with comparable segment and cohort evidence before adoption. Consider competitor growth feedback on ODFL share and pricing. Do not equate conditional parity price with 12-month target.",
-    "M29: service advantage evidenced; matched-lane rate/choice/retention, customer disruption loss and causal WTP elasticity not disclosed. Do not add a pricing premium already embedded in yield. Small erosion breaks conditional BUY; DCF requires extraordinary uplift. Subordinate further isolated service-premium optimization; revisit overall decision criteria and remaining material specification risk."
+    "M29: service advantage evidenced; matched-lane rate/choice/retention, customer disruption loss and causal WTP elasticity not disclosed. Do not add a pricing premium already embedded in yield. Small erosion breaks conditional BUY; DCF requires extraordinary uplift. Subordinate further isolated service-premium optimization; revisit overall decision criteria and remaining material specification risk.",
+    "M30: obtain vintage-correct historical FY1/FY2 estimates and matched adjusted closes, verify release dates, test nonoverlapping and benchmark-adjusted returns. No independently justified 12-month exit multiple or probability model; candidate trading target requires expansion of market/DCF ratio. Avoid additional unsupported favorable assumptions; determine decision using existing threshold and explicit residual uncertainty."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M29 preserved all M01–28 entries; exact M28 engine recovered; zero-shock reconciliation, independent Python and browser interaction checks passed. Original HTML 01–16 unavailable.",
+    "validation": "M30 preserved all M01–29 entries; exact M29 engine recovered, historical data read from original workbook; independent Python and browser checks passed. Original HTML 01–16 unavailable.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
