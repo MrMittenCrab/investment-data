@@ -1,0 +1,67 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL operating earnings still recover after excluding disposal gains",
+  "as_of": "2026-11-30",
+  "definition": "2026 vs 2025 EBIT and EPS excluding net PP&E disposal gains/losses. EBIT in USD m, EPS in USD/share using period tax rates and diluted share count. Net gains positive, losses negative.",
+  "data": [
+    {
+      "period": "Q2",
+      "2025_reported_EBIT_usd_m": 357.895,
+      "2026_reported_EBIT_usd_m": 465.301,
+      "2025_net_disposal_gain_usd_m": -1.6,
+      "2026_net_disposal_gain_usd_m": 17.2,
+      "2025_disposal_adjusted_EBIT_usd_m": 359.495,
+      "2026_disposal_adjusted_EBIT_usd_m": 448.101,
+      "reported_EBIT_growth_pct": 30.010477933472114,
+      "disposal_adjusted_EBIT_growth_pct": 24.64735253619661,
+      "2025_disposal_adjusted_EPS_usd": 1.2717954035557397,
+      "2026_disposal_adjusted_EPS_usd": 1.6180006228589225
+    },
+    {
+      "period": "Q3",
+      "2025_reported_EBIT_usd_m": 360.844,
+      "2026_reported_EBIT_usd_m": 452.645,
+      "2025_net_disposal_gain_usd_m": -2.684,
+      "2026_net_disposal_gain_usd_m": -1.108,
+      "2025_disposal_adjusted_EBIT_usd_m": 363.528,
+      "2026_disposal_adjusted_EBIT_usd_m": 453.753,
+      "reported_EBIT_growth_pct": 25.440633625611063,
+      "disposal_adjusted_EBIT_growth_pct": 24.819271142800538,
+      "2025_disposal_adjusted_EPS_usd": 1.2943004106250415,
+      "2026_disposal_adjusted_EPS_usd": 1.6556901240618485
+    },
+    {
+      "period": "9M",
+      "2025_reported_EBIT_usd_m": 1056.794,
+      "2026_reported_EBIT_usd_m": 1235.287,
+      "2025_net_disposal_gain_usd_m": -6.019,
+      "2026_net_disposal_gain_usd_m": 18.959,
+      "2025_disposal_adjusted_EBIT_usd_m": 1062.813,
+      "2026_disposal_adjusted_EBIT_usd_m": 1216.328,
+      "reported_EBIT_growth_pct": 16.890046688380124,
+      "disposal_adjusted_EBIT_growth_pct": 14.444215492283208,
+      "2025_disposal_adjusted_EPS_usd": 3.7646603856287086,
+      "2026_disposal_adjusted_EPS_usd": 4.400044232777868
+    }
+  ],
+  "finding": "Nine-month reported EBIT rose 16.9%; after removing disposal gains and losses from both years, growth is 14.44%.",
+  "sources": [
+    {
+      "title": "Q2 2026 10-Q, cash flow and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm"
+    },
+    {
+      "title": "Q3 2026 10-Q, cash flow and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+    },
+    {
+      "title": "Q2 financial results",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm"
+    },
+    {
+      "title": "Q3 financial results",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm"
+    }
+  ],
+  "limitations": "Q2 disposal values rounded as reported; Q3 derived from 9M less 6M cash-flow disposal amounts. Adjusted EPS calculated from net income rather than rounded EPS; not a full normalized earnings or fuel-neutral series."
+}

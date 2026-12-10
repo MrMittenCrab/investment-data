@@ -1,0 +1,56 @@
+{
+  "ticker": "ODFL",
+  "title": "Forward P/E did not reliably expand after earnings growth was established",
+  "as_of": "2026-11-30",
+  "definition": "ODFL quarterly forward P/E archive, entry quarters 2016Q1–2025Q2 with exits four quarters later through 2026Q2. Contraction = negative known EPS YoY; early recovery = first positive reading after negative; growth = other positive reading. Multiple change = (exit P/E / entry P/E − 1) × 100; quartiles are descriptive.",
+  "data": [
+    {
+      "entry_regime": "all",
+      "completed_four_quarter_pairs": 38,
+      "median_exit_pe_x": 28.695,
+      "p25_multiple_change_pct": -11.68867519663358,
+      "median_multiple_change_pct": 9.533442963673533,
+      "p75_multiple_change_pct": 29.192137209871973
+    },
+    {
+      "entry_regime": "contraction",
+      "completed_four_quarter_pairs": 13,
+      "median_exit_pe_x": 29.15,
+      "p25_multiple_change_pct": 1.721284342932794,
+      "median_multiple_change_pct": 26.84151785714284,
+      "p75_multiple_change_pct": 29.7285269247886
+    },
+    {
+      "entry_regime": "early_recovery",
+      "completed_four_quarter_pairs": 6,
+      "median_exit_pe_x": 31.66,
+      "p25_multiple_change_pct": -3.867175251208377,
+      "median_multiple_change_pct": 8.566383072238114,
+      "p75_multiple_change_pct": 21.483228511530417
+    },
+    {
+      "entry_regime": "growth",
+      "completed_four_quarter_pairs": 19,
+      "median_exit_pe_x": 23.98,
+      "p25_multiple_change_pct": -22.28707483679331,
+      "median_multiple_change_pct": -4.352404352404349,
+      "p75_multiple_change_pct": 30.444307979817253
+    }
+  ],
+  "finding": "The median subsequent multiple change was +26.84% during contraction, +8.57% during early recovery, and −4.35% when growth was established.",
+  "sources": [
+    {
+      "title": "Original valuation workbook, History sheet; point-in-time archive unverified",
+      "url": "ODFL_Part_C_Valuation.xlsx#History"
+    },
+    {
+      "title": "ODFL model register; historical P/E, known EPS growth and definitions",
+      "url": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json"
+    },
+    {
+      "title": "Original forward P/E data provider cited in workbook",
+      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL"
+    }
+  ],
+  "limitations": "38 overlapping windows; not independent observations or calibrated probabilities. Estimate vintages, reporting lags and FY/NTM basis require verification. The first entry lacks prior growth information."
+}

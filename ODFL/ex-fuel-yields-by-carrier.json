@@ -1,0 +1,68 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL commands a reported ex-fuel yield premium over XPO and Saia",
+  "as_of": "2026-11-30",
+  "definition": "Q3 LTL revenue per hundredweight excluding fuel surcharges, USD per 100 pounds. Premium = (ODFL yield / peer yield − 1) × 100. XPO North American LTL; ODFL and Saia LTL operating statistics.",
+  "data": [
+    {
+      "period": "2023-Q3",
+      "ODFL_usd_per_cwt": 26.29,
+      "XPO_usd_per_cwt": 22.81,
+      "SAIA_usd_per_cwt": 21.39,
+      "ODFL_premium_to_XPO_pct": 15.256466462078034,
+      "ODFL_premium_to_SAIA_pct": 22.90790088826553
+    },
+    {
+      "period": "2024-Q3",
+      "ODFL_usd_per_cwt": 27.49,
+      "XPO_usd_per_cwt": 24.34,
+      "SAIA_usd_per_cwt": 21.75,
+      "ODFL_premium_to_XPO_pct": 12.941659819227613,
+      "ODFL_premium_to_SAIA_pct": 26.390804597701134
+    },
+    {
+      "period": "2025-Q3",
+      "ODFL_usd_per_cwt": 28.78,
+      "XPO_usd_per_cwt": 25.77,
+      "SAIA_usd_per_cwt": 21.72,
+      "ODFL_premium_to_XPO_pct": 11.680248350795509,
+      "ODFL_premium_to_SAIA_pct": 32.50460405156539
+    },
+    {
+      "period": "2026-Q3",
+      "ODFL_usd_per_cwt": 30.25,
+      "XPO_usd_per_cwt": 26.7,
+      "SAIA_usd_per_cwt": 21.25,
+      "ODFL_premium_to_XPO_pct": 13.295880149812733,
+      "ODFL_premium_to_SAIA_pct": 42.352941176470594
+    }
+  ],
+  "finding": "ODFL’s relative yield premium to XPO declined from 15.26% to 13.30%, while its premium to Saia increased from 22.91% to 42.35%.",
+  "sources": [
+    {
+      "title": "ODFL Q3 2024 operating statistics",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017024116488/odfl-ex99_1.htm"
+    },
+    {
+      "title": "ODFL Q3 2026 operating statistics",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm"
+    },
+    {
+      "title": "XPO Q3 2024 operating statistics",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results"
+    },
+    {
+      "title": "XPO Q3 2026 operating statistics",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results"
+    },
+    {
+      "title": "Saia Q3 2024 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000095017024117401/saia-20240930.htm"
+    },
+    {
+      "title": "Saia Q3 2026 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm"
+    }
+  ],
+  "limitations": "Aggregate revenue per hundredweight is influenced by shipment weight, distance, commodity, accessorial and customer mix. This is not a matched-lane price or a causal willingness-to-pay premium."
+}

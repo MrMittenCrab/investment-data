@@ -1,0 +1,55 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL’s returns on capital and valuation through the freight cycle",
+  "as_of": "2026-11-30",
+  "definition": "Fiscal-year-end valuation multiples (times) and archived FY ROIC (percent) as supplied in original workbook History worksheet. Forward P/E is archived provider series, not a new estimate.",
+  "data": [
+    {
+      "fiscal_year": 2021,
+      "trailing_pe_x": 40.31,
+      "trailing_EV_EBITDA_x": 24.58,
+      "archived_forward_pe_x": 35.73,
+      "ROIC_pct": 36.02
+    },
+    {
+      "fiscal_year": 2022,
+      "trailing_pe_x": 23.3,
+      "trailing_EV_EBITDA_x": 14.71,
+      "archived_forward_pe_x": 24.28,
+      "ROIC_pct": 41.84
+    },
+    {
+      "fiscal_year": 2023,
+      "trailing_pe_x": 36,
+      "trailing_EV_EBITDA_x": 22.3,
+      "archived_forward_pe_x": 31.75,
+      "ROIC_pct": 33.26
+    },
+    {
+      "fiscal_year": 2024,
+      "trailing_pe_x": 32.19,
+      "trailing_EV_EBITDA_x": 19.87,
+      "archived_forward_pe_x": 32.27,
+      "ROIC_pct": 29.03
+    },
+    {
+      "fiscal_year": 2025,
+      "trailing_pe_x": 32.4,
+      "trailing_EV_EBITDA_x": 18.9,
+      "archived_forward_pe_x": 32.07,
+      "ROIC_pct": 24.29
+    }
+  ],
+  "finding": "ROIC declined from 41.84% in 2022 to 24.29% in 2025 while trailing P/E rose from 23.30× to 32.40×.",
+  "sources": [
+    {
+      "title": "Original Part C History worksheet, S24",
+      "url": "ODFL_Part_C_Valuation.xlsx#History"
+    },
+    {
+      "title": "Stock Analysis/Fiscal.ai archived ratios",
+      "url": "https://stockanalysis.com/stocks/odfl/financials/ratios/"
+    }
+  ],
+  "limitations": "Historical provider vintage and ROIC definition not independently authenticated; historical total ROIC is not incremental ROIC; year-end retrospective estimates may have look-ahead bias."
+}

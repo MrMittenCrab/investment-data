@@ -1,0 +1,68 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL’s regional market-share gains have slowed",
+  "as_of": "2026-11-30",
+  "definition": "Company-reported LTL regional market shares (%), with fixed 2025 regional market size weights (USD billions). Weighted relative CAGR = (weighted final share / weighted initial share)^(1/5) − 1. Weights sum to $44.1bn.",
+  "data": [
+    {
+      "region": "Pacific Northwest",
+      "market_2025_usd_bn": 1.4,
+      "share_2010_pct": 6.9,
+      "share_2015_pct": 11.1,
+      "share_2020_pct": 12.8,
+      "share_2025_pct": 14.9
+    },
+    {
+      "region": "West",
+      "market_2025_usd_bn": 6.5,
+      "share_2010_pct": 7.3,
+      "share_2015_pct": 9.8,
+      "share_2020_pct": 11.3,
+      "share_2025_pct": 13.4
+    },
+    {
+      "region": "South Central",
+      "market_2025_usd_bn": 5.9,
+      "share_2010_pct": 6.2,
+      "share_2015_pct": 9.4,
+      "share_2020_pct": 10.6,
+      "share_2025_pct": 11.4
+    },
+    {
+      "region": "Midwest",
+      "market_2025_usd_bn": 14,
+      "share_2010_pct": 5.6,
+      "share_2015_pct": 9,
+      "share_2020_pct": 11.2,
+      "share_2025_pct": 12.1
+    },
+    {
+      "region": "Northeast",
+      "market_2025_usd_bn": 6.1,
+      "share_2010_pct": 6.4,
+      "share_2015_pct": 9.3,
+      "share_2020_pct": 10.7,
+      "share_2025_pct": 11.9
+    },
+    {
+      "region": "South",
+      "market_2025_usd_bn": 10.2,
+      "share_2010_pct": 7.9,
+      "share_2015_pct": 10.8,
+      "share_2020_pct": 11.1,
+      "share_2025_pct": 11.6
+    }
+  ],
+  "finding": "Fixed-weight annual relative share growth falls from 7.95% in 2010–2015 to 2.73% in 2015–2020 and 1.83% in 2020–2025.",
+  "sources": [
+    {
+      "title": "ODFL March 2026 investor presentation, regional market-share graphic (p. 15); prior verified transcription",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15"
+    },
+    {
+      "title": "ODFL model register, regional share calibration and source notes",
+      "url": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json"
+    }
+  ],
+  "limitations": "Company proprietary industry sample differs from total market. Fixed 2025 weights are used to compare changes, not estimate actual historical national shares. Disclosed database size is $45.9bn; six regional weights total $44.1bn."
+}

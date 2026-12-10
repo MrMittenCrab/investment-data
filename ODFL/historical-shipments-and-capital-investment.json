@@ -1,0 +1,114 @@
+{
+  "ticker": "ODFL",
+  "title": "Network investment continued during ODFL’s shipment downturn",
+  "as_of": "2026-11-30",
+  "definition": "Fiscal-year consolidated financial results (USD millions); LTL shipment count (millions); operating margin and gross capex/revenue in percent. Gross capex is purchase of PP&E, not net capex.",
+  "data": [
+    {
+      "fiscal_year": 2017,
+      "revenue_usd_m": 3358.112,
+      "EBIT_usd_m": 575.886,
+      "gross_capex_usd_m": 382.125,
+      "DA_usd_m": 205.763,
+      "shipments_m": 10.736,
+      "EBIT_margin_pct": 17.14910044691779,
+      "gross_capex_to_revenue_pct": 11.379161862379814
+    },
+    {
+      "fiscal_year": 2018,
+      "revenue_usd_m": 4043.695,
+      "EBIT_usd_m": 817.051,
+      "gross_capex_usd_m": 588.292,
+      "DA_usd_m": 230.357,
+      "shipments_m": 11.748,
+      "EBIT_margin_pct": 20.20555457323067,
+      "gross_capex_to_revenue_pct": 14.548377164944437
+    },
+    {
+      "fiscal_year": 2019,
+      "revenue_usd_m": 4109.111,
+      "EBIT_usd_m": 818.706,
+      "gross_capex_usd_m": 479.325,
+      "DA_usd_m": 253.681,
+      "shipments_m": 11.491,
+      "EBIT_margin_pct": 19.92416364512908,
+      "gross_capex_to_revenue_pct": 11.664931903762152
+    },
+    {
+      "fiscal_year": 2020,
+      "revenue_usd_m": 4015.129,
+      "EBIT_usd_m": 906.882,
+      "gross_capex_usd_m": 225.081,
+      "DA_usd_m": 261.267,
+      "shipments_m": 10.869,
+      "EBIT_margin_pct": 22.58662174988649,
+      "gross_capex_to_revenue_pct": 5.605822378309639
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue_usd_m": 5256.328,
+      "EBIT_usd_m": 1391.602,
+      "gross_capex_usd_m": 550.077,
+      "DA_usd_m": 259.899,
+      "shipments_m": 12.88,
+      "EBIT_margin_pct": 26.474793810431922,
+      "gross_capex_to_revenue_pct": 10.465043277360165
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue_usd_m": 6260.077,
+      "EBIT_usd_m": 1840.632,
+      "gross_capex_usd_m": 775.148,
+      "DA_usd_m": 276.066,
+      "shipments_m": 12.989,
+      "EBIT_margin_pct": 29.402705429981136,
+      "gross_capex_to_revenue_pct": 12.382403603022775
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue_usd_m": 5866.152,
+      "EBIT_usd_m": 1640.673,
+      "gross_capex_usd_m": 757.309,
+      "DA_usd_m": 324.449,
+      "shipments_m": 12.176,
+      "EBIT_margin_pct": 27.968470643106418,
+      "gross_capex_to_revenue_pct": 12.909808678670446
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue_usd_m": 5814.81,
+      "EBIT_usd_m": 1543.998,
+      "gross_capex_usd_m": 771.318,
+      "DA_usd_m": 344.578,
+      "shipments_m": 12.011,
+      "EBIT_margin_pct": 26.552853833573238,
+      "gross_capex_to_revenue_pct": 13.264715442121066
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue_usd_m": 5496.389,
+      "EBIT_usd_m": 1361.045,
+      "gross_capex_usd_m": 415.034,
+      "DA_usd_m": 364.691,
+      "shipments_m": 11.072,
+      "EBIT_margin_pct": 24.7625304540854,
+      "gross_capex_to_revenue_pct": 7.55103032190771
+    }
+  ],
+  "finding": "Shipments fell from 12.989m in 2022 to 11.072m in 2025 despite substantial investment in 2023–24.",
+  "sources": [
+    {
+      "title": "Reproduced history from recovered network-economics engine",
+      "url": "https://github.com/MrMittenCrab/model-data/blob/ace4ee747f5ab88a4c3c61112a055f4b515aedae/ODFL.json"
+    },
+    {
+      "title": "ODFL FY2025 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm"
+    },
+    {
+      "title": "ODFL FY2022 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm"
+    }
+  ],
+  "limitations": "2017–2021 historical series preserved from prior model; original historical filings not all re-queried. Capacity investment does not establish future demand or marginal returns."
+}

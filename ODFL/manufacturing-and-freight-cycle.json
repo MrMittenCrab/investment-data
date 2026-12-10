@@ -1,0 +1,568 @@
+{
+  "ticker": "ODFL",
+  "title": "US manufacturing and freight activity, 2021–2025",
+  "as_of": "2026-11-30",
+  "definition": "Monthly archived manufacturing production, freight TSI and Cass shipments index levels; each has its own native index base. YoY growth is calculated from the same series 12 months earlier and expressed in percent.",
+  "data": [
+    {
+      "month": "2021-01",
+      "manufacturing_index": 97.7998,
+      "freight_TSI_index": 136.2,
+      "Cass_shipments_index": 1.11,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-02",
+      "manufacturing_index": 93.7406,
+      "freight_TSI_index": 131.7,
+      "Cass_shipments_index": 1.13,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-03",
+      "manufacturing_index": 96.6782,
+      "freight_TSI_index": 134.6,
+      "Cass_shipments_index": 1.196,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-04",
+      "manufacturing_index": 96.8939,
+      "freight_TSI_index": 136.2,
+      "Cass_shipments_index": 1.178,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-05",
+      "manufacturing_index": 97.9551,
+      "freight_TSI_index": 135.1,
+      "Cass_shipments_index": 1.269,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-06",
+      "manufacturing_index": 97.9706,
+      "freight_TSI_index": 134,
+      "Cass_shipments_index": 1.231,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-07",
+      "manufacturing_index": 98.8487,
+      "freight_TSI_index": 132.9,
+      "Cass_shipments_index": 1.177,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-08",
+      "manufacturing_index": 98.2683,
+      "freight_TSI_index": 131.7,
+      "Cass_shipments_index": 1.234,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-09",
+      "manufacturing_index": 97.0654,
+      "freight_TSI_index": 132.8,
+      "Cass_shipments_index": 1.184,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-10",
+      "manufacturing_index": 98.4333,
+      "freight_TSI_index": 134.5,
+      "Cass_shipments_index": 1.189,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-11",
+      "manufacturing_index": 99.0146,
+      "freight_TSI_index": 135.5,
+      "Cass_shipments_index": 1.206,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2021-12",
+      "manufacturing_index": 98.897,
+      "freight_TSI_index": 136,
+      "Cass_shipments_index": 1.208,
+      "manufacturing_yoy_pct": null,
+      "freight_TSI_yoy_pct": null,
+      "Cass_yoy_pct": null
+    },
+    {
+      "month": "2022-01",
+      "manufacturing_index": 97.9535,
+      "freight_TSI_index": 137.4,
+      "Cass_shipments_index": 1.078,
+      "manufacturing_yoy_pct": 0.15715778559874938,
+      "freight_TSI_yoy_pct": 0.8810572687224738,
+      "Cass_yoy_pct": -2.8828828828828867
+    },
+    {
+      "month": "2022-02",
+      "manufacturing_index": 98.5223,
+      "freight_TSI_index": 137.4,
+      "Cass_shipments_index": 1.171,
+      "manufacturing_yoy_pct": 5.10099145941032,
+      "freight_TSI_yoy_pct": 4.328018223234631,
+      "Cass_yoy_pct": 3.6283185840708
+    },
+    {
+      "month": "2022-03",
+      "manufacturing_index": 98.9704,
+      "freight_TSI_index": 139.1,
+      "Cass_shipments_index": 1.203,
+      "manufacturing_yoy_pct": 2.370958499434206,
+      "freight_TSI_yoy_pct": 3.343239227340278,
+      "Cass_yoy_pct": 0.5852842809364711
+    },
+    {
+      "month": "2022-04",
+      "manufacturing_index": 98.239,
+      "freight_TSI_index": 138.3,
+      "Cass_shipments_index": 1.172,
+      "manufacturing_yoy_pct": 1.3882194854371699,
+      "freight_TSI_yoy_pct": 1.5418502202643403,
+      "Cass_yoy_pct": -0.5093378607809895
+    },
+    {
+      "month": "2022-05",
+      "manufacturing_index": 98.4799,
+      "freight_TSI_index": 138,
+      "Cass_shipments_index": 1.235,
+      "manufacturing_yoy_pct": 0.5357556676477193,
+      "freight_TSI_yoy_pct": 2.1465581051073324,
+      "Cass_yoy_pct": -2.6792750197005333
+    },
+    {
+      "month": "2022-06",
+      "manufacturing_index": 97.9383,
+      "freight_TSI_index": 138.3,
+      "Cass_shipments_index": 1.203,
+      "manufacturing_yoy_pct": -0.03296907439579444,
+      "freight_TSI_yoy_pct": 3.208955223880605,
+      "Cass_yoy_pct": -2.2745735174654724
+    },
+    {
+      "month": "2022-07",
+      "manufacturing_index": 98.0214,
+      "freight_TSI_index": 137.1,
+      "Cass_shipments_index": 1.232,
+      "manufacturing_yoy_pct": -0.8369356400235839,
+      "freight_TSI_yoy_pct": 3.160270880361171,
+      "Cass_yoy_pct": 4.672897196261672
+    },
+    {
+      "month": "2022-08",
+      "manufacturing_index": 98.0019,
+      "freight_TSI_index": 137.8,
+      "Cass_shipments_index": 1.278,
+      "manufacturing_yoy_pct": -0.2710945442222834,
+      "freight_TSI_yoy_pct": 4.631738800303742,
+      "Cass_yoy_pct": 3.565640194489461
+    },
+    {
+      "month": "2022-09",
+      "manufacturing_index": 97.9936,
+      "freight_TSI_index": 138.3,
+      "Cass_shipments_index": 1.241,
+      "manufacturing_yoy_pct": 0.9562624786999319,
+      "freight_TSI_yoy_pct": 4.141566265060237,
+      "Cass_yoy_pct": 4.814189189189211
+    },
+    {
+      "month": "2022-10",
+      "manufacturing_index": 98.239,
+      "freight_TSI_index": 137,
+      "Cass_shipments_index": 1.224,
+      "manufacturing_yoy_pct": -0.19739254906622206,
+      "freight_TSI_yoy_pct": 1.8587360594795488,
+      "Cass_yoy_pct": 2.9436501261564274
+    },
+    {
+      "month": "2022-11",
+      "manufacturing_index": 97.4555,
+      "freight_TSI_index": 134.6,
+      "Cass_shipments_index": 1.201,
+      "manufacturing_yoy_pct": -1.5746162687118925,
+      "freight_TSI_yoy_pct": -0.6642066420664228,
+      "Cass_yoy_pct": -0.4145936981757803
+    },
+    {
+      "month": "2022-12",
+      "manufacturing_index": 95.7545,
+      "freight_TSI_index": 135.2,
+      "Cass_shipments_index": 1.161,
+      "manufacturing_yoy_pct": -3.1775483583930897,
+      "freight_TSI_yoy_pct": -0.5882352941176561,
+      "Cass_yoy_pct": -3.8907284768211814
+    },
+    {
+      "month": "2023-01",
+      "manufacturing_index": 97.4332,
+      "freight_TSI_index": 138,
+      "Cass_shipments_index": 1.124,
+      "manufacturing_yoy_pct": -0.5311704022827213,
+      "freight_TSI_yoy_pct": 0.4366812227074135,
+      "Cass_yoy_pct": 4.2671614100185495
+    },
+    {
+      "month": "2023-02",
+      "manufacturing_index": 97.4821,
+      "freight_TSI_index": 139,
+      "Cass_shipments_index": 1.167,
+      "manufacturing_yoy_pct": -1.055801579946869,
+      "freight_TSI_yoy_pct": 1.1644832605531175,
+      "Cass_yoy_pct": -0.3415883859948732
+    },
+    {
+      "month": "2023-03",
+      "manufacturing_index": 96.8552,
+      "freight_TSI_index": 137.7,
+      "Cass_shipments_index": 1.155,
+      "manufacturing_yoy_pct": -2.1372046591708216,
+      "freight_TSI_yoy_pct": -1.0064701653486718,
+      "Cass_yoy_pct": -3.990024937655867
+    },
+    {
+      "month": "2023-04",
+      "manufacturing_index": 97.7738,
+      "freight_TSI_index": 137,
+      "Cass_shipments_index": 1.144,
+      "manufacturing_yoy_pct": -0.4735390221806135,
+      "freight_TSI_yoy_pct": -0.9399855386840295,
+      "Cass_yoy_pct": -2.3890784982935176
+    },
+    {
+      "month": "2023-05",
+      "manufacturing_index": 97.5956,
+      "freight_TSI_index": 136.8,
+      "Cass_shipments_index": 1.166,
+      "manufacturing_yoy_pct": -0.8979497339050901,
+      "freight_TSI_yoy_pct": -0.8695652173912993,
+      "Cass_yoy_pct": -5.587044534412966
+    },
+    {
+      "month": "2023-06",
+      "manufacturing_index": 96.9217,
+      "freight_TSI_index": 137,
+      "Cass_shipments_index": 1.147,
+      "manufacturing_yoy_pct": -1.0380004553887434,
+      "freight_TSI_yoy_pct": -0.9399855386840295,
+      "Cass_yoy_pct": -4.655029093931839
+    },
+    {
+      "month": "2023-07",
+      "manufacturing_index": 97.3075,
+      "freight_TSI_index": 137.7,
+      "Cass_shipments_index": 1.122,
+      "manufacturing_yoy_pct": -0.7283103485565379,
+      "freight_TSI_yoy_pct": 0.4376367614879584,
+      "Cass_yoy_pct": -8.92857142857142
+    },
+    {
+      "month": "2023-08",
+      "manufacturing_index": 97.2654,
+      "freight_TSI_index": 137.1,
+      "Cass_shipments_index": 1.143,
+      "manufacturing_yoy_pct": -0.7515160420359268,
+      "freight_TSI_yoy_pct": -0.5079825834542917,
+      "Cass_yoy_pct": -10.563380281690138
+    },
+    {
+      "month": "2023-09",
+      "manufacturing_index": 97.3037,
+      "freight_TSI_index": 137.5,
+      "Cass_shipments_index": 1.163,
+      "manufacturing_yoy_pct": -0.7040255690167418,
+      "freight_TSI_yoy_pct": -0.5784526391901745,
+      "Cass_yoy_pct": -6.2852538275584235
+    },
+    {
+      "month": "2023-10",
+      "manufacturing_index": 96.786,
+      "freight_TSI_index": 137.7,
+      "Cass_shipments_index": 1.108,
+      "manufacturing_yoy_pct": -1.4790460000610794,
+      "freight_TSI_yoy_pct": 0.5109489051094762,
+      "Cass_yoy_pct": -9.477124183006524
+    },
+    {
+      "month": "2023-11",
+      "manufacturing_index": 97.2483,
+      "freight_TSI_index": 137.4,
+      "Cass_shipments_index": 1.094,
+      "manufacturing_yoy_pct": -0.21260985783254638,
+      "freight_TSI_yoy_pct": 2.0802377414561812,
+      "Cass_yoy_pct": -8.90924229808493
+    },
+    {
+      "month": "2023-12",
+      "manufacturing_index": 97.2445,
+      "freight_TSI_index": 138.5,
+      "Cass_shipments_index": 1.077,
+      "manufacturing_yoy_pct": 1.5560626393537724,
+      "freight_TSI_yoy_pct": 2.440828402366879,
+      "Cass_yoy_pct": -7.235142118863058
+    },
+    {
+      "month": "2024-01",
+      "manufacturing_index": 95.7457,
+      "freight_TSI_index": 135.2,
+      "Cass_shipments_index": 1.039,
+      "manufacturing_yoy_pct": -1.7319558425670123,
+      "freight_TSI_yoy_pct": -2.0289855072463836,
+      "Cass_yoy_pct": -7.562277580071186
+    },
+    {
+      "month": "2024-02",
+      "manufacturing_index": 96.9553,
+      "freight_TSI_index": 136.7,
+      "Cass_shipments_index": 1.115,
+      "manufacturing_yoy_pct": -0.5404069054729121,
+      "freight_TSI_yoy_pct": -1.6546762589928155,
+      "Cass_yoy_pct": -4.455869751499575
+    },
+    {
+      "month": "2024-03",
+      "manufacturing_index": 97.0896,
+      "freight_TSI_index": 136.6,
+      "Cass_shipments_index": 1.113,
+      "manufacturing_yoy_pct": 0.24201075419802986,
+      "freight_TSI_yoy_pct": -0.7988380537400142,
+      "Cass_yoy_pct": -3.6363636363636376
+    },
+    {
+      "month": "2024-04",
+      "manufacturing_index": 96.564,
+      "freight_TSI_index": 135.4,
+      "Cass_shipments_index": 1.098,
+      "manufacturing_yoy_pct": -1.2373457920219932,
+      "freight_TSI_yoy_pct": -1.167883211678833,
+      "Cass_yoy_pct": -4.020979020979009
+    },
+    {
+      "month": "2024-05",
+      "manufacturing_index": 97.1046,
+      "freight_TSI_index": 138.6,
+      "Cass_shipments_index": 1.098,
+      "manufacturing_yoy_pct": -0.503096451069518,
+      "freight_TSI_yoy_pct": 1.3157894736842035,
+      "Cass_yoy_pct": -5.831903945111483
+    },
+    {
+      "month": "2024-06",
+      "manufacturing_index": 96.9264,
+      "freight_TSI_index": 137.9,
+      "Cass_shipments_index": 1.078,
+      "manufacturing_yoy_pct": 0.0048492752396933625,
+      "freight_TSI_yoy_pct": 0.6569343065693456,
+      "Cass_yoy_pct": -6.015693112467302
+    },
+    {
+      "month": "2024-07",
+      "manufacturing_index": 96.1663,
+      "freight_TSI_index": 137.4,
+      "Cass_shipments_index": 1.11,
+      "manufacturing_yoy_pct": -1.1727770212984545,
+      "freight_TSI_yoy_pct": -0.2178649237472685,
+      "Cass_yoy_pct": -1.0695187165775444
+    },
+    {
+      "month": "2024-08",
+      "manufacturing_index": 96.6244,
+      "freight_TSI_index": 138.9,
+      "Cass_shipments_index": 1.121,
+      "manufacturing_yoy_pct": -0.659021604804999,
+      "freight_TSI_yoy_pct": 1.3129102844638973,
+      "Cass_yoy_pct": -1.9247594050743722
+    },
+    {
+      "month": "2024-09",
+      "manufacturing_index": 96.0864,
+      "freight_TSI_index": 137.3,
+      "Cass_shipments_index": 1.102,
+      "manufacturing_yoy_pct": -1.2510315640618108,
+      "freight_TSI_yoy_pct": -0.1454545454545375,
+      "Cass_yoy_pct": -5.24505588993981
+    },
+    {
+      "month": "2024-10",
+      "manufacturing_index": 95.4449,
+      "freight_TSI_index": 138.3,
+      "Cass_shipments_index": 1.081,
+      "manufacturing_yoy_pct": -1.3856342859504434,
+      "freight_TSI_yoy_pct": 0.43572984749455923,
+      "Cass_yoy_pct": -2.436823104693153
+    },
+    {
+      "month": "2024-11",
+      "manufacturing_index": 95.7246,
+      "freight_TSI_index": 137,
+      "Cass_shipments_index": 1.086,
+      "manufacturing_yoy_pct": -1.5668140214276316,
+      "freight_TSI_yoy_pct": -0.29112081513829047,
+      "Cass_yoy_pct": -0.7312614259597838
+    },
+    {
+      "month": "2024-12",
+      "manufacturing_index": 96.1524,
+      "freight_TSI_index": 137.3,
+      "Cass_shipments_index": 1.007,
+      "manufacturing_yoy_pct": -1.1230455192838718,
+      "freight_TSI_yoy_pct": -0.8664259927797735,
+      "Cass_yoy_pct": -6.499535747446616
+    },
+    {
+      "month": "2025-01",
+      "manufacturing_index": 95.7673,
+      "freight_TSI_index": 137.8,
+      "Cass_shipments_index": 0.954,
+      "manufacturing_yoy_pct": 0.022559759863893802,
+      "freight_TSI_yoy_pct": 1.9230769230769384,
+      "Cass_yoy_pct": -8.180943214629444
+    },
+    {
+      "month": "2025-02",
+      "manufacturing_index": 96.9554,
+      "freight_TSI_index": 136.9,
+      "Cass_shipments_index": 1.054,
+      "manufacturing_yoy_pct": 0.00010314031311242644,
+      "freight_TSI_yoy_pct": 0.1463057790782818,
+      "Cass_yoy_pct": -5.4708520179372115
+    },
+    {
+      "month": "2025-03",
+      "manufacturing_index": 97.3898,
+      "freight_TSI_index": 137.5,
+      "Cass_shipments_index": 1.054,
+      "manufacturing_yoy_pct": 0.3091989255285643,
+      "freight_TSI_yoy_pct": 0.6588579795022032,
+      "Cass_yoy_pct": -5.300988319856237
+    },
+    {
+      "month": "2025-04",
+      "manufacturing_index": 97.3314,
+      "freight_TSI_index": 137.7,
+      "Cass_shipments_index": 1.058,
+      "manufacturing_yoy_pct": 0.7947061016527979,
+      "freight_TSI_yoy_pct": 1.6986706056129952,
+      "Cass_yoy_pct": -3.642987249544627
+    },
+    {
+      "month": "2025-05",
+      "manufacturing_index": 97.2482,
+      "freight_TSI_index": 136.9,
+      "Cass_shipments_index": 1.054,
+      "manufacturing_yoy_pct": 0.1478817687318612,
+      "freight_TSI_yoy_pct": -1.2265512265512202,
+      "Cass_yoy_pct": -4.007285974499098
+    },
+    {
+      "month": "2025-06",
+      "manufacturing_index": 97.5794,
+      "freight_TSI_index": 136.9,
+      "Cass_shipments_index": 1.052,
+      "manufacturing_yoy_pct": 0.6737070602023776,
+      "freight_TSI_yoy_pct": -0.7251631617113841,
+      "Cass_yoy_pct": -2.4118738404452666
+    },
+    {
+      "month": "2025-07",
+      "manufacturing_index": 98.0693,
+      "freight_TSI_index": 138.6,
+      "Cass_shipments_index": 1.033,
+      "manufacturing_yoy_pct": 1.9788636975738738,
+      "freight_TSI_yoy_pct": 0.8733624454148492,
+      "Cass_yoy_pct": -6.936936936936955
+    },
+    {
+      "month": "2025-08",
+      "manufacturing_index": 98.084,
+      "freight_TSI_index": 139.1,
+      "Cass_shipments_index": 1.017,
+      "manufacturing_yoy_pct": 1.5105915276058646,
+      "freight_TSI_yoy_pct": 0.14398848092151972,
+      "Cass_yoy_pct": -9.277430865298852
+    },
+    {
+      "month": "2025-09",
+      "manufacturing_index": 98.0473,
+      "freight_TSI_index": 138,
+      "Cass_shipments_index": 1.042,
+      "manufacturing_yoy_pct": 2.040767475938332,
+      "freight_TSI_yoy_pct": 0.5098324836125157,
+      "Cass_yoy_pct": -5.444646098003636
+    },
+    {
+      "month": "2025-10",
+      "manufacturing_index": 97.2128,
+      "freight_TSI_index": 136.6,
+      "Cass_shipments_index": 0.997,
+      "manufacturing_yoy_pct": 1.8522728820502765,
+      "freight_TSI_yoy_pct": -1.2292118582791112,
+      "Cass_yoy_pct": -7.770582793709524
+    },
+    {
+      "month": "2025-11",
+      "manufacturing_index": 97.1299,
+      "freight_TSI_index": 137.1,
+      "Cass_shipments_index": 1.00382,
+      "manufacturing_yoy_pct": 1.4680656800864167,
+      "freight_TSI_yoy_pct": 0.07299270072991249,
+      "Cass_yoy_pct": -7.567219152854521
+    },
+    {
+      "month": "2025-12",
+      "manufacturing_index": 96.9857,
+      "freight_TSI_index": 136.9,
+      "Cass_shipments_index": 0.93191,
+      "manufacturing_yoy_pct": 0.8666450343413068,
+      "freight_TSI_yoy_pct": -0.2913328477785915,
+      "Cass_yoy_pct": -7.456802383316774
+    }
+  ],
+  "finding": "Cass shipment index fell from 1.161 in December 2022 to 0.93191 in December 2025. Manufacturing and freight activity are not interchangeable measures.",
+  "sources": [
+    {
+      "title": "Original Part C workbook, EIC worksheet, recovered values",
+      "url": "ODFL_Part_C_Valuation.xlsx#EIC"
+    },
+    {
+      "title": "Federal Reserve industrial production manufacturing",
+      "url": "https://fred.stlouisfed.org/data/IPMAN"
+    },
+    {
+      "title": "BTS freight transportation services index",
+      "url": "https://fred.stlouisfed.org/data/TSIFRGHT"
+    },
+    {
+      "title": "Cass freight shipments index",
+      "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS"
+    }
+  ],
+  "limitations": "Historical July 2026 archive as described in original workbook; subsequent revisions and seasonality treatment not independently verified. Not an LTL-specific measure. This ends December 2025, not the information cutoff."
+}

@@ -1,0 +1,123 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL’s share-price rally preceded reported positive earnings growth",
+  "as_of": "2026-11-30",
+  "definition": "Historical month-end unadjusted-for-dividends closing prices and S&P 500 price index, both indexed to 100 at 28 Nov 2025. Only observations through 30 Nov 2026. Q2 2026 results released 29 Jul 2026 confirmed the first positive quarterly reported EPS growth after Q1 contraction.",
+  "data": [
+    {
+      "date": "2025-11-28",
+      "ODFL_close_usd": 135.29,
+      "SP500_close_index_points": 6849.09,
+      "ODFL_rebased_index": 100,
+      "SP500_rebased_index": 100
+    },
+    {
+      "date": "2025-12-31",
+      "ODFL_close_usd": 156.8,
+      "SP500_close_index_points": 6845.5,
+      "ODFL_rebased_index": 115.89917954024689,
+      "SP500_rebased_index": 99.94758427761936
+    },
+    {
+      "date": "2026-01-30",
+      "ODFL_close_usd": 173.2,
+      "SP500_close_index_points": 6939.03,
+      "ODFL_rebased_index": 128.02128760440533,
+      "SP500_rebased_index": 101.31316715067256
+    },
+    {
+      "date": "2026-02-27",
+      "ODFL_close_usd": 203.05,
+      "SP500_close_index_points": 6878.88,
+      "ODFL_rebased_index": 150.08500258703526,
+      "SP500_rebased_index": 100.43494829240089
+    },
+    {
+      "date": "2026-03-31",
+      "ODFL_close_usd": 195.4,
+      "SP500_close_index_points": 6528.52,
+      "ODFL_rebased_index": 144.43048266686378,
+      "SP500_rebased_index": 95.3195241995652
+    },
+    {
+      "date": "2026-04-30",
+      "ODFL_close_usd": 212.43,
+      "SP500_close_index_points": 7209.01,
+      "ODFL_rebased_index": 157.01825707738934,
+      "SP500_rebased_index": 105.25500467945376
+    },
+    {
+      "date": "2026-05-29",
+      "ODFL_close_usd": 225.15,
+      "SP500_close_index_points": 7580.06,
+      "ODFL_rebased_index": 166.42028235641953,
+      "SP500_rebased_index": 110.67251269876728
+    },
+    {
+      "date": "2026-06-30",
+      "ODFL_close_usd": 216.6,
+      "SP500_close_index_points": 7499.36,
+      "ODFL_rebased_index": 160.10052479858084,
+      "SP500_rebased_index": 109.49425398118582
+    },
+    {
+      "date": "2026-07-31",
+      "ODFL_close_usd": 212.14,
+      "SP500_close_index_points": 7489.72,
+      "ODFL_rebased_index": 156.8039027274743,
+      "SP500_rebased_index": 109.35350535618599
+    },
+    {
+      "date": "2026-08-31",
+      "ODFL_close_usd": 199.96,
+      "SP500_close_index_points": 7686.14,
+      "ODFL_rebased_index": 147.80102003104443,
+      "SP500_rebased_index": 112.22133159295615
+    },
+    {
+      "date": "2026-09-30",
+      "ODFL_close_usd": 173.84,
+      "SP500_close_index_points": 7651.54,
+      "ODFL_rebased_index": 128.49434548007983,
+      "SP500_rebased_index": 111.71615499285306
+    },
+    {
+      "date": "2026-10-30",
+      "ODFL_close_usd": 172.56,
+      "SP500_close_index_points": 7580.07,
+      "ODFL_rebased_index": 127.54822972873087,
+      "SP500_rebased_index": 110.67265870356499
+    },
+    {
+      "date": "2026-11-30",
+      "ODFL_close_usd": 175.89,
+      "SP500_close_index_points": 7344.73,
+      "ODFL_rebased_index": 130.00960898809964,
+      "SP500_rebased_index": 107.23658179407774
+    }
+  ],
+  "finding": "ODFL gained 66.42% by 29 May 2026 versus 10.67% for the S&P 500, then declined despite positive reported Q2 and Q3 EPS growth.",
+  "sources": [
+    {
+      "title": "Original valuation workbook, Beta sheet, matched month-end price series",
+      "url": "ODFL_Part_C_Valuation.xlsx#Beta"
+    },
+    {
+      "title": "ODFL 29 July 2026 earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm"
+    },
+    {
+      "title": "ODFL 28 October 2026 earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm"
+    },
+    {
+      "title": "S&P 500 price index (FRED)",
+      "url": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "title": "Historical price observations",
+      "url": "https://chartexchange.com/symbol/nasdaq-odfl/historical/"
+    }
+  ],
+  "limitations": "Price returns exclude dividends; broad-market comparison is not risk-matched. The timing does not identify causes or the time at which analysts revised forecasts."
+}

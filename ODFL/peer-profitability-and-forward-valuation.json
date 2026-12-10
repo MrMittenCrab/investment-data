@@ -1,0 +1,64 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL earns superior returns but trades at a premium to peers",
+  "as_of": "2026-11-30",
+  "definition": "Consolidated FY2025 archived ROIC (%); 9M2026 EBIT/revenue and EBIT/EBITDA (%); FY2027 estimated P/E and EV/EBITDA (times) using original 30 Nov 2026 market snapshot. XPO and Saia primary comparables; ArcBest secondary.",
+  "data": [
+    {
+      "ticker": "ODFL",
+      "FY2025_ROIC_pct": 24.29,
+      "9M2026_EBIT_margin_pct": 27.57690382651706,
+      "9M2026_EBIT_EBITDA_pct": 81.82204164469796,
+      "FY2027_PE_x": 25.90427098674521,
+      "FY2027_EV_EBITDA_x": 15.55786237663156
+    },
+    {
+      "ticker": "XPO",
+      "FY2025_ROIC_pct": 8.54,
+      "9M2026_EBIT_margin_pct": 10.743074893741754,
+      "9M2026_EBIT_EBITDA_pct": 64.80990274094172,
+      "FY2027_PE_x": 26.555878084179973,
+      "FY2027_EV_EBITDA_x": 13.820301556752572
+    },
+    {
+      "ticker": "SAIA",
+      "FY2025_ROIC_pct": 9.72,
+      "9M2026_EBIT_margin_pct": 11.44951103281615,
+      "9M2026_EBIT_EBITDA_pct": 62.26233820773599,
+      "FY2027_PE_x": 22.75623268698061,
+      "FY2027_EV_EBITDA_x": 10.262525806641893
+    },
+    {
+      "ticker": "ARCB",
+      "FY2025_ROIC_pct": 4.07,
+      "9M2026_EBIT_margin_pct": 1.65421168228622,
+      "9M2026_EBIT_EBITDA_pct": 29.814974136706596,
+      "FY2027_PE_x": 13.802061855670104,
+      "FY2027_EV_EBITDA_x": 6.618082595371968
+    }
+  ],
+  "finding": "ODFL has a 29.20% forward EV/EBITDA premium to the mean of XPO and Saia (15.56× versus 12.04×) and substantially higher EBIT/EBITDA.",
+  "sources": [
+    {
+      "title": "Original Part C Peers worksheet, S11–S39",
+      "url": "ODFL_Part_C_Valuation.xlsx#Peers"
+    },
+    {
+      "title": "ODFL Q3 filing",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+    },
+    {
+      "title": "XPO Q3 filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000092/xpo-20260930.htm"
+    },
+    {
+      "title": "Saia Q3 release",
+      "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results"
+    },
+    {
+      "title": "ArcBest Q3 release",
+      "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx"
+    }
+  ],
+  "limitations": "ODFL peer snapshot EPS $6.79 vs later dated proxy $6.78. Estimates, lease treatment, adjustments and ROIC definitions not fully verified; XPO Europe and ArcBest impairment distort comparability."
+}

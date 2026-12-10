@@ -1,0 +1,74 @@
+{
+  "ticker": "ODFL",
+  "title": "Original Part C supportive case was vulnerable to multiple and operating shocks",
+  "as_of": "2026-11-30",
+  "definition": "Historical 30 Nov 2026 workbook supportive forecast, with FY2028 EPS and 30 Nov 2027 conditional P/E target. Base $204.452597; reference $175.89. Target reduction is relative to that original baseline.",
+  "data": [
+    {
+      "test": "Original supportive baseline",
+      "shock_driver": "None",
+      "shock_size": 0,
+      "shock_unit": "none",
+      "FY2028_eps_usd": 7.572318412075025,
+      "conditional_target_usd": 204.45259712602567,
+      "target_reduction_usd": 0
+    },
+    {
+      "test": "Multiple compression",
+      "shock_driver": "Exit P/E",
+      "shock_size": 3,
+      "shock_unit": "turns",
+      "FY2028_eps_usd": 7.572318412075025,
+      "conditional_target_usd": 181.7356418898006,
+      "target_reduction_usd": 22.71695523622506
+    },
+    {
+      "test": "Operating cost increase",
+      "shock_driver": "Cost",
+      "shock_size": 75,
+      "shock_unit": "USD m",
+      "FY2028_eps_usd": 7.298585004942388,
+      "conditional_target_usd": 197.06179513344446,
+      "target_reduction_usd": 7.390801992581203
+    },
+    {
+      "test": "Shipment growth reduction",
+      "shock_driver": "Growth",
+      "shock_size": 3,
+      "shock_unit": "percentage points",
+      "FY2028_eps_usd": 7.301392163975205,
+      "conditional_target_usd": 197.13758842733054,
+      "target_reduction_usd": 7.315008698695124
+    },
+    {
+      "test": "Underlying yield reduction",
+      "shock_driver": "Yield",
+      "shock_size": 2,
+      "shock_unit": "percentage points",
+      "FY2028_eps_usd": 7.389083268432633,
+      "conditional_target_usd": 199.5052482476811,
+      "target_reduction_usd": 4.94734887834457
+    },
+    {
+      "test": "Combined",
+      "shock_driver": "All above",
+      "shock_size": null,
+      "shock_unit": "joint",
+      "FY2028_eps_usd": 6.84965890301853,
+      "conditional_target_usd": 164.39181367244473,
+      "target_reduction_usd": 40.06078345358094
+    }
+  ],
+  "finding": "Original combined stress reduced the conditional target to $164.39. It is an earlier diagnostic, not the current model.",
+  "sources": [
+    {
+      "title": "Original Part C Risks worksheet, rows 19–24",
+      "url": "ODFL_Part_C_Valuation.xlsx#Risks"
+    },
+    {
+      "title": "Historical register",
+      "url": "https://github.com/MrMittenCrab/model-data/blob/ace4ee747f5ab88a4c3c61112a055f4b515aedae/ODFL.json"
+    }
+  ],
+  "limitations": "Original scenario-specific forecast and shock mechanics; not current probabilities or principal assumptions. Superseded as valuation forecast, retained for narrative history."
+}

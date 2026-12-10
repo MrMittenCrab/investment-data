@@ -1,0 +1,60 @@
+{
+  "ticker": "ODFL",
+  "title": "Modest multiple compression raises the earnings hurdle above our forecast",
+  "as_of": "2026-11-30",
+  "definition": "Historical reference price $175.89 at 30 Nov 2026, target 30 Nov 2027, 15% required price appreciation ($202.2735). FY2028 consensus $7.59, model EPS $7.951778. Base exit P/E = $175.89 / FY2027 consensus $6.78. Required FY2028 EPS = $202.2735 / assumed exit P/E. Required upside to consensus = (required EPS / $7.59 − 1) × 100.",
+  "data": [
+    {
+      "exit_multiple_assumption": "Unchanged",
+      "exit_pe_x": 25.942477876106192,
+      "required_FY2028_eps_usd": 7.796999999999999,
+      "required_above_current_consensus_pct": 2.7272727272727115,
+      "model_FY2028_eps_usd": 7.951778049276438,
+      "conditional_target_usd": 206.28882611906084,
+      "conditional_price_return_pct": 17.282862083723273,
+      "conditional_entry_ceiling_usd": 179.38158792961815
+    },
+    {
+      "exit_multiple_assumption": "Historical growth-regime median change",
+      "exit_pe_x": 24.81335633990501,
+      "required_FY2028_eps_usd": 8.151799266055045,
+      "required_above_current_consensus_pct": 7.401834862385304,
+      "model_FY2028_eps_usd": 7.951778049276438,
+      "conditional_target_usd": 197.310302272531,
+      "conditional_price_return_pct": 12.178237689766913,
+      "conditional_entry_ceiling_usd": 171.5741758891574
+    },
+    {
+      "exit_multiple_assumption": "5% compression",
+      "exit_pe_x": 24.645353982300882,
+      "required_FY2028_eps_usd": 8.20736842105263,
+      "required_above_current_consensus_pct": 8.133971291866015,
+      "model_FY2028_eps_usd": 7.951778049276438,
+      "conditional_target_usd": 195.9743848131078,
+      "conditional_price_return_pct": 11.4187189795371,
+      "conditional_entry_ceiling_usd": 170.41250853313724
+    },
+    {
+      "exit_multiple_assumption": "10% compression",
+      "exit_pe_x": 23.348230088495573,
+      "required_FY2028_eps_usd": 8.663333333333332,
+      "required_above_current_consensus_pct": 14.14141414141412,
+      "model_FY2028_eps_usd": 7.951778049276438,
+      "conditional_target_usd": 185.65994350715476,
+      "conditional_price_return_pct": 5.554575875350953,
+      "conditional_entry_ceiling_usd": 161.44342913665633
+    }
+  ],
+  "finding": "Unchanged P/E requires EPS 2.73% above current consensus; a 4.35% historical median growth-regime compression requires EPS 7.40% above consensus, exceeding the model’s 4.77% uplift.",
+  "sources": [
+    {
+      "title": "ODFL model register, FY28 forecast and historical multiple sensitivities",
+      "url": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json"
+    },
+    {
+      "title": "20 Nov 2026 FY27 and FY28 consensus estimates",
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12"
+    }
+  ],
+  "limitations": "The compression cases are sensitivities, not calibrated expectations. Analyst-selected hurdle, not verified course requirement; excludes dividends. Model EPS and DCF remain provisional. No unconditional BUY rating."
+}

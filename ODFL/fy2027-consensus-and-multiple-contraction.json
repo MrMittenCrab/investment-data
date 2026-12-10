@@ -1,0 +1,38 @@
+{
+  "ticker": "ODFL",
+  "title": "FY2027 EPS estimate improved while ODFL’s indicative multiple contracted",
+  "as_of": "2026-11-30",
+  "definition": "Same fiscal year, FY2027 EPS in USD. Earlier Barchart archived estimate (window inferred from 3 June last dividend and 29 July next earnings release) is $6.34; price proxy = $48,169.552m market cap / 207.968m shares. Later InsiderStreet factsheet on 20 Nov 2026 provides $6.78 FY27 EPS; actual close $168.09. Indicative P/E = price / same fiscal-year estimate.",
+  "data": [
+    {
+      "snapshot": "Earlier June–July 2026 (exact date unavailable)",
+      "FY2027_eps_usd": 6.34,
+      "analyst_count": 10,
+      "price_or_price_proxy_usd": 231.62001846437917,
+      "FY2027_pe_x": 36.53312594075381
+    },
+    {
+      "snapshot": "2026-11-20",
+      "FY2027_eps_usd": 6.78,
+      "analyst_count": 16,
+      "price_or_price_proxy_usd": 168.09,
+      "FY2027_pe_x": 24.792035398230087
+    }
+  ],
+  "finding": "Across these two snapshots the FY2027 estimate was 6.94% higher, while price proxy declined 27.43% and indicative multiple declined 32.14%.",
+  "sources": [
+    {
+      "title": "Barchart archived Earnings Estimates, FY2027 column and key statistics (historical cached version)",
+      "url": "https://www.barchart.com/stocks/quotes/odfl/earnings-estimates"
+    },
+    {
+      "title": "20 Nov InsiderStreet factsheet pp. 12–13",
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12"
+    },
+    {
+      "title": "20 Nov historical close",
+      "url": "https://www.investing.com/equities/old-dominion-freight-line-inc-historical-data"
+    }
+  ],
+  "limitations": "Two vendors, different analyst panels and potentially different earnings adjustment conventions; earlier snapshot date and quote/share timing not established. This is not a vintage-correct revision time series or an identification of lead–lag effects."
+}

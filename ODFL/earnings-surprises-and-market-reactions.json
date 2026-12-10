@@ -1,0 +1,104 @@
+{
+  "ticker": "ODFL",
+  "title": "Three of four 2026 earnings beats coincided with negative report-day stock returns",
+  "as_of": "2026-11-30",
+  "definition": "All four scheduled ODFL earnings releases in 2026 through 30 Nov. EPS surprise = (reported diluted EPS / retrospective pre-release consensus proxy − 1) × 100. Report-day return = report-day close / preceding trading-day close − 1, expressed in %. Market-adjusted difference in percentage points = ODFL price return minus S&P 500 price return.",
+  "data": [
+    {
+      "fiscal_quarter": "2025Q4",
+      "report_date": "2026-02-04",
+      "reported_eps_usd": 1.09,
+      "consensus_eps_usd": 1.06,
+      "reported_eps_yoy_pct": -11.382113821138207,
+      "eps_surprise_pct": 2.8301886792452935,
+      "ODFL_pre_report_close_usd": 189.77,
+      "ODFL_report_close_usd": 208.54,
+      "SP500_pre_report_index_points": 6917.81,
+      "SP500_report_index_points": 6882.72,
+      "ODFL_report_day_return_pct": 9.890920588080299,
+      "SP500_report_day_return_pct": -0.5072414535814085,
+      "market_adjusted_difference_pp": 10.398162041661706
+    },
+    {
+      "fiscal_quarter": "2026Q1",
+      "report_date": "2026-04-29",
+      "reported_eps_usd": 1.14,
+      "consensus_eps_usd": 1.05,
+      "reported_eps_yoy_pct": -4.201680672268915,
+      "eps_surprise_pct": 8.571428571428562,
+      "ODFL_pre_report_close_usd": 221.77,
+      "ODFL_report_close_usd": 209.35,
+      "SP500_pre_report_index_points": 7138.8,
+      "SP500_report_index_points": 7135.95,
+      "ODFL_report_day_return_pct": -5.600396807503271,
+      "SP500_report_day_return_pct": -0.03992267608001754,
+      "market_adjusted_difference_pp": -5.560474131423254
+    },
+    {
+      "fiscal_quarter": "2026Q2",
+      "report_date": "2026-07-29",
+      "reported_eps_usd": 1.68,
+      "consensus_eps_usd": 1.53,
+      "reported_eps_yoy_pct": 32.28346456692912,
+      "eps_surprise_pct": 9.803921568627437,
+      "ODFL_pre_report_close_usd": 226.28,
+      "ODFL_report_close_usd": 222.79,
+      "SP500_pre_report_index_points": 7428.78,
+      "SP500_report_index_points": 7316.15,
+      "ODFL_report_day_return_pct": -1.5423369277001941,
+      "SP500_report_day_return_pct": -1.5161305086434096,
+      "market_adjusted_difference_pp": -0.026206419056784558
+    },
+    {
+      "fiscal_quarter": "2026Q3",
+      "report_date": "2026-10-28",
+      "reported_eps_usd": 1.65,
+      "consensus_eps_usd": 1.61,
+      "reported_eps_yoy_pct": 28.90625,
+      "eps_surprise_pct": 2.4844720496894235,
+      "ODFL_pre_report_close_usd": 187.03,
+      "ODFL_report_close_usd": 173.32,
+      "SP500_pre_report_index_points": 7722.6,
+      "SP500_report_index_points": 7743.98,
+      "ODFL_report_day_return_pct": -7.330374806180828,
+      "SP500_report_day_return_pct": 0.27684976562296626,
+      "market_adjusted_difference_pp": -7.607224571803794
+    }
+  ],
+  "finding": "All four reports beat the retrospective EPS consensus proxy. April and October price reactions underperformed the S&P 500 by 5.56 pp and 7.61 pp, respectively. July’s 1.54% raw decline was almost entirely matched by the S&P 500.",
+  "sources": [
+    {
+      "title": "Q4 2025 release, 4 Feb 2026",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-036791/odfl-ex99_1.htm"
+    },
+    {
+      "title": "Q1 2026 release, 29 Apr 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000009/odfl-ex99_1.htm"
+    },
+    {
+      "title": "Q2 2026 release, 29 Jul 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm"
+    },
+    {
+      "title": "Q3 2026 release, 28 Oct 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm"
+    },
+    {
+      "title": "Yahoo Finance Earnings History (retrospective consensus proxy)",
+      "url": "https://finance.yahoo.com/quote/ODFL/analysis/"
+    },
+    {
+      "title": "Historical ODFL closes",
+      "url": "https://chartexchange.com/symbol/nasdaq-odfl/historical/"
+    },
+    {
+      "title": "October ODFL closes",
+      "url": "https://stockanalysis.com/stocks/odfl/history/"
+    },
+    {
+      "title": "FRED SP500 daily closes",
+      "url": "https://fred.stlouisfed.org/data/SP500"
+    }
+  ],
+  "limitations": "Four observations are insufficient for inference. Consensus estimates are retrospectively displayed, not authenticated point-in-time data; GAAP vs adjusted definition may differ. Q2 EPS included disposal gains. Same-day returns reflect other news and are not causal abnormal returns."
+}

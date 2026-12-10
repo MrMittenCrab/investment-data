@@ -1,0 +1,41 @@
+{
+  "ticker": "ODFL",
+  "title": "Consensus earnings recovery accounts for most of ODFL’s conditional price upside",
+  "as_of": "2026-11-30",
+  "definition": "Historical reference price on 30 November 2026 is $175.89. Target date 30 November 2027. Entry FY2027 consensus EPS $6.78, FY2028 consensus $7.59, model EPS $7.951778. Constant FY-forward P/E = 175.89/6.78 = 25.94248×. USD per share. Increment is price change from preceding row.",
+  "data": [
+    {
+      "valuation_step": "Reference price",
+      "fiscal_year_eps": 2027,
+      "eps_usd": 6.78,
+      "price_usd": 175.89,
+      "increment_usd": 0
+    },
+    {
+      "valuation_step": "Consensus earnings roll",
+      "fiscal_year_eps": 2028,
+      "eps_usd": 7.59,
+      "price_usd": 196.903407079646,
+      "increment_usd": 21.013407079646015
+    },
+    {
+      "valuation_step": "Independent model earnings",
+      "fiscal_year_eps": 2028,
+      "eps_usd": 7.951778049276438,
+      "price_usd": 206.28882611906084,
+      "increment_usd": 9.385419039414854
+    }
+  ],
+  "finding": "Approximately 69% of conditional price appreciation is the consensus earnings roll ($21.01); the model-specific EPS forecast adds $9.39.",
+  "sources": [
+    {
+      "title": "InsiderStreet 20 Nov 2026 factsheet p. 12, FY27/28 EPS",
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12"
+    },
+    {
+      "title": "ODFL model register; forecast, benchmark and price decomposition",
+      "url": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json"
+    }
+  ],
+  "limitations": "Both 12-month targets are conditional on unchanged fiscal-year-forward P/E. Consensus is a dated proxy, not independently authenticated Bloomberg data. DCF target is $136.47; the relative target is not a forecast of intrinsic value or abnormal return."
+}

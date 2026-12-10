@@ -1,0 +1,60 @@
+{
+  "ticker": "ODFL",
+  "title": "ODFL retains its operating-margin lead as XPO narrows the gap",
+  "as_of": "2026-11-30",
+  "definition": "Reported Q3 operating margin (%) = 100 − reported operating ratio (%). ODFL and Saia consolidated; XPO North American LTL segment. Values use percentage units (28.5 means 28.5%).",
+  "data": [
+    {
+      "period": "2023-Q3",
+      "ODFL_consolidated_margin_pct": 29.4,
+      "XPO_North_American_LTL_margin_pct": 13.2,
+      "SAIA_consolidated_margin_pct": 16.6
+    },
+    {
+      "period": "2024-Q3",
+      "ODFL_consolidated_margin_pct": 27.3,
+      "XPO_North_American_LTL_margin_pct": 15,
+      "SAIA_consolidated_margin_pct": 14.9
+    },
+    {
+      "period": "2025-Q3",
+      "ODFL_consolidated_margin_pct": 25.7,
+      "XPO_North_American_LTL_margin_pct": 16.6,
+      "SAIA_consolidated_margin_pct": 14.1
+    },
+    {
+      "period": "2026-Q3",
+      "ODFL_consolidated_margin_pct": 28.5,
+      "XPO_North_American_LTL_margin_pct": 19.3,
+      "SAIA_consolidated_margin_pct": 12.4
+    }
+  ],
+  "finding": "ODFL–XPO margin spread declines from 16.2 pp in Q3 2023 to 9.2 pp in Q3 2026; Saia declines from 16.6% to 12.4%.",
+  "sources": [
+    {
+      "title": "ODFL Q3 2024 and 2026 results; current and prior-year operating ratios",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/316/old-dominion-freight-line-reports-third-quarter-2024"
+    },
+    {
+      "title": "ODFL Q3 2026 results",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm"
+    },
+    {
+      "title": "XPO Q3 2024 North American LTL results",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2024-results"
+    },
+    {
+      "title": "XPO Q3 2026 North American LTL results",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results"
+    },
+    {
+      "title": "Saia Q3 2024 results",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000095017024117217/saia-ex99_1.htm"
+    },
+    {
+      "title": "Saia Q3 2026 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526437866/saia-20260930.htm"
+    }
+  ],
+  "limitations": "Reported rather than adjusted margins; Saia Q3 2025 adjusted margin was 12.4%. Segment vs consolidated scope differs. Four quarterly observations do not establish permanence or a causal mechanism."
+}
