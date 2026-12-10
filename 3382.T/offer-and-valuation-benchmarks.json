@@ -1,0 +1,88 @@
+{
+  "ticker": "3382.T",
+  "title": "Competing offer prices and case valuation benchmarks",
+  "as_of": "2024-11-18",
+  "definition": "Reported live offer prices normalized to the November 18 case reference exchange rate, plus case valuation benchmark outputs in JPY/share; standalone and transaction benchmarks are identified separately. Initial bid retained only for chronology.",
+  "data": {
+    "offers": [
+      {
+        "date": "2024-07-19",
+        "event": "Unaffected stock price",
+        "jpy_per_share": 1801,
+        "usd_per_share": 11.5,
+        "jpy_per_usd": 156.649,
+        "common_date_jpy_per_share": null
+      },
+      {
+        "date": "2024-08-19",
+        "event": "ACT initial offer revealed",
+        "jpy_per_share": 2194,
+        "usd_per_share": 14.86,
+        "jpy_per_usd": 147.666,
+        "common_date_jpy_per_share": 2295
+      },
+      {
+        "date": "2024-10-09",
+        "event": "ACT revised offer revealed",
+        "jpy_per_share": 2693,
+        "usd_per_share": 18.19,
+        "jpy_per_usd": 148.046,
+        "common_date_jpy_per_share": 2809
+      },
+      {
+        "date": "2024-11-13",
+        "event": "J. Ito MBO offer revealed",
+        "jpy_per_share": 3400,
+        "usd_per_share": 22.05,
+        "jpy_per_usd": 154.186,
+        "common_date_jpy_per_share": 3405
+      },
+      {
+        "date": "2024-11-18",
+        "event": "Reference market price",
+        "jpy_per_share": 2556,
+        "usd_per_share": 16.55,
+        "jpy_per_usd": 154.415,
+        "common_date_jpy_per_share": null
+      }
+    ],
+    "valuation_benchmarks": [
+      {
+        "method": "Acquisition premium",
+        "base_jpy_per_share": 2413.34,
+        "source": "Ex 8 Price Premia!F9; case p.10, Exhibit 8"
+      },
+      {
+        "method": "Precedent transactions",
+        "base_jpy_per_share": 2482.91484297013,
+        "source": "Ex 9 Multiples!F15; case p.11, Exhibit 9"
+      },
+      {
+        "method": "Sum-of-the-parts",
+        "base_jpy_per_share": 2399.21677032942,
+        "source": "Ex 10 SoTP Valuation!G19; case p.11, Exhibit 10"
+      },
+      {
+        "method": "DCF",
+        "base_jpy_per_share": 2412.10002175366,
+        "source": "Ex 11 DCF Valuation!D32; case Exhibit 11, p.23"
+      }
+    ]
+  },
+  "finding": null,
+  "sources": [
+    {
+      "title": "Assessing the Offers for Seven & i Holdings",
+      "publisher": "Harvard Business School",
+      "case": "225-108",
+      "revision": "2026-01-26",
+      "scope": "Course case, decision date 2024-11-18; user-supplied licensed materials. Selective quantitative inputs and original analytical plan only.",
+      "locator": "Table B p.10; Exhibits 8–11 pp.20–23"
+    },
+    {
+      "title": "FINA5220_Assignment_5_Q3.xlsx",
+      "locator": "Ex 8 F9; Ex 9 F15; Ex 10 G19; Ex 11 D32"
+    }
+  ],
+  "limitations": "Source values only; no new football-field range or recommendation yet. Q3 uses August FX; Table B uses November FX. Q2 stated 40% differential unresolved. Case DCF is dated August 31."
+}
