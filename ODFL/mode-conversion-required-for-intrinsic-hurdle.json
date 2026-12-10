@@ -18,11 +18,126 @@
   "finding": "Higher existing-market share reduces the incremental conversion needed, but no empirical permanent conversion estimate supports either threshold.",
   "sources": [
     {
-      "title": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "16"
+      "title": "www.supplychain247.com — top-50-trucking-companies-2025-ranking",
+      "url": "https://www.supplychain247.com/article/top-50-trucking-companies-2025-ranking",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "2025 Form 10-K, Tractors, Trailers and Maintenance, Capital Expenditures, balance sheet and accounting policies",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "Q3 2026 Form 10-Q, Capital Expenditures",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.marketbeat.com — 2026-10-28-old-dominion-freight-line-inc-stock",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-10-28-old-dominion-freight-line-inc-stock/",
+      "source_type": "third_party_transcript_or_report",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.marketscreener.com — XPO-First-Quarter-2025-Earnings-Transcript-49793859",
+      "url": "https://www.marketscreener.com/quote/stock/XPO-INC-11890333/news/XPO-First-Quarter-2025-Earnings-Transcript-49793859/",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.marketbeat.com — 2026-2-5-xpo-logistics-inc-stock",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-2-5-xpo-logistics-inc-stock/",
+      "source_type": "third_party_transcript_or_report",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.census.gov — eCommerce.html",
+      "url": "https://www.census.gov/retail/eCommerce.html",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.sec.gov — tm2520565d15_ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926060233/tm2520565d15_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "press.aboutamazon.com — amazon-supply-chain-services-launches-less-than-truckload-freight-offering-for-all-businesses",
+      "url": "https://press.aboutamazon.com/2026/6/amazon-supply-chain-services-launches-less-than-truckload-freight-offering-for-all-businesses",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.census.gov — cfs-shipments-of-goods.html",
+      "url": "https://www.census.gov/newsroom/press-releases/2025/cfs-shipments-of-goods.html",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "data.census.gov — CFSAREA2022.CF2200A10",
+      "url": "https://data.census.gov/table/CFSAREA2022.CF2200A10",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    }
   ],
-  "limitations": "Additional conversion beyond existing growth; conditional timing, price parity, operating margin and investment assumptions; not annual adoption or current principal forecast."
+  "limitations": "Additional conversion beyond existing growth; conditional timing, price parity, operating margin and investment assumptions; not annual adoption or current principal forecast.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "16",
+      "15"
+    ],
+    "source_use": "Market expenditure survey and issuer/modal-shift evidence; reverse-solved cumulative spending conversion is a conditional calculation, not an observed adoption rate.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "16"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

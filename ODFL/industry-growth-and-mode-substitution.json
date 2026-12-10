@@ -22,7 +22,124 @@
   ],
   "finding": "Excluding additional conversion reduces the recorded target by $14.76; reducing industry growth from 5% to 3.9% lowers it by a further $31.10.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json"
+    {
+      "title": "ODFL 2025 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "21",
+        "20"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "21"
+      ]
+    },
+    {
+      "title": "XPO February 2026 investor presentation",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926010610/tm264962d1_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "21"
+      ]
+    },
+    {
+      "title": "www.supplychain247.com — top-50-trucking-companies-2025-ranking",
+      "url": "https://www.supplychain247.com/article/top-50-trucking-companies-2025-ranking",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K, Tractors, Trailers and Maintenance, Capital Expenditures, balance sheet and accounting policies",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.marketbeat.com — 2026-10-28-old-dominion-freight-line-inc-stock",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-10-28-old-dominion-freight-line-inc-stock/",
+      "source_type": "third_party_transcript_or_report",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.marketscreener.com — XPO-First-Quarter-2025-Earnings-Transcript-49793859",
+      "url": "https://www.marketscreener.com/quote/stock/XPO-INC-11890333/news/XPO-First-Quarter-2025-Earnings-Transcript-49793859/",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.marketbeat.com — 2026-2-5-xpo-logistics-inc-stock",
+      "url": "https://www.marketbeat.com/earnings/reports/2026-2-5-xpo-logistics-inc-stock/",
+      "source_type": "third_party_transcript_or_report",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.census.gov — eCommerce.html",
+      "url": "https://www.census.gov/retail/eCommerce.html",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "www.census.gov — cfs-shipments-of-goods.html",
+      "url": "https://www.census.gov/newsroom/press-releases/2025/cfs-shipments-of-goods.html",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    },
+    {
+      "title": "data.census.gov — CFSAREA2022.CF2200A10",
+      "url": "https://data.census.gov/table/CFSAREA2022.CF2200A10",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "16"
+      ]
+    }
   ],
-  "limitations": "Historical M21 diagnostic, not the current principal forecast. Industry benchmarks differ; incremental conversion may double count. Original engine was not re-executed; exact individual dependencies not newly validated."
+  "limitations": "Historical M21 diagnostic, not the current principal forecast. Industry benchmarks differ; incremental conversion may double count. Original engine was not re-executed; exact individual dependencies not newly validated.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "21",
+      "16",
+      "20"
+    ],
+    "source_use": "Industry market growth from FedEx Freight/XPO materials, truckload revenue survey and mode-shift evidence; conversion/capture and DCF values are analyst sensitivities.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

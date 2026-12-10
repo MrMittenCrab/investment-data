@@ -56,8 +56,106 @@
   ],
   "finding": "Joint earnings normalization and multiple compression can fail the revised 10% TSR threshold.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
-    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+    {
+      "title": "ODFL Q3 2026 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "32"
+      ]
+    },
+    {
+      "title": "Q3 2026 earnings release, financial and operating statistics",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "32"
+      ]
+    },
+    {
+      "title": "Q2 2026 earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "32"
+      ]
+    },
+    {
+      "title": "Q2 2026 10-Q, cash flows and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "32"
+      ]
+    },
+    {
+      "title": "ODFL March 2026 investor presentation, slide 15",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "Damodaran, Normalizing earnings",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/normearn.htm",
+      "source_type": "methodology_or_research",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "30"
+      ]
+    },
+    {
+      "title": "McKinsey, How to value cyclical companies",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-value-cyclical-companies",
+      "source_type": "methodology_or_research",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "30"
+      ]
+    },
+    {
+      "title": "GuruFocus ODFL forward P/E",
+      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "07"
+      ]
+    }
   ],
-  "limitations": "Net fuel retention and disposal gain inclusion are not established; all stresses conditional, not forecasts."
+  "limitations": "Net fuel retention and disposal gain inclusion are not established; all stresses conditional, not forecasts.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "32",
+      "25",
+      "30",
+      "23"
+    ],
+    "source_use": "ODFL filings and operating statistics for fuel/disposals, historical multiple archive; conditional fuel-retention and valuation assumptions are ours.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

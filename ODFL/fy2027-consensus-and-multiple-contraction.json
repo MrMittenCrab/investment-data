@@ -23,16 +23,43 @@
   "sources": [
     {
       "title": "Barchart archived Earnings Estimates, FY2027 column and key statistics (historical cached version)",
-      "url": "https://www.barchart.com/stocks/quotes/odfl/earnings-estimates"
+      "url": "https://www.barchart.com/stocks/quotes/odfl/earnings-estimates",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "20 Nov InsiderStreet factsheet pp. 12–13",
-      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12"
+      "url": "https://insiderstreet.ai/research/ODFL/pdf#page=12",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "20 Nov historical close",
-      "url": "https://www.investing.com/equities/old-dominion-freight-line-inc-historical-data"
+      "url": "https://www.investing.com/equities/old-dominion-freight-line-inc-historical-data",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     }
   ],
-  "limitations": "Two vendors, different analyst panels and potentially different earnings adjustment conventions; earlier snapshot date and quote/share timing not established. This is not a vintage-correct revision time series or an identification of lead–lag effects."
+  "limitations": "Two vendors, different analyst panels and potentially different earnings adjustment conventions; earlier snapshot date and quote/share timing not established. This is not a vintage-correct revision time series or an identification of lead–lag effects.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "31",
+      "01"
+    ],
+    "source_use": "Barchart cached estimate and market-cap/share proxy versus 20 Nov InsiderStreet snapshot and historical close; two vendors, different vintages.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

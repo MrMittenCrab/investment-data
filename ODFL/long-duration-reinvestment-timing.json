@@ -60,11 +60,119 @@
   "finding": "The favorable case improves from $137.43 spot to $139.80 spot after reinvestment timing revision; $153.02 at 12 months remains below the original hurdle.",
   "sources": [
     {
-      "title": "09_ODFL_Model_Validation_and_Decision.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "9"
+      "title": "SJ Consulting, 2025 Top 25 US LTL carriers, April 2026, p.49",
+      "url": "https://jindel.com/wp-content/uploads/2026/04/2026-Top25-LTL-LM.pdf",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "08"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "Supply Chain Digest, 29 March 2017, industry total",
+      "url": "https://www.scdigest.com/ontarget/17-03-29-1.php?cid=12167",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "08"
+      ]
+    },
+    {
+      "title": "SJ Consulting, 2017 top 50 US and Canadian LTL carriers, 2016 revenue",
+      "url": "https://jindel.com/wp-content/uploads/IndustryData/2017_Top%2050%20US%20and%20Canadian%20LTL%20Carriers_JOC_August%202017.pdf",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "08"
+      ]
+    },
+    {
+      "title": "XPO February 2026 investor materials, industry CAGR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926010610/tm264962d1_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "08"
+      ]
+    },
+    {
+      "title": "ODFL 2016 Form 10-K, 2015 comparative statements",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892717000005/a201610-k.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "08"
+      ]
+    },
+    {
+      "title": "ODFL 2025 Form 10-K, financial statements and MD&A",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "08"
+      ]
+    },
+    {
+      "title": "CBO, alternative interest rate and budget scenarios",
+      "url": "https://www.cbo.gov/publication/62758",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "09"
+      ]
+    },
+    {
+      "title": "Penn Wharton Budget Model, May 29, 2026",
+      "url": "https://budgetmodel.wharton.upenn.edu/p/2026-05-29-the-demographic-economic-and-conventional-budget-outlook-2026-2056/",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "09"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 Form 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "09"
+      ]
+    },
+    {
+      "title": "FRED DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "source_type": "official_data_distributor",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    }
   ],
-  "limitations": "Historical model, not principal forecast. Spot and target-date prices are distinct. Constant net cash/shares and assumed interim distributions; scenario inputs not probabilities."
+  "limitations": "Historical model, not principal forecast. Spot and target-date prices are distinct. Constant net cash/shares and assumed interim distributions; scenario inputs not probabilities.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "08",
+      "09",
+      "05",
+      "02"
+    ],
+    "source_use": "Industry survey, issuer filings and discount-rate inputs; spot/target-date DCF and alternative reinvestment convention are original model outputs.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "09_ODFL_Model_Validation_and_Decision.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "9"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

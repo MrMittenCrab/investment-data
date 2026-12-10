@@ -43,13 +43,32 @@
   "finding": "ROIC declined from 41.84% in 2022 to 24.29% in 2025 while trailing P/E rose from 23.30× to 32.40×.",
   "sources": [
     {
-      "title": "Original Part C History worksheet, S24",
-      "url": "ODFL_Part_C_Valuation.xlsx#History"
-    },
-    {
       "title": "Stock Analysis/Fiscal.ai archived ratios",
-      "url": "https://stockanalysis.com/stocks/odfl/financials/ratios/"
+      "url": "https://stockanalysis.com/stocks/odfl/financials/ratios/",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "04",
+        "07"
+      ]
     }
   ],
-  "limitations": "Historical provider vintage and ROIC definition not independently authenticated; historical total ROIC is not incremental ROIC; year-end retrospective estimates may have look-ahead bias."
+  "limitations": "Historical provider vintage and ROIC definition not independently authenticated; historical total ROIC is not incremental ROIC; year-end retrospective estimates may have look-ahead bias.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_provider_series",
+    "model_modules": [
+      "04",
+      "07"
+    ],
+    "source_use": "Fiscal.ai via Stock Analysis archived FY2021–25 ratios; exact provider vintage and definitions remain unverified.",
+    "citation_label": "Source: identified historical data provider (archived observations).",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#History",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

@@ -57,12 +57,29 @@
   "sources": [
     {
       "title": "ODFL March 2026 investor presentation, regional market-share graphic (p. 15); prior verified transcription",
-      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15"
-    },
-    {
-      "title": "ODFL model register, regional share calibration and source notes",
-      "url": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json"
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "25"
+      ]
     }
   ],
-  "limitations": "Company proprietary industry sample differs from total market. Fixed 2025 weights are used to compare changes, not estimate actual historical national shares. Disclosed database size is $45.9bn; six regional weights total $44.1bn."
+  "limitations": "Company proprietary industry sample differs from total market. Fixed 2025 weights are used to compare changes, not estimate actual historical national shares. Disclosed database size is $45.9bn; six regional weights total $44.1bn.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "25"
+    ],
+    "source_use": "ODFL March 2026 presentation slide 15 supplies regions, weights and historical share; weighted rate calculated by author.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

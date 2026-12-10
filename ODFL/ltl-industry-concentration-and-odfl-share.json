@@ -56,11 +56,53 @@
   "finding": "CR10 remained near 75–76%; ODFL share rose through 2023 and then declined to 10.51% in 2025.",
   "sources": [
     {
-      "title": "11_ODFL_Industry_Consolidation.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "11"
+      "title": "2020–21 carrier rankings, SJ Consulting / SCMR",
+      "url": "https://www.scmr.com/article/top_50_trucking_companies_2022_pedal_to_the_metal/Trucking",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "11"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "2022–23 carrier rankings, SJ Consulting (2024; pp. 1–2)",
+      "url": "https://jindel.com/wp-content/uploads/2024/07/Top-25-Less-Than-Truckload-2023.pdf",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "11"
+      ]
+    },
+    {
+      "title": "2024–25 carrier rankings, SJ Consulting (April 2026)",
+      "url": "https://jindel.com/wp-content/uploads/2026/04/2026-Top25-LTL-LM.pdf",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "11"
+      ]
+    }
   ],
-  "limitations": "Survey scope and carrier composition differ across years; concentration is revenue-based, not lane capacity. Source survey observations as archived, not reverified."
+  "limitations": "Survey scope and carrier composition differ across years; concentration is revenue-based, not lane capacity. Source survey observations as archived, not reverified.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "11"
+    ],
+    "source_use": "SJ Consulting rankings for 2020–21 (via SCMR), 2022–23 and 2024–25; CR10 and ODFL share calculated from survey.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "11_ODFL_Industry_Consolidation.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "11"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

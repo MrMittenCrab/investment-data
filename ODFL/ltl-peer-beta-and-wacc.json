@@ -32,11 +32,117 @@
   "finding": "35-month peer beta approximately 2.042 versus matched ODFL 1.077; selected 60-month ODFL beta 1.131 and WACC 9.91% retained. Required beta approximately 0.881 under favorable M09 assumptions and 4% terminal growth.",
   "sources": [
     {
-      "title": "10_ODFL_LTL_Bottom_Up_Beta.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "10"
+      "title": "SPY",
+      "url": "https://stocknear.com/etf/SPY/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "ODFL",
+      "url": "https://www.stocknear.com/stocks/ODFL/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "XPO",
+      "url": "https://www.stocknear.com/stocks/XPO/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "Saia",
+      "url": "https://www.stocknear.com/stocks/SAIA/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "ArcBest",
+      "url": "https://www.stocknear.com/stocks/ARCB/history",
+      "source_type": "third_party_data_provider",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "XPO Q3 2026 results",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "Saia Q3 2026 results",
+      "url": "https://saia.gcs-web.com/news-releases/news-release-details/saia-reports-third-quarter-2026-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "ArcBest Q3 2026 results",
+      "url": "https://investors.arcb.com/news-events/news/News-Details/2026/ArcBest-Announces-Third-Quarter-2026-Results/default.aspx",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "10"
+      ]
+    },
+    {
+      "title": "FRED DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "source_type": "official_data_distributor",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 Form 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
+    }
   ],
-  "limitations": "Rounded monthly returns, constant leverage, heterogeneous peer operations, small windows. Reverse threshold is not an estimate; historical sample not independently authenticated."
+  "limitations": "Rounded monthly returns, constant leverage, heterogeneous peer operations, small windows. Reverse threshold is not an estimate; historical sample not independently authenticated.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "10",
+      "02"
+    ],
+    "source_use": "Stocknear monthly total-return observations, peer financial debt/equity inputs and CAPM benchmarks; OLS and relevering are original calculations. Archived rounded returns not exchange-verified.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "10_ODFL_LTL_Bottom_Up_Beta.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "10"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

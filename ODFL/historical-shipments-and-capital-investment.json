@@ -98,17 +98,145 @@
   "finding": "Shipments fell from 12.989m in 2022 to 11.072m in 2025 despite substantial investment in 2023–24.",
   "sources": [
     {
-      "title": "Reproduced history from recovered network-economics engine",
-      "url": "https://github.com/MrMittenCrab/model-data/blob/ace4ee747f5ab88a4c3c61112a055f4b515aedae/ODFL.json"
-    },
-    {
       "title": "ODFL FY2025 10-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": []
     },
     {
       "title": "ODFL FY2022 10-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": []
+    },
+    {
+      "title": "2019 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-20-006626/odfl-10k_20191231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2022 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2021 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-22-006303/odfl-10k_20211231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2024 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-25-026661/odfl-20241231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2025 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2011 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312512087645/d265073d10k.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2020 release",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-21-004197/odfl-ex991_6.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2021 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/260/old-dominion-freight-line-reports-fourth-quarter-2021",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2022 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/280/old-dominion-freight-line-reports-fourth-quarter-2022",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2023 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/300/old-dominion-freight-line-reports-fourth-quarter-2023",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2024 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/321/old-dominion-freight-line-reports-fourth-quarter-2024",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
+    },
+    {
+      "title": "2025 release",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/339/old-dominion-freight-line-reports-fourth-quarter-2025",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "23"
+      ]
     }
   ],
-  "limitations": "2017–2021 historical series preserved from prior model; original historical filings not all re-queried. Capacity investment does not establish future demand or marginal returns."
+  "limitations": "2017–2021 historical series preserved from prior model; original historical filings not all re-queried. Capacity investment does not establish future demand or marginal returns.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "20",
+      "23",
+      "15"
+    ],
+    "source_use": "ODFL annual filings and full-year releases, revenue/EBIT/cash flow and operating statistics; some older archived annual observations lack cell-level linkage.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/ace4ee747f5ab88a4c3c61112a055f4b515aedae/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

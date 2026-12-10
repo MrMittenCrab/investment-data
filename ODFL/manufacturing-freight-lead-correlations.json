@@ -50,21 +50,48 @@
   "finding": "At five months the full-window freight TSI correlation is 0.537, but the 2023–2025 value is 0.156.",
   "sources": [
     {
-      "title": "Original Part C workbook, EIC worksheet, recovered values",
-      "url": "ODFL_Part_C_Valuation.xlsx#EIC"
-    },
-    {
       "title": "Federal Reserve industrial production manufacturing",
-      "url": "https://fred.stlouisfed.org/data/IPMAN"
+      "url": "https://fred.stlouisfed.org/data/IPMAN",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "03"
+      ]
     },
     {
       "title": "BTS freight transportation services index",
-      "url": "https://fred.stlouisfed.org/data/TSIFRGHT"
+      "url": "https://fred.stlouisfed.org/data/TSIFRGHT",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "03"
+      ]
     },
     {
       "title": "Cass freight shipments index",
-      "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS"
+      "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "03"
+      ]
     }
   ],
-  "limitations": "Original correlation results transcribed, not independently re-estimated here; lag/sample convention and original executable unavailable. Selection of best lag is not predictive validation."
+  "limitations": "Original correlation results transcribed, not independently re-estimated here; lag/sample convention and original executable unavailable. Selection of best lag is not predictive validation.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "03"
+    ],
+    "source_use": "Federal Reserve, BTS and Cass series via FRED; archived Pearson correlations are author calculations, not published statistics.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#EIC",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

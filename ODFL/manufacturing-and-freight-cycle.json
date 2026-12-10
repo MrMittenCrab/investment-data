@@ -548,21 +548,48 @@
   "finding": "Cass shipment index fell from 1.161 in December 2022 to 0.93191 in December 2025. Manufacturing and freight activity are not interchangeable measures.",
   "sources": [
     {
-      "title": "Original Part C workbook, EIC worksheet, recovered values",
-      "url": "ODFL_Part_C_Valuation.xlsx#EIC"
-    },
-    {
       "title": "Federal Reserve industrial production manufacturing",
-      "url": "https://fred.stlouisfed.org/data/IPMAN"
+      "url": "https://fred.stlouisfed.org/data/IPMAN",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "03"
+      ]
     },
     {
       "title": "BTS freight transportation services index",
-      "url": "https://fred.stlouisfed.org/data/TSIFRGHT"
+      "url": "https://fred.stlouisfed.org/data/TSIFRGHT",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "03"
+      ]
     },
     {
       "title": "Cass freight shipments index",
-      "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS"
+      "url": "https://fred.stlouisfed.org/data/FRGSHPUSM649NCIS",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "03"
+      ]
     }
   ],
-  "limitations": "Historical July 2026 archive as described in original workbook; subsequent revisions and seasonality treatment not independently verified. Not an LTL-specific measure. This ends December 2025, not the information cutoff. April 2022 manufacturing index transcription reconciled to uploaded integrated workbook EIC (98.9204); dependent April 2022/2023 YoY values corrected. Archived source vintage remains unverified."
+  "limitations": "Historical July 2026 archive as described in original workbook; subsequent revisions and seasonality treatment not independently verified. Not an LTL-specific measure. This ends December 2025, not the information cutoff. April 2022 manufacturing index transcription reconciled to uploaded integrated workbook EIC (98.9204); dependent April 2022/2023 YoY values corrected. Archived source vintage remains unverified.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "03"
+    ],
+    "source_use": "Federal Reserve IPMAN, BTS TSIFRGHT and Cass FRGSHPUSM649NCIS via FRED; July 2026 archived vintage; YoY changes calculated.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#EIC",
+        "role": "internal reproducibility"
+      }
+    ],
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }
