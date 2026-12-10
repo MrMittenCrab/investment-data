@@ -13544,5 +13544,28 @@
       "sources": "External URLs, titles, evidence type and source role; primary documents distinguished from providers and secondary references.",
       "source_attribution": "Analysis type, original module linkage, source-use explanation, citation convention and internal lineage. Model forecasts require author analysis attribution."
     }
+  },
+  "workbook_editorial_revision": {
+    "artifact": "ODFL_Integrated_Equity_Research_Model_Editorial_Review.xlsx",
+    "sha256": "eff0f7d831a86347032ccd5c73a23b0931b010c80e0a196a642c0b4cc3ca931a",
+    "source_artifact": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx",
+    "source_sha256": "fd9a2e9a6f152417a31ddbf750b6fd5b1ae159cc0fa80957d5b7b6cb8aea4cd0",
+    "as_of": "2026-11-30",
+    "model_module": "36",
+    "pitch_snapshot": "cf9499b9a896ed826320560daf240c485035e03a",
+    "worksheets": 43,
+    "pitch_exhibits": 50,
+    "charts": 26,
+    "additional_sheets": [
+      "Pitch Diagnostics",
+      "Pitch Forecast",
+      "Exhibit Sources"
+    ],
+    "additional_exhibits": 21,
+    "additional_charts": 8,
+    "method": "Preserve all original formulas and Member B cells' content, harmonize visual conventions, apply editorial source attribution and numerical display precision, integrate recovered historical diagnostics and formula-linked report exhibits; separate original-source citations from internal repository provenance. Update pitch index and source register.",
+    "validation": "Exported XLSX ZIP integrity verified; all original formula expressions unchanged; all eight Member B sheets' original populated cells match, numeric cache tolerance 1e-8 absolute / 1e-10 relative; no cached formula errors. All 16 valuation reconciliation residuals below 1e-6 (maximum 9.1e-13); 50 indexed exhibit rows; 26 native chart XML parts, including eight added with linked ranges and stacked grouping where applicable. Summary rendered and inspected. No numerical forecast, valuation policy, or formal rating change.",
+    "limitations": "Historical original-source references are recovered from archived model/pitch metadata, not universally independently reopened. Older model source texts recovered but original bytes not materialized. Exact desktop Excel chart geometry and all editorial acceptance tests remain unverified. Historical diagnostic tables are snapshots, not additional live valuation engines. Group adoption remains pending.",
+    "status": "editorial_and_evidence_integration_no_new_valuation"
   }
 }
