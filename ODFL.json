@@ -14,7 +14,7 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M35 integrates M25/M26/M30–34 into the user's existing workbook with live annual forecast, target-date valuation, peer premium, fuel normalization and physical-capex calculations. Member B's independent forecast is retained. The preferred conditional trading target remains $197.31 with 12.84% TSR; formal BUY remains unvalidated. No forecast or policy change.",
+    "decision_note": "M36 reconciles Part B group base to independent Part C recovery candidate without changing either forecast. Common exit PE gives Part B 0.44% TSR vs C 12.84%; C's incremental earnings depend on stronger revenue, margins and repurchases, with nearly unchanged FY28 FCFF. Group rating unresolved. Maintain M33 criteria.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
@@ -50,7 +50,7 @@
       "qualification": "The 15% price test is preserved in prior models and historical diagnostics, not the current ordinary BUY minimum. No automatic rating from numerical bands. Original assignment requirement not independently verified; original workbook labels 15% proposed, not course requirement. No ex-ante claim since prior outputs known."
     },
     "maintenance_capital_diagnostic": "34",
-    "workbook_implementation": "35"
+    "workbook_implementation": "36"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -3391,6 +3391,91 @@
       "limitation": "Original HTML 01–16 unavailable; archived secondary diagnostics are snapshots, and original data-provider vintages, economic assumptions, exit multiple, cash/share timing and replacement costs remain provisional. Corrected macro transcription follows uploaded workbook rather than independently verified historical FRED vintage. Rating not adopted; report not edited. Excel workbook delivered separately; repository contains JSON only.",
       "artifact": "ODFL_Integrated_Equity_Research_Model_Revised.xlsx",
       "sha256": "6fa14139ad5f622147c180df6a692f43ab8753397c829e2953da2aa0c849e79f"
+    },
+    {
+      "id": "36",
+      "title": "Part B–C forecast and valuation reconciliation",
+      "parents": [
+        "25",
+        "30",
+        "33",
+        "35"
+      ],
+      "method": "Add live side-by-side FY2028 operating and common exit-multiple valuation comparison; additive EPS bridge at B margin and shares, then C margin, tax and share count, with B rounding residual. Preserve Part B's numeric inputs and formulas. Label B historical scenario comparison; remove superseded duplicate Summary text and repeated qualifiers. Compare B Case implied ex-fuel yield rather than B Drivers gross-yield residual. DCF comparison identifies different explicit forecast horizons.",
+      "inputs": {
+        "workbook_source": "ODFL_Integrated_Equity_Research_Model_Editorial.xlsx",
+        "policy": "33",
+        "exit_pe": 24.81335633990501,
+        "reference_price": 175.89,
+        "dividend": 1.16
+      },
+      "outputs": {
+        "columns": [
+          "measure",
+          "part_b",
+          "part_c"
+        ],
+        "rows": [
+          [
+            "FY28 revenue_m",
+            6800,
+            7243.410634445735
+          ],
+          [
+            "EBIT margin",
+            0.285,
+            0.29671727266637976
+          ],
+          [
+            "capex_m",
+            544,
+            724.3410634445736
+          ],
+          [
+            "FCFF_m",
+            1318.426,
+            1317.2010455460306
+          ],
+          [
+            "EPS",
+            7.0733,
+            7.951778049276438
+          ],
+          [
+            "common_PE_target",
+            175.5123133990501,
+            197.310302272531
+          ],
+          [
+            "TSR",
+            0.0044477423335613775,
+            0.12837740788294405
+          ],
+          [
+            "spot_DCF",
+            91.64405720681425,
+            126.11325814978474
+          ]
+        ],
+        "eps_bridge": {
+          "revenue": 0.461229954157565,
+          "margin": 0.3097677364937176,
+          "tax": 0,
+          "share_count": 0.10750911831783118,
+          "rounding": -0.000028759692673574477
+        },
+        "tieouts": 16,
+        "charts": 18
+      },
+      "status": "workbook_handoff_reconciled_rating_unvalidated",
+      "validation": "Verified all 16 prior valuation tie-outs, additive EPS residual <1e-10, no cached formula errors, original chart count 18 and original formulas outside Summary and C Reconciliation unchanged. Part B numerical inputs and formulas unchanged; B Comparison terminology updated. Summary rendered.",
+      "sources": [
+        "ODFL_Integrated_Equity_Research_Model_Editorial.xlsx#B Forecast,B Case,B Drivers,C Forecast,C Valuation",
+        "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx#Summary,C Reconciliation"
+      ],
+      "limitation": "Part C not adopted as group base; shared anchor does not imply shared forecasts. B and C DCF explicit forecast horizons differ; common PE targets remain conditional. No new economic validation or rating. Other members' substantive assumptions preserved.",
+      "artifact": "ODFL_Integrated_Equity_Research_Model_Integrated.xlsx",
+      "sha256": "fd9a2e9a6f152417a31ddbf750b6fd5b1ae159cc0fa80957d5b7b6cb8aea4cd0"
     }
   ],
   "unresolved": [
