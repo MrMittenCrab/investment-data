@@ -1,0 +1,513 @@
+{
+  "ticker": "ODFL",
+  "id": "37",
+  "title": "Industrial recovery and freight substitution",
+  "parents": [
+    "23",
+    "25",
+    "29",
+    "30",
+    "32",
+    "33",
+    "34",
+    "36"
+  ],
+  "as_of": "2026-12-09",
+  "status": "subsequent_evidence_and_conditional_diagnostic_not_adopted",
+  "parent_register": {
+    "path": "ODFL.json",
+    "blob_sha": "d40921e19ddce139ad59f64d964bb7762daae72d",
+    "principal_as_of": "2026-11-30",
+    "note": "Standalone supplement; central register unchanged after connector rejected full replacement."
+  },
+  "method": "Separate industrial policy and manufacturing expansion (potential new demand) from truckload-to-LTL freight substitution (mode shift), company capture and monetization. Recalculate archived annual OLS with holdout; split ex-fuel yield per shipment into weight and yield per unit weight; retain inherited count-based fuel revenue, FY2028 weighted shares, tax, incremental EBIT and ceiling. Reprice at provisional Dec 9 close, without date migration or changing principal forecast. Use fixed M32 EBIT normalization reduction as sensitivity, not a fully recalculated fuel model.",
+  "inputs": {
+    "evidence": {
+      "manufacturing": {
+        "period": "2026-11",
+        "publication_date": "2026-12-01",
+        "pmi": 55.4,
+        "prior_pmi": 55.5,
+        "new_orders": 56.9,
+        "backlog": 53.6,
+        "customer_inventories": 42.6
+      },
+      "industrial_revenue_share_pct_range": [
+        55,
+        60
+      ],
+      "policy": {
+        "scope": "covered federal-aid highway projects obligated on or after relevant dates",
+        "assembly_effective": "2025-10-01",
+        "domestic_component_effective": "2026-10-01",
+        "component_cost_share_strictly_greater_than_pct": 55
+      },
+      "logistics": {
+        "period": "2026-11",
+        "publication_date": "2026-12-01",
+        "capacity_index": 35.4,
+        "prices_index": 84.8
+      },
+      "odfl": [
+        {
+          "period": "2026-Q3",
+          "shipments_per_day_yoy_pct": -2,
+          "tons_per_day_yoy_pct": -0.1,
+          "exfuel_yield_per_cwt_yoy_pct": 5.1,
+          "operating_margin_pct": 28.5,
+          "prior_operating_margin_pct": 25.7
+        },
+        {
+          "period": "2026-10",
+          "shipments_per_day_yoy_pct": -1.2,
+          "tons_per_day_yoy_pct": 2.1
+        },
+        {
+          "period": "2026-11",
+          "publication_date": "2026-12-03",
+          "shipments_per_day_yoy_pct": -0.8,
+          "tons_per_day_yoy_pct": 3.2,
+          "weight_per_shipment_yoy_pct": 4.1
+        },
+        {
+          "period": "2026-Q4 through November",
+          "publication_date": "2026-12-03",
+          "exfuel_yield_per_cwt_yoy_pct": 5.6
+        }
+      ],
+      "peer_november": [
+        {
+          "carrier": "ODFL",
+          "shipments_per_day_yoy_pct": -0.8,
+          "tons_per_day_yoy_pct": 3.2,
+          "weight_per_shipment_yoy_pct": 4.1
+        },
+        {
+          "carrier": "XPO",
+          "shipments_per_day_yoy_pct": 9.7,
+          "tons_per_day_yoy_pct": 8.6,
+          "weight_per_shipment_yoy_pct": -1
+        },
+        {
+          "carrier": "Saia",
+          "shipments_per_day_yoy_pct": -3.3,
+          "tons_per_day_yoy_pct": 6.8,
+          "weight_per_shipment_yoy_pct": 10.4
+        }
+      ],
+      "service_launch": {
+        "name": "OD Critical",
+        "date": "2026-12-01"
+      }
+    },
+    "regression_rows": [
+      {
+        "year": 2014,
+        "shipment_growth_pct": 14.24,
+        "manufacturing_output_growth_pct": 1.21
+      },
+      {
+        "year": 2015,
+        "shipment_growth_pct": 11.64,
+        "manufacturing_output_growth_pct": -0.47
+      },
+      {
+        "year": 2016,
+        "shipment_growth_pct": 0.19,
+        "manufacturing_output_growth_pct": -0.72
+      },
+      {
+        "year": 2017,
+        "shipment_growth_pct": 5.79,
+        "manufacturing_output_growth_pct": 0.52
+      },
+      {
+        "year": 2018,
+        "shipment_growth_pct": 9.43,
+        "manufacturing_output_growth_pct": 1.46
+      },
+      {
+        "year": 2019,
+        "shipment_growth_pct": -2.19,
+        "manufacturing_output_growth_pct": -1.98
+      },
+      {
+        "year": 2020,
+        "shipment_growth_pct": -5.41,
+        "manufacturing_output_growth_pct": -6.48
+      },
+      {
+        "year": 2021,
+        "shipment_growth_pct": 18.5,
+        "manufacturing_output_growth_pct": 4.97
+      },
+      {
+        "year": 2022,
+        "shipment_growth_pct": 0.85,
+        "manufacturing_output_growth_pct": 0.4
+      },
+      {
+        "year": 2023,
+        "shipment_growth_pct": -6.26,
+        "manufacturing_output_growth_pct": -0.77
+      },
+      {
+        "year": 2024,
+        "shipment_growth_pct": -1.36,
+        "manufacturing_output_growth_pct": -0.91
+      },
+      {
+        "year": 2025,
+        "shipment_growth_pct": -7.82,
+        "manufacturing_output_growth_pct": 0.99
+      }
+    ],
+    "sensitivity": {
+      "reference_price_usd": 177.14,
+      "dividend_usd": 1.16,
+      "exit_pe": 24.81335633990501,
+      "shares_m": 203.25419878075198,
+      "base_revenue_m": 5982.8164,
+      "base_exfuel_revenue_m": 4819.1586102,
+      "base_ebit_margin_pct": 27.5,
+      "tax_pct": 24.8,
+      "ebit_ceiling_pct": 30,
+      "tsr_floor_pct": 10,
+      "normalization_ebit_reduction_m": 63.318792266039964
+    }
+  },
+  "outputs": {
+    "historical_regression": {
+      "all_2014_25": {
+        "n": 12,
+        "intercept": 3.447116260468518,
+        "slope": 2.115390520012471,
+        "r2": 0.42189372343613907
+      },
+      "recent_2017_25": {
+        "n": 9,
+        "intercept": 1.6775187330153112,
+        "slope": 1.9820381095209982,
+        "r2": 0.5034544350737631
+      },
+      "excluding_2020_21": {
+        "n": 10,
+        "intercept": 2.5291160158164425,
+        "slope": 2.893185770979304,
+        "r2": 0.18242447860382127
+      },
+      "one_year_lag": {
+        "n": 11,
+        "intercept": 1.852729235549803,
+        "slope": -1.0758044797661275,
+        "r2": 0.12809235647694883
+      },
+      "training_through_2022": {
+        "n": 9,
+        "intercept": 6.161329288674138,
+        "slope": 2.2128106404286556,
+        "r2": 0.7015142328841852
+      }
+    },
+    "holdout": [
+      {
+        "year": 2023,
+        "predicted_pct": 4.457465095544073,
+        "actual_pct": -6.26
+      },
+      {
+        "year": 2024,
+        "predicted_pct": 4.147671605884062,
+        "actual_pct": -1.36
+      },
+      {
+        "year": 2025,
+        "predicted_pct": 8.352011822698508,
+        "actual_pct": -7.82
+      }
+    ],
+    "conditional_sensitivity": {
+      "original_forecast_repriced": {
+        "shipment_growth_pct": 5.8714885250006565,
+        "weight_growth_pct": 0,
+        "yield_per_weight_growth_pct": 4.856519664644532,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "exfuel_growth_pct": 11.013158184469196,
+        "eps": 7.951778049276439,
+        "target": 197.310302272531,
+        "tsr_pct": 12.041493887620526
+      },
+      "illustrative_three_driver_scenario": {
+        "shipment_growth_pct": 4,
+        "weight_growth_pct": 2,
+        "yield_per_weight_growth_pct": 4,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 0,
+        "exfuel_growth_pct": 10.3232,
+        "eps": 7.829249418817827,
+        "target": 194.26995570312096,
+        "tsr_pct": 10.325141528238092
+      },
+      "scenario_normalized": {
+        "shipment_growth_pct": 4,
+        "weight_growth_pct": 2,
+        "yield_per_weight_growth_pct": 4,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 63.318792266039964,
+        "exfuel_growth_pct": 10.3232,
+        "eps": 7.594982515257205,
+        "target": 188.45700754642505,
+        "tsr_pct": 7.043585608233638
+      },
+      "threshold_cases": [
+        {
+          "shipment_growth_pct": 6.7214361986139055,
+          "weight_growth_pct": 0,
+          "yield_per_weight_growth_pct": 3.2519925218931434,
+          "incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "exfuel_growth_pct": 10.192009323049799,
+          "eps": 7.8060378993751875,
+          "target": 193.6940000000001,
+          "tsr_pct": 10.000000000000053
+        },
+        {
+          "shipment_growth_pct": 5.088371877561249,
+          "weight_growth_pct": 0,
+          "yield_per_weight_growth_pct": 4.856519664644532,
+          "incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "exfuel_growth_pct": 10.192009323049799,
+          "eps": 7.8060378993751875,
+          "target": 193.6940000000001,
+          "tsr_pct": 10.000000000000053
+        },
+        {
+          "shipment_growth_pct": 3.954725776462065,
+          "weight_growth_pct": 0,
+          "yield_per_weight_growth_pct": 6,
+          "incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "exfuel_growth_pct": 10.192009323049799,
+          "eps": 7.8060378993751875,
+          "target": 193.6940000000001,
+          "tsr_pct": 10.000000000000053
+        },
+        {
+          "shipment_growth_pct": 2.8870301802519043,
+          "weight_growth_pct": 0,
+          "yield_per_weight_growth_pct": 7.1,
+          "incremental_ebit_pct": 45,
+          "normalization_ebit_reduction_m": 0,
+          "exfuel_growth_pct": 10.192009323049799,
+          "eps": 7.8060378993751875,
+          "target": 193.6940000000001,
+          "tsr_pct": 10.000000000000053
+        }
+      ],
+      "normalized_threshold": {
+        "shipment_growth_pct": 6.344360739983201,
+        "weight_growth_pct": 0,
+        "yield_per_weight_growth_pct": 4.856519664644532,
+        "incremental_ebit_pct": 45,
+        "normalization_ebit_reduction_m": 63.318792266039964,
+        "exfuel_growth_pct": 11.508995531561016,
+        "eps": 7.806037899375188,
+        "target": 193.6940000000001,
+        "tsr_pct": 10.000000000000053
+      },
+      "price_discrepancy": {
+        "selected": 177.14,
+        "other_providers_reported": [
+          177.53,
+          177.81
+        ],
+        "status": "provisional; verify exchange or consolidated closing print before date migration"
+      }
+    },
+    "narrative": "American manufacturing expansion and tight truckload capacity create two distinct sources of incremental LTL freight. ODFL's positive tonnage and ex-fuel yield growth establish participation in the recovery, while its industrial exposure makes the demand catalyst relevant. XPO's shipment growth and ODFL's failed historical holdout preclude attributing a market-share recovery or a differentiated forecast to these facts alone.",
+    "decision": "Ready to reshape causal narrative and add dated evidence; not ready to upgrade rating or replace principal forecast. At provisional Dec 9 price, original $197.31 target implies 12.04% TSR; annual ex-fuel revenue growth must exceed 10.19% under inherited assumptions or 11.51% under fixed EBIT normalization stress."
+  },
+  "validation": "Three-driver scenario recalculated from register inputs, reproducing inherited FY2028 EPS and $197.31 conditional target; OLS estimates and 2023–25 holdout recomputed from rounded archived rows. Three pitch JSON files fetched at recorded commit. No full date refresh, source-vintage authentication, independent validation of weight-specific cost, or economic forecast adoption.",
+  "limitation": "Dec 9 price $177.14 supported by several timestamped sources but conflicts with other providers; verify closing print before moving principal valuation date. Original regression data provenance incomplete; full raw historical series not retrieved again. QTD ex-fuel yield is not a monthly figure. Policy and substitution magnitude, competitive capture, weight-specific profitability, consensus disagreement and exit multiple remain unestablished. December releases cannot be backdated into November 30 valuation.",
+  "sources": [
+    {
+      "title": "ISM November 2026 Manufacturing PMI, published December 1",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Manufacturing PMI and demand indicators",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "FHWA manufactured products final rule announcement, January 2025",
+      "url": "https://highways.fhwa.dot.gov/newsroom/fhwa-announces-updates-buy-america-requirements-promote-domestic-manufacturing",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Federal-aid highway projects: domestic assembly and component cost requirements",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 call transcript, October 28",
+      "url": "https://stockanalysis.com/stocks/odfl/transcripts/718508-q3-2026/",
+      "source_type": "secondary_transcript_provider",
+      "role": "Management's reported industrial customer revenue mix",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "November 2026 Logistics Managers' Index, December 1",
+      "url": "https://www.the-lmi.com/november-2026-logistics-managers-index.html",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Transportation capacity and price diffusion indicators",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "C.H. Robinson December 2026 North America LTL update",
+      "url": "https://www.chrobinson.com/en-us/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/na-ltl/",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Observed industry shift of heavier freight from truckload to LTL",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 results, October 28",
+      "url": "https://ir.odfl.com/news-events/press-releases/detail/354/old-dominion-freight-line-reports-third-quarter-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Q3 LTL operating metrics and margin",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 Form 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "October operating update",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL November operating metrics",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000037/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Context for weight versus shipment count, not inputs to scenario",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "FreightWaves December 3 ODFL operating update",
+      "url": "https://www.freightwaves.com/news/old-dominion-extends-positive-ltl-tonnage-streak-to-3-months",
+      "source_type": "secondary_reporting",
+      "role": "Secondary corroboration and implied monthly yields",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "XPO November operating release, December 3",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-provides-north-american-ltl-operating-data-november-2026",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "XPO November shipments, weight and tonnage",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "FreightWaves December 4 Saia November operating update",
+      "url": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp",
+      "source_type": "secondary_reporting",
+      "role": "Saia November shipment and tonnage growth, secondary reporting",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL OD Critical announcement, December 1",
+      "url": "https://www.odfl.com/us/en/about/ODFL-news/ODFL-press-releases/OD-announces-new-service-od-critical.html",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "New specialized freight offering; no revenue forecast",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "Federal Reserve manufacturing production index, IPGMFA",
+      "url": "https://fred.stlouisfed.org/series/IPGMFA",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Archived June 2026 vintage identified in earlier investigation; vintage not retrieved again",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "ODFL 2025 Form 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "Annual shipment count disclosure; earlier annual filings required for full series",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "Schwab market snapshot as of 4 pm ET December 9",
+      "url": "https://www.schwab.wallst.com/Research/Public/stocks/summary/?symbol=odfl",
+      "source_type": "market_data_provider",
+      "role": "Selected provisional December close",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "MarketWatch December 9 closing report",
+      "url": "https://www.marketwatch.com/data-news/old-dominion-freight-line-inc-stock-outperforms-competitors-on-strong-trading-day-80d5ecd8-41d7344db19e",
+      "source_type": "secondary_reporting",
+      "role": "Corroboration of selected price",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "Yahoo Finance ODFL historical prices",
+      "url": "https://finance.yahoo.com/quote/ODFL/history/",
+      "source_type": "market_data_provider",
+      "role": "Conflicting retrieved price; not used in calculation",
+      "original_modules": [
+        "37"
+      ]
+    },
+    {
+      "title": "Stock Analysis ODFL historical prices",
+      "url": "https://stockanalysis.com/stocks/odfl/history/",
+      "source_type": "market_data_provider",
+      "role": "Conflicting retrieved price; not used in calculation",
+      "original_modules": [
+        "37"
+      ]
+    }
+  ],
+  "pitch_commit": "7a75773501d3a7614d5aab3de367ca46524adc9b",
+  "pitch_exhibits": [
+    {
+      "path": "ODFL/industrial-recovery-and-freight-substitution.json",
+      "url": "https://github.com/MrMittenCrab/pitch-data/blob/7a75773501d3a7614d5aab3de367ca46524adc9b/ODFL/industrial-recovery-and-freight-substitution.json"
+    },
+    {
+      "path": "ODFL/manufacturing-output-and-shipment-growth.json",
+      "url": "https://github.com/MrMittenCrab/pitch-data/blob/7a75773501d3a7614d5aab3de367ca46524adc9b/ODFL/manufacturing-output-and-shipment-growth.json"
+    },
+    {
+      "path": "ODFL/three-driver-recovery-sensitivity.json",
+      "url": "https://github.com/MrMittenCrab/pitch-data/blob/7a75773501d3a7614d5aab3de367ca46524adc9b/ODFL/three-driver-recovery-sensitivity.json"
+    }
+  ]
+}
