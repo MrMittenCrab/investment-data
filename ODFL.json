@@ -3502,7 +3502,41 @@
     "validation": "M35 workbook reconciles all 16 registered and original output benchmarks; original B formulas preserved; pitch commit retrieved and 29 files counted. Earlier entries preserved.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
-    "update": "2026-12-10"
+    "update": "2026-12-10",
+    "conversations": [
+      {
+        "title": "Company Short List Analysis",
+        "period_hkt": "2026-11-28",
+        "scope": "Company screening and selection; initial business-model and valuation comparison.",
+        "title_basis": "User-confirmed title; recovered prior conversation excerpt, not full transcript.",
+        "recovered_selection_context": {
+          "ODFL": "Approximately 26x FY2027 P/E; >98% one freight service; revenue modeled via freight tonnage × revenue per ton; EBIT = revenue × operating margin. Simpler operating model but harder to justify BUY at prevailing valuation.",
+          "Hershey": "Approximately 19x P/E; cheaper but uncertainty over declining volumes and GLP-1 effects.",
+          "limitation": "Historical approximate screening figures, not current inputs or independently reverified market data."
+        }
+      },
+      {
+        "title": "Part C Valuation Tasks",
+        "period_hkt": "2026-12-07 to 2026-12-09",
+        "scope": "Development of M01–M16 and historical Part C valuation schedules.",
+        "title_basis": "User-confirmed title; full transcript and original early HTML not recovered."
+      },
+      {
+        "title": "Joint Economic Validation",
+        "period_hkt": "2026-12-10",
+        "scope": "M17–M36, economic validation, integrated Excel forecasts, Part B–C reconciliation, report and pitch-data work. Excel integration was a task within this conversation, not a separate conversation.",
+        "title_basis": "User-confirmed title and thread continuity; full transcript not recovered."
+      }
+    ],
+    "continuity_audit": {
+      "date": "2026-12-10",
+      "pitch_commit": "50d344b8be671471018e409754ec79ac2cd6a158",
+      "pitch_files_verified": 35,
+      "new_datasets_verified": 4,
+      "model_modules_preserved": 36,
+      "early_artifacts": "Targeted history retrieval recovered initial company-screening excerpts but no original M08–M16 HTML, exact new mechanisms or stage-level DCF attribution. Preserve existing limitations and historical outputs; no guessed reconstruction.",
+      "scope": "Repository inventory and consistency of new datasets with existing register; not independent re-execution or economic validation."
+    }
   },
   "historical_consolidations": [
     {
@@ -3566,9 +3600,47 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "ccf66ed4d48a743ff62e0dd49f63e2c021f1fafa",
-    "exhibits": 31,
-    "note": "29 previous standalone exhibits plus two verified M36 group-base/recovery comparison and FY2028 EPS bridge datasets; report figures use workbook data. No images or workbook stored in repository."
+    "snapshot_commit": "50d344b8be671471018e409754ec79ac2cd6a158",
+    "exhibits": 35,
+    "note": "31 existing exhibits preserved; four additional standalone datasets derived from registered M21, M24–M25, M29 and M33. No new forecasts, models or rating adopted.",
+    "previous_snapshot": {
+      "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
+      "snapshot_commit": "ccf66ed4d48a743ff62e0dd49f63e2c021f1fafa",
+      "exhibits": 31,
+      "note": "29 previous standalone exhibits plus two verified M36 group-base/recovery comparison and FY2028 EPS bridge datasets; report figures use workbook data. No images or workbook stored in repository."
+    },
+    "additions": [
+      {
+        "path": "ODFL/dcf-recalibration-bridge.json",
+        "modules": [
+          "24",
+          "25"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/dcf-recalibration-bridge.json"
+      },
+      {
+        "path": "ODFL/pricing-power-valuation-sensitivity.json",
+        "modules": [
+          "29",
+          "33"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/pricing-power-valuation-sensitivity.json"
+      },
+      {
+        "path": "ODFL/required-versus-historical-market-share-growth.json",
+        "modules": [
+          "25"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/required-versus-historical-market-share-growth.json"
+      },
+      {
+        "path": "ODFL/industry-growth-and-mode-substitution.json",
+        "modules": [
+          "21"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/industry-growth-and-mode-substitution.json"
+      }
+    ]
   },
   "report_synthesis": {
     "artifact": "ODFL_Equity_Research_Report_Provisional.docx",
