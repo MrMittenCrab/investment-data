@@ -1,0 +1,64 @@
+{
+  "ticker": "3382.T",
+  "title": "Matching J. Ito requires an overseas convenience multiple outside the case analyst range",
+  "as_of": "2024-11-18",
+  "definition": "Reverse-solved overseas multiple at domestic 6x, 7x, 8x; 8x is a stress rather than analyst-range value. Fixed other segments.",
+  "data": {
+    "bids": [
+      {
+        "bidder": "ACT",
+        "required_overseas_multiple_by_domestic": [
+          {
+            "domestic_multiple": 6,
+            "overseas_multiple": 11.671483053435116
+          },
+          {
+            "domestic_multiple": 7,
+            "overseas_multiple": 11.129498320610688
+          },
+          {
+            "domestic_multiple": 8,
+            "overseas_multiple": 10.58751358778626
+          }
+        ]
+      },
+      {
+        "bidder": "J. Ito",
+        "required_overseas_multiple_by_domestic": [
+          {
+            "domestic_multiple": 6,
+            "overseas_multiple": 14.041470229007635
+          },
+          {
+            "domestic_multiple": 7,
+            "overseas_multiple": 13.499485496183206
+          },
+          {
+            "domestic_multiple": 8,
+            "overseas_multiple": 12.95750076335878
+          }
+        ]
+      }
+    ],
+    "analyst_overseas_range": [
+      6.6,
+      10.2
+    ],
+    "full_sotp_grid_max_jpy_per_share": 3164.2094755432695
+  },
+  "finding": "At domestic 7x, ACT requires overseas 11.13x and Ito 13.50x, exceeding the analyst high of 10.2x. Ito exceeds even the case's full SOTP grid maximum of ¥3,164.",
+  "sources": [
+    {
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+      "locator": "Table B p.10; acquisition premium range p.10 and Exhibit 8 p.20; transaction and analyst multiple ranges p.11 and Exhibits 9–10 pp.21–22; DCF Exhibit 11 p.23",
+      "role": "Reported historical deal and analyst benchmarks, source financials and sensitivity grid"
+    },
+    {
+      "title": "Course workbook FINA5220_Assignment_5_Q3.xlsx",
+      "locator": "Ex 8 Price Premia, Ex 9 Multiples, Ex 10 SoTP Valuation, Ex 11 DCF Valuation",
+      "role": "Cross-check base-case values; original group workbook unchanged"
+    }
+  ],
+  "limitations": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation.",
+  "model_module": "04"
+}
