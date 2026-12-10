@@ -48,11 +48,63 @@
   "finding": "ODFL's combined labor/purchased transport is 49.95% versus XPO 54.70% and Saia 56.10%; residual costs also differ.",
   "sources": [
     {
-      "title": "13_ODFL_Comparative_Unit_Economics.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read",
-      "module": "13"
+      "title": "ODFL 2025 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "13"
+      ]
     },
-    "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json"
+    {
+      "title": "XPO 2025 results, annual North American LTL financial and data tables",
+      "url": "https://investors.xpo.com/news-releases/news-release-details/xpo-reports-fourth-quarter-2025-results",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "13"
+      ]
+    },
+    {
+      "title": "Saia 2025 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526067030/saia-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "13"
+      ]
+    },
+    {
+      "title": "FedEx FY2025 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/fdx-20250531.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "13"
+      ]
+    }
   ],
-  "limitations": "Consolidated/segment and fiscal-year scope vary; residual category not a matched cost measure; mix and haul differences not controlled."
+  "limitations": "Consolidated/segment and fiscal-year scope vary; residual category not a matched cost measure; mix and haul differences not controlled.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "13"
+    ],
+    "source_use": "FY2025 issuer financials and segment operating results; expense ratios and residuals calculated by author.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "title": "13_ODFL_Comparative_Unit_Economics.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read",
+        "module": "13"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/main/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

@@ -21,8 +21,25 @@
   "sources": [
     {
       "title": "ODFL Q3 2026 10-Q, statements of cash flows",
-      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "32"
+      ]
     }
   ],
-  "limitations": "Timing and working capital affect CFO. Lower capex may not persist and is not independently established maintenance capex. Asset sale proceeds excluded."
+  "limitations": "Timing and working capital affect CFO. Lower capex may not persist and is not independently established maintenance capex. Asset sale proceeds excluded.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "32"
+    ],
+    "source_use": "ODFL 9M cash-flow statements; subtraction calculated by author.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

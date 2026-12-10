@@ -48,20 +48,52 @@
   "sources": [
     {
       "title": "Q2 2026 10-Q, cash flow and MD&A",
-      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm"
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "32"
+      ]
     },
     {
       "title": "Q3 2026 10-Q, cash flow and MD&A",
-      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "32"
+      ]
     },
     {
       "title": "Q2 financial results",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "32"
+      ]
     },
     {
       "title": "Q3 financial results",
-      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm"
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "32"
+      ]
     }
   ],
-  "limitations": "Q2 disposal values rounded as reported; Q3 derived from 9M less 6M cash-flow disposal amounts. Adjusted EPS calculated from net income rather than rounded EPS; not a full normalized earnings or fuel-neutral series."
+  "limitations": "Q2 disposal values rounded as reported; Q3 derived from 9M less 6M cash-flow disposal amounts. Adjusted EPS calculated from net income rather than rounded EPS; not a full normalized earnings or fuel-neutral series.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "32"
+    ],
+    "source_use": "Issuer cash-flow disposal data, EPS, tax and financial results; adjustments calculated by author.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

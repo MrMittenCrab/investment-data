@@ -43,9 +43,45 @@
   ],
   "finding": "The average tractor age fell while the fleet contracted; less recent investment is not proof of deteriorating equipment, but reduced installed capacity matters during recovery.",
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
-    "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm",
-    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm"
+    {
+      "title": "ODFL 2022 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "2024 Form 10-K, same sections",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "ODFL FY2025 10-K, properties and balance sheet",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    }
   ],
-  "limitations": "Year-end fleet counts are not period-average deployed equipment. Annual throughput varies by distance, freight mix, network balance and utilization."
+  "limitations": "Year-end fleet counts are not period-average deployed equipment. Annual throughput varies by distance, freight mix, network balance and utilization.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "34"
+    ],
+    "source_use": "Issuer Form 10-K fleet and properties disclosures; throughput ratio calculated by author.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

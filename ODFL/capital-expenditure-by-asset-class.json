@@ -39,8 +39,36 @@
   ],
   "finding": "Reduced investment reflects available capacity, but the guidance revision demonstrates continuing reinvestment requirements.",
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
-    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+    {
+      "title": "ODFL FY2025 10-K, properties and balance sheet",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    }
   ],
-  "limitations": "Asset categories do not separately identify maintenance or expansion. Guidance is not guaranteed."
+  "limitations": "Asset categories do not separately identify maintenance or expansion. Guidance is not guaranteed.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "reported_guidance",
+    "model_modules": [
+      "34"
+    ],
+    "source_use": "Historical asset-class capex from 10-K; 2026 management guidance from 10-Q, not actuals.",
+    "citation_label": "Source: issuer disclosures (historical actuals and guidance separately labelled).",
+    "internal_lineage": [],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

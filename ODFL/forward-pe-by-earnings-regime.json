@@ -40,17 +40,54 @@
   "finding": "The median subsequent multiple change was +26.84% during contraction, +8.57% during early recovery, and −4.35% when growth was established.",
   "sources": [
     {
-      "title": "Original valuation workbook, History sheet; point-in-time archive unverified",
-      "url": "ODFL_Part_C_Valuation.xlsx#History"
-    },
-    {
-      "title": "ODFL model register; historical P/E, known EPS growth and definitions",
-      "url": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json"
-    },
-    {
       "title": "Original forward P/E data provider cited in workbook",
-      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL"
+      "url": "https://www.gurufocus.com/term/forward-pe-ratio/ODFL",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "07"
+      ]
+    },
+    {
+      "title": "FinanceCharts quarterly diluted EPS YoY",
+      "url": "https://www.financecharts.com/stocks/ODFL/income-statement/eps-diluted-last-quarters",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "07"
+      ]
+    },
+    {
+      "title": "TickerStat historical reported quarterly diluted EPS growth",
+      "url": "https://tickerstat.com/ODFL/eps",
+      "source_type": "external_secondary_or_unclassified",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "07"
+      ]
     }
   ],
-  "limitations": "38 overlapping windows; not independent observations or calibrated probabilities. Estimate vintages, reporting lags and FY/NTM basis require verification. The first entry lacks prior growth information."
+  "limitations": "38 overlapping windows; not independent observations or calibrated probabilities. Estimate vintages, reporting lags and FY/NTM basis require verification. The first entry lacks prior growth information.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "30",
+      "07"
+    ],
+    "source_use": "Historical provider forward P/E and EPS observations; regime classification and descriptive returns are author calculations. Point-in-time vintages not authenticated.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "ODFL_Part_C_Valuation.xlsx#History",
+        "role": "internal reproducibility"
+      },
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/e7dced7edce2b1e52bae7bdee78a35d3ab36c4cc/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

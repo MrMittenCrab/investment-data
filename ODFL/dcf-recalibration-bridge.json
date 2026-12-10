@@ -31,11 +31,121 @@
   ],
   "finding": "Recalibrating share growth, then industry growth, then capital intensity reduces the 12-month DCF from $179.87 to $136.47. Attribution is sequential and order-dependent.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
     {
-      "title": "25_ODFL_Consolidated_Valuation.html",
-      "location": "ChatGPT Library / Rulesmith; original HTML source read"
+      "title": "ODFL March 2026 investor presentation, slide 15",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "January 16, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-004329/tm2520565d6_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2019 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-20-006626/odfl-10k_20191231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2022 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-23-003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2021 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001564590-22-006303/odfl-10k_20211231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2024 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000950170-25-026661/odfl-20241231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "2025 10-K",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    },
+    {
+      "title": "FRED DGS10",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "source_type": "official_data_distributor",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "02"
+      ]
     }
   ],
-  "limitations": "Stage labels verified against original M25 HTML definitions of old, step1, step2 and current. Recorded outputs not newly re-executed; interactions make attribution order-dependent."
+  "limitations": "Stage labels verified against original M25 HTML definitions of old, step1, step2 and current. Recorded outputs not newly re-executed; interactions make attribution order-dependent.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "24",
+      "25",
+      "20",
+      "23",
+      "02"
+    ],
+    "source_use": "Regional share and growth benchmark sources, capital-intensity filings and discount-rate inputs; step effects are calculated, sequential and order-dependent.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/8b8409d87b3f5ee6d828a1b32cd096c6af112ac8/ODFL.json",
+        "role": "internal reproducibility"
+      },
+      {
+        "title": "25_ODFL_Consolidated_Valuation.html",
+        "location": "ChatGPT Library / Rulesmith; original HTML source read"
+      }
+    ],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

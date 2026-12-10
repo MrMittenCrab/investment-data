@@ -69,36 +69,88 @@
   "sources": [
     {
       "title": "Q4 2025 release, 4 Feb 2026",
-      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-036791/odfl-ex99_1.htm"
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0001193125-26-036791/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "Q1 2026 release, 29 Apr 2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000009/odfl-ex99_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000009/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "Q2 2026 release, 29 Jul 2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "Q3 2026 release, 28 Oct 2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000087892726000031/odfl-ex99_1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "Yahoo Finance Earnings History (retrospective consensus proxy)",
-      "url": "https://finance.yahoo.com/quote/ODFL/analysis/"
+      "url": "https://finance.yahoo.com/quote/ODFL/analysis/",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "Historical ODFL closes",
-      "url": "https://chartexchange.com/symbol/nasdaq-odfl/historical/"
+      "url": "https://chartexchange.com/symbol/nasdaq-odfl/historical/",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "October ODFL closes",
-      "url": "https://stockanalysis.com/stocks/odfl/history/"
+      "url": "https://stockanalysis.com/stocks/odfl/history/",
+      "source_type": "third_party_data_provider",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     },
     {
       "title": "FRED SP500 daily closes",
-      "url": "https://fred.stlouisfed.org/data/SP500"
+      "url": "https://fred.stlouisfed.org/data/SP500",
+      "source_type": "official_data_distributor",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "31"
+      ]
     }
   ],
-  "limitations": "Four observations are insufficient for inference. Consensus estimates are retrospectively displayed, not authenticated point-in-time data; GAAP vs adjusted definition may differ. Q2 EPS included disposal gains. Same-day returns reflect other news and are not causal abnormal returns."
+  "limitations": "Four observations are insufficient for inference. Consensus estimates are retrospectively displayed, not authenticated point-in-time data; GAAP vs adjusted definition may differ. Q2 EPS included disposal gains. Same-day returns reflect other news and are not causal abnormal returns.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "historical_calculation",
+    "model_modules": [
+      "31"
+    ],
+    "source_use": "Issuer EPS releases; retrospective consensus and close providers; surprise/return calculations by author.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }

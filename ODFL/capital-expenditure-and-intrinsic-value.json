@@ -37,9 +37,97 @@
   ],
   "finding": "Lower modeled near-term investment adds $4.66 per share to the 12-month DCF, still below the reference price.",
   "sources": [
-    "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
-    "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
-    "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+    {
+      "title": "ODFL FY2025 10-K, properties and balance sheet",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000119312526067161/odfl-20251231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "ODFL Q3 2026 10-Q",
+      "url": "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "existing exhibit source",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "2022 Form 10-K, Tractors, Trailers and Maintenance; Properties",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017023003783/odfl-20221231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "2024 Form 10-K, same sections",
+      "url": "https://www.sec.gov/Archives/edgar/data/878927/000095017025026661/odfl-20241231.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "Q3 2026 earnings-call transcript",
+      "url": "https://www.benzinga.com/news/26/10/62661061/old-dominion-freight-line-q3-2026-earnings-call-transcript",
+      "source_type": "third_party_transcript_or_report",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "34"
+      ]
+    },
+    {
+      "title": "ODFL March 2026 investor presentation, slide 15",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f942c5ff594daf291dc0ea8384343b5f/odfl/db/426/4217/pdf/4Q2025_March.pdf#page=15",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "FedEx Freight May 13, 2026 information statement",
+      "url": "https://ir.fedexfreight.com/financial-information/sec-filings/content/0001104659-26-060223/tm2520565d14_ex99-1.htm",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "25"
+      ]
+    },
+    {
+      "title": "2025 annual report, shareholder letter p. 3",
+      "url": "https://ir.odfl.com/sec-filings/annual-reports/content/0000878927-26-000007/0000878927-26-000007.pdf",
+      "source_type": "primary_issuer_government_or_original_survey",
+      "role": "underlying evidence or model input",
+      "original_modules": [
+        "20"
+      ]
+    }
   ],
-  "limitations": "Replacement costs, economic life, maintenance split, productivity and deferral unverified; not adopted forecast."
+  "limitations": "Replacement costs, economic life, maintenance split, productivity and deferral unverified; not adopted forecast.",
+  "source_attribution": {
+    "status": "original_references_reconciled_not_live_reverified",
+    "analysis_type": "scenario",
+    "model_modules": [
+      "34",
+      "25",
+      "20"
+    ],
+    "source_use": "Historical fleet, capex and network inputs; modeled gross capex and DCF sensitivity are author analysis.",
+    "citation_label": "Sources: listed external data/disclosures; Author analysis for derived observations and scenarios.",
+    "internal_lineage": [
+      {
+        "reference": "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+        "role": "internal reproducibility"
+      }
+    ],
+    "archived_input_reference": "ODFL research.zip / HistoricalData_1796134289470.csv is the original supplied price archive where applicable; its originating vendor is not established.",
+    "limitation": "External documents support inputs or historical evidence, not author-generated forecasts. URLs/vintages were recovered from original workpapers, not all independently reopened in this audit."
+  }
 }
