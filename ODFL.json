@@ -105,9 +105,9 @@
     "relative": "P/E=FY28 NOPAT / weighted average diluted shares * dated forward multiple; M26 relative EV/EBITDA = mean(peer FY27 EV/EBITDA / peer historical EBIT/EBITDA * ODFL FY28 forecast EBIT/EBITDA), multiplied by peer-multiple retention factor; equity target=(EV+target cash)/target shares. Growth, risk and incremental return differences not independently established. Stable-growth cash-conversion formula is separate diagnostic, not additive."
   },
   "missing": {
-    "modules": "All numbered identities 01–16 recorded; 01–07 workbook schedules and source references recovered; 08–16 original model bytes and exact calculation dependencies remain unavailable. 04 two revision filenames registered. No claim of complete historical artifact recovery.",
+    "modules": "All M01–M16 original HTML source texts, both M04 revisions and embedded scripts recovered from ChatGPT Library; original raw-byte materialization not authorized. Source-extracted mechanisms and outputs retained in historical_source_recovery. Original workbook raw formulas and exact-byte hashes for early HTML remain unavailable; only M10 regression independently recalculated in this recovery.",
     "workbook": "ODFL_Part_C_Valuation.xlsx extracted numerical schedules recovered, raw formulas unavailable",
-    "artifact_access": "HTML snapshots 17–25 identified by filename and hash; executable artifacts are delivered separately and not stored in GitHub; access must be re-established before calculation changes."
+    "artifact_access": "M01–M16 and M25 HTML source text read from Library; original numbered artifacts M01–M34 located. Raw-byte recovery and browser re-execution not completed. Existing snapshot hashes and original historical findings preserved."
   },
   "modules": [
     {
@@ -132,11 +132,27 @@
         {
           "id": "01:original",
           "name": "01_Market_Data_and_Consensus.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "01_Market_Data_and_Consensus.html",
+            "file_id": "file_00000000804881f4ad63d4451d316ec8",
+            "library_path": "/Rulesmith/01_Market_Data_and_Consensus.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 22
+          }
+        ],
+        "mechanism": "Shared dated input register with 2026 stub, FY2027–31 forecast, 12m target; distinguishes cash, debt, consensus proxies and missing observations.",
+        "finding": "August earnings/revenue and November 6 target/rating proxies were not cutoff-date consensus. No verified EBITDA estimate in original M01.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "02",
@@ -160,11 +176,27 @@
         {
           "id": "02:original",
           "name": "02_WACC_Calculation.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Original workbook Sources worksheet; prior discussion"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "02_WACC_Calculation.html",
+            "file_id": "file_000000009cf881f48639821e03dbead7",
+            "library_path": "/Rulesmith/02_WACC_Calculation.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 18
+          }
+        ],
+        "mechanism": "Five-year monthly price-return regression; CAPM weighted by cutoff common equity and interest-bearing debt, excluding operating leases; alternative sector beta.",
+        "finding": "Selected WACC 9.91%, sector 8.77%, equity cost 9.92%, debt weight 0.055%.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "03",
@@ -186,11 +218,27 @@
         {
           "id": "03:original",
           "name": "03_EIC_Analysis.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Original workbook Sources worksheet; prior discussion"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "03_EIC_Analysis.html",
+            "file_id": "file_000000008b5c8210aa9d88cc55644fdb",
+            "library_path": "/Rulesmith/03_EIC_Analysis.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 17
+          }
+        ],
+        "mechanism": "Economy, industry and company links; lag tests between manufacturing and freight; shipment growth and spare capacity as operating mechanisms.",
+        "finding": "Improving industrial activity is not a validated lagged shipment forecast. Fuel-inclusive revenue is not shipment recovery.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "04",
@@ -214,25 +262,55 @@
         {
           "id": "04:original",
           "name": "04_Relative_Valuation.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         },
         {
           "id": "04:r1",
           "name": "04_Relative_Valuation_Second_Level.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Prior Part C conversation",
           "method": "Second-level valuation revision; recorded title only"
         },
         {
           "id": "04:r2",
           "name": "04_Relative_Valuation_Second_Level_Updated.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Prior Part C conversation",
           "method": "Updated second-level valuation revision; recorded title only"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "04_Relative_Valuation.html",
+            "file_id": "file_00000000eda082109751437c6fe2337a",
+            "library_path": "/Rulesmith/04_Relative_Valuation.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 25
+          },
+          {
+            "filename": "04_Relative_Valuation_Second_Level.html",
+            "file_id": "file_0000000014c08210a30506426499f4f2",
+            "library_path": "/Rulesmith/04_Relative_Valuation_Second_Level.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 28
+          },
+          {
+            "filename": "04_Relative_Valuation_Second_Level_Updated.html",
+            "file_id": "file_00000000764c8212b39e946bb5cfb711",
+            "library_path": "/Rulesmith/04_Relative_Valuation_Second_Level_Updated.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 28
+          }
+        ],
+        "mechanism": "Consistent consolidated EV and earnings for ODFL/XPO/Saia, excludes ArcBest from primary mean; revisions investigate market-implied expectations and variant perception.",
+        "finding": "Dated FY2028 consensus approximately matches supportive forecast; earlier positive-surprise hypothesis withdrawn in updated second-level artifact. 28 Oct EPS beat 2.5% coincided with −7.3% price reaction; not controlled causality.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "05",
@@ -257,11 +335,27 @@
         {
           "id": "05:original",
           "name": "05_DCF_Valuation.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Original workbook Sources worksheet; prior discussion"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "05_DCF_Valuation.html",
+            "file_id": "file_000000002ac48210bb39aeb6f576dbee",
+            "library_path": "/Rulesmith/05_DCF_Valuation.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 21
+          }
+        ],
+        "mechanism": "Common WACC across neutral and advocacy operating scenarios; ex-fuel yield, shipment growth, incremental margins, capital and working capital; proposed 15% price hurdle.",
+        "finding": "Ordinary cyclical recovery alone insufficient for intrinsic BUY; original neutral path preserved.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "06",
@@ -284,11 +378,27 @@
         {
           "id": "06:original",
           "name": "06_Investment_Risk_and_Sensitivity.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Original workbook Sources worksheet; prior discussion"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "06_Investment_Risk_and_Sensitivity.html",
+            "file_id": "file_0000000098e08212a1437cf01297963c",
+            "library_path": "/Rulesmith/06_Investment_Risk_and_Sensitivity.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 23
+          }
+        ],
+        "mechanism": "Compare consensus and modeled EPS on dated basis; preserve bear/neutral/supportive and test stretch; conditional payoff/probability thresholds.",
+        "finding": "FY2028 supportive EPS not materially above 20 Nov proxy; published estimate range and illustrative scenario weights not probability distributions.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "07",
@@ -312,11 +422,27 @@
         {
           "id": "07:original",
           "name": "07_Target_Price_and_Conclusion.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Original workbook Sources worksheet; prior discussion"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "07_Target_Price_and_Conclusion.html",
+            "file_id": "file_00000000fbc482129c45cca7c4b7aab6",
+            "library_path": "/Rulesmith/07_Target_Price_and_Conclusion.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 21
+          }
+        ],
+        "mechanism": "Quarterly historical forward P/E 2016Q1–2026Q2; classify using lagged reported EPS growth; post-RXO peer comparison from 2023.",
+        "finding": "Three early-recovery observations had subsequent four-quarter P/E changes +4.72x, −1.44x, −3.91x; no reliable re-rating signal.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "08",
@@ -328,11 +454,11 @@
         {
           "id": "08:original",
           "name": "08_Long_Duration_Thesis.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "prior_recovery_status": {
         "status": "unrecovered",
         "validation": "unverified",
@@ -343,7 +469,40 @@
         "07"
       ],
       "method": "Long-duration competitive advantage analysis",
-      "artifact": "08_Long_Duration_Thesis.html"
+      "artifact": "08_Long_Duration_Thesis.html",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "08_Long_Duration_Thesis.html",
+            "file_id": "file_0000000036d08212a3c97582d14485da",
+            "library_path": "/Rulesmith/08_Long_Duration_Thesis.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 23
+          }
+        ],
+        "mechanism": "2031 market = 51,807m × 1.045^6; company LTL fraction 0.9906; linear share progression, constant 2031 margin; reinvestment = current NOPAT × current NOPAT growth / iROIC. Year-end cash flows discounted from 2026-11-30; terminal g 3%, iROIC 20%.",
+        "inputs": {
+          "market_2025_m": 51807,
+          "market_growth_to_2031_pct": 4.5,
+          "ltl_fraction": 0.9906,
+          "extension_years": 15,
+          "share_end_pct": 20,
+          "industry_growth_pct": 5,
+          "incremental_roic_pct": 25,
+          "wacc_pct": 9.912344631253651,
+          "industry_wacc_pct": 8.76556314651451
+        },
+        "outputs": {
+          "supportive_original_spot": 98.98,
+          "favorable_extended_spot": 137.43,
+          "favorable_industry_wacc_spot": 174.05,
+          "required_share_2051_approx_pct": 37
+        },
+        "finding": "Historical working HOLD, not adopted current rating; long-duration scenario is spot intrinsic value, not 12m price.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "09",
@@ -355,11 +514,11 @@
         {
           "id": "09:original",
           "name": "09_ODFL_Model_Validation_and_Decision.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "prior_recovery_status": {
         "status": "unrecovered",
         "validation": "unverified",
@@ -375,7 +534,88 @@
           206.49
         ]
       },
-      "artifact": "09_ODFL_Model_Validation_and_Decision.html"
+      "artifact": "09_ODFL_Model_Validation_and_Decision.html",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "09_ODFL_Model_Validation_and_Decision.html",
+            "file_id": "file_00000000c07881f58e0eba7eb5215bcd",
+            "library_path": "/Rulesmith/09_ODFL_Model_Validation_and_Decision.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 25
+          }
+        ],
+        "mechanism": "Replace NOPAT_t × growth convention with delta NOPAT / iROIC; terminal reinvestment = final NOPAT × g / terminal iROIC. Roll EV forward one year less future value of interim FCFF, constant cash/shares. Explicit cash flow midpoint sensitivity, terminal TV remains year-end.",
+        "outputs": {
+          "scenario_table": [
+            {
+              "scenario": "Neutral extension",
+              "end_year": 2046,
+              "market_CAGR_pct": 4,
+              "end_share_pct": 15,
+              "incremental_ROIC_pct": 20,
+              "M08_spot_DCF_usd": 99.79,
+              "M09_spot_DCF_usd": 100.96,
+              "M09_12m_DCF_usd": 110.32,
+              "industry_WACC_spot_DCF_usd": 124.75,
+              "industry_WACC_12m_DCF_usd": 135.07,
+              "peak_capex_sales_pct": 12.37
+            },
+            {
+              "scenario": "Favorable",
+              "end_year": 2046,
+              "market_CAGR_pct": 5,
+              "end_share_pct": 20,
+              "incremental_ROIC_pct": 25,
+              "M08_spot_DCF_usd": 137.43,
+              "M09_spot_DCF_usd": 139.8,
+              "M09_12m_DCF_usd": 153.02,
+              "industry_WACC_spot_DCF_usd": 176.86,
+              "industry_WACC_12m_DCF_usd": 191.75,
+              "peak_capex_sales_pct": 13.58
+            },
+            {
+              "scenario": "Stretch",
+              "end_year": 2051,
+              "market_CAGR_pct": 5.5,
+              "end_share_pct": 25,
+              "incremental_ROIC_pct": 30,
+              "M08_spot_DCF_usd": 168.3,
+              "M09_spot_DCF_usd": 171.6,
+              "M09_12m_DCF_usd": 187.97,
+              "industry_WACC_spot_DCF_usd": 222.94,
+              "industry_WACC_12m_DCF_usd": 241.87,
+              "peak_capex_sales_pct": 13.24
+            },
+            {
+              "scenario": "Extreme",
+              "end_year": 2051,
+              "market_CAGR_pct": 6,
+              "end_share_pct": 30,
+              "incremental_ROIC_pct": 30,
+              "M08_spot_DCF_usd": 196.63,
+              "M09_spot_DCF_usd": 201.74,
+              "M09_12m_DCF_usd": 221.09,
+              "industry_WACC_spot_DCF_usd": 266.9,
+              "industry_WACC_12m_DCF_usd": 289.68,
+              "peak_capex_sales_pct": 14.78
+            }
+          ],
+          "selected_beta": 1.1305,
+          "beta_standard_error": 0.2258,
+          "beta_95pct_interval": [
+            0.6785,
+            1.5826
+          ],
+          "favorable_industry_wacc_4pct_terminal_g_12m_year_end": 206.49,
+          "favorable_industry_wacc_4pct_terminal_g_12m_midpoint": 204.51,
+          "required_supportive_probability_pct": 95.65
+        },
+        "finding": "Favorable target $153.02 selected WACC; $206.49 is lower-WACC/4% terminal growth conditional case, not a forecast range.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "10",
@@ -387,11 +627,11 @@
         {
           "id": "10:original",
           "name": "10_ODFL_LTL_Bottom_Up_Beta.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "prior_recovery_status": {
         "status": "unrecovered",
         "validation": "unverified",
@@ -405,7 +645,54 @@
       "outputs": {
         "retained_wacc_pct": 9.91
       },
-      "artifact": "10_ODFL_LTL_Bottom_Up_Beta.html"
+      "artifact": "10_ODFL_LTL_Bottom_Up_Beta.html",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "10_ODFL_LTL_Bottom_Up_Beta.html",
+            "file_id": "file_0000000078688212a6ec326e13c8f61f",
+            "library_path": "/Rulesmith/10_ODFL_LTL_Bottom_Up_Beta.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 29
+          }
+        ],
+        "mechanism": "OLS on original embedded rounded monthly SPY proxy and ODFL/XPO/Saia/ArcBest returns; gross-debt beta unlever and re-lever to ODFL; equal-weight primary XPO/Saia; debt beta zero; optional cash correction.",
+        "outputs": {
+          "recomputed_windows": [
+            {
+              "window_months": 35,
+              "ODFL_raw_beta": 1.076959727167862,
+              "XPO_raw_beta": 1.4713125031345602,
+              "SAIA_raw_beta": 2.7803049300366114,
+              "primary_peer_relevered_beta": 2.042131689870281,
+              "primary_peer_WACC_pct": 13.930221860674433
+            },
+            {
+              "window_months": 24,
+              "ODFL_raw_beta": 0.8359224696490568,
+              "XPO_raw_beta": 1.194633024479777,
+              "SAIA_raw_beta": 2.3662236571504383,
+              "primary_peer_relevered_beta": 1.7120484483739615,
+              "primary_peer_WACC_pct": 12.4753575827394
+            },
+            {
+              "window_months": 12,
+              "ODFL_raw_beta": 0.5983890667811045,
+              "XPO_raw_beta": 0.6305841519257158,
+              "SAIA_raw_beta": 2.162814605920274,
+              "primary_peer_relevered_beta": 1.3569225132521185,
+              "primary_peer_WACC_pct": 10.910115933890635
+            }
+          ],
+          "required_beta_at_4pct_g": 0.881,
+          "selected_beta": 1.1305456677680292,
+          "retained_wacc_pct": 9.912344631253651
+        },
+        "finding": "Narrow-peer WACC 13.93% does not support lowering selected WACC. OLS and peer leverage calculation independently recalculated from archived rounded series; no current market verification.",
+        "validation_scope": "Source reviewed; embedded rounded-return OLS and leverage calculations independently reproduced (35/24/12 months). Not full browser/runtime or economic validation."
+      }
     },
     {
       "id": "11",
@@ -417,11 +704,11 @@
         {
           "id": "11:original",
           "name": "11_ODFL_Industry_Consolidation.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "prior_recovery_status": {
         "status": "unrecovered",
         "validation": "unverified",
@@ -434,7 +721,102 @@
       "outputs": {
         "finding": "Plausible BUY-supportive mechanism; financial magnitude insufficiently substantiated."
       },
-      "artifact": "11_ODFL_Industry_Consolidation.html"
+      "artifact": "11_ODFL_Industry_Consolidation.html",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "11_ODFL_Industry_Consolidation.html",
+            "file_id": "file_00000000db888212b0a500ab820a0463",
+            "library_path": "/Rulesmith/11_ODFL_Industry_Consolidation.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 8
+          }
+        ],
+        "mechanism": "Incremental share = disruption pool × additional contestability × ODFL capture × lasting retention. Baseline incorporates historical consolidation; incremental only. Supportive 2031 path, linear share/margin to 2046, M09 delta NOPAT, midpoint timing.",
+        "outputs": {
+          "concentration": [
+            {
+              "year": 2020,
+              "market_usd_m": 42105,
+              "top10_usd_m": 32192,
+              "ODFL_LTL_usd_m": 3961,
+              "CR10_pct": 76.46,
+              "ODFL_share_pct": 9.41
+            },
+            {
+              "year": 2021,
+              "market_usd_m": 50702,
+              "top10_usd_m": 38713,
+              "ODFL_LTL_usd_m": 5177,
+              "CR10_pct": 76.35,
+              "ODFL_share_pct": 10.21
+            },
+            {
+              "year": 2022,
+              "market_usd_m": 57678,
+              "top10_usd_m": 43963,
+              "ODFL_LTL_usd_m": 6177,
+              "CR10_pct": 76.22,
+              "ODFL_share_pct": 10.71
+            },
+            {
+              "year": 2023,
+              "market_usd_m": 52349,
+              "top10_usd_m": 39164,
+              "ODFL_LTL_usd_m": 5805,
+              "CR10_pct": 74.81,
+              "ODFL_share_pct": 11.09
+            },
+            {
+              "year": 2024,
+              "market_usd_m": 52803,
+              "top10_usd_m": 40140,
+              "ODFL_LTL_usd_m": 5761,
+              "CR10_pct": 76.02,
+              "ODFL_share_pct": 10.91
+            },
+            {
+              "year": 2025,
+              "market_usd_m": 51807,
+              "top10_usd_m": 39185,
+              "ODFL_LTL_usd_m": 5446,
+              "CR10_pct": 75.64,
+              "ODFL_share_pct": 10.51
+            }
+          ],
+          "gross_pool_m": 7369,
+          "gross_pool_share_pct": 14.22,
+          "required_capture_50pct_contestable_80pct_retention_pct": 70,
+          "required_capture_75pct_contestable_90pct_retention_pct": 42,
+          "scenario_targets": [
+            {
+              "share_pct": 16,
+              "target": 122.72
+            },
+            {
+              "share_pct": 16.85,
+              "target": 138.54
+            },
+            {
+              "share_pct": 18.69,
+              "target": 169.26
+            },
+            {
+              "share_pct": 20,
+              "target": 176.18
+            },
+            {
+              "share_pct": 25,
+              "target": 202.59
+            }
+          ],
+          "required_margin_20pct_share_approx_pct": 40.3
+        },
+        "finding": "No sustained increase in CR10; 20% share needs capture acceleration. Scenario outputs conditional.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "12",
@@ -446,11 +828,11 @@
         {
           "id": "12:original",
           "name": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "prior_recovery_status": {
         "status": "unrecovered",
         "validation": "unverified",
@@ -460,7 +842,54 @@
         "11"
       ],
       "method": "Terminal infrastructure scarcity and capital-efficiency investigation",
-      "artifact": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html"
+      "artifact": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
+            "file_id": "file_00000000f47081f49cc2131ae6d7a985",
+            "library_path": "/Rulesmith/12_ODFL_Terminal_Scarcity_and_Capital_Efficiency.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 13
+          }
+        ],
+        "mechanism": "Separate terminal replacement-cost evidence from incremental capital savings; avoid double counting operating property. 2028–30 savings optionally deferred to 2031; finite high iROIC followed by ordinary iROIC; terminal reinvestment separately varied.",
+        "outputs": {
+          "yellow_transactions": [
+            {
+              "carrier": "XPO",
+              "terminals": 28,
+              "cash_price_usd_m": 870,
+              "average_usd_m_per_terminal": 31.07
+            },
+            {
+              "carrier": "Saia",
+              "terminals": 17,
+              "cash_price_usd_m": 235.7,
+              "average_usd_m_per_terminal": 13.86
+            },
+            {
+              "carrier": "Estes",
+              "terminals": 24,
+              "cash_price_usd_m": 248.7,
+              "average_usd_m_per_terminal": 10.36
+            }
+          ],
+          "xpo_cash_per_door_usd": 300000,
+          "owned_centers": 240,
+          "total_centers": 260,
+          "owned_doors_pct": 96,
+          "reference_dcf": 169.88,
+          "five_year_75pct_iroic_dcf": 175.55,
+          "fifteen_year_75pct_iroic_dcf": 185.27,
+          "joint_stretch_dcf": 202.99,
+          "permanent_2pp_capex_savings_2028_30_target_uplift": 1.89
+        },
+        "finding": "Finite capital harvesting insufficient; hurdle requires jointly favorable margin and mature incremental return.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "13",
@@ -472,11 +901,11 @@
         {
           "id": "13:original",
           "name": "13_ODFL_Comparative_Unit_Economics.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "prior_recovery_status": {
         "status": "unrecovered",
         "validation": "unverified",
@@ -494,7 +923,99 @@
         "recorded_dcf_35pct_margin_40pct_terminal_iroic": 196.54,
         "recorded_joint_stretch_dcf": 203.08
       },
-      "artifact": "13_ODFL_Comparative_Unit_Economics.html"
+      "artifact": "13_ODFL_Comparative_Unit_Economics.html",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "13_ODFL_Comparative_Unit_Economics.html",
+            "file_id": "file_000000006fb8821085ed78a70f978519",
+            "library_path": "/Rulesmith/13_ODFL_Comparative_Unit_Economics.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 12
+          }
+        ],
+        "mechanism": "Cost/revenue_t = prior ratio × (1+unit cost growth)/(1+unit revenue growth). Vary margin only, not revenue twice; separate terminal iROIC and five-year exceptional iROIC tests.",
+        "outputs": {
+          "peer_cost_composition": [
+            {
+              "carrier": "ODFL",
+              "revenue_usd_m": 5496.4,
+              "EBIT_margin_pct": 24.76,
+              "labor_pct": 47.95,
+              "purchased_transport_pct": 2,
+              "combined_pct": 49.95,
+              "DA_pct": 6.63,
+              "residual_pct": 18.65
+            },
+            {
+              "carrier": "XPO North American LTL",
+              "revenue_usd_m": 4832,
+              "EBIT_margin_pct": 15.5,
+              "labor_pct": 52.15,
+              "purchased_transport_pct": 2.55,
+              "combined_pct": 54.7,
+              "DA_pct": 7.88,
+              "residual_pct": 21.92
+            },
+            {
+              "carrier": "Saia",
+              "revenue_usd_m": 3234.3,
+              "EBIT_margin_pct": 10.89,
+              "labor_pct": 48.85,
+              "purchased_transport_pct": 7.25,
+              "combined_pct": 56.1,
+              "DA_pct": 7.69,
+              "residual_pct": 25.33
+            },
+            {
+              "carrier": "FedEx Freight (FY May)",
+              "revenue_usd_m": 8892,
+              "EBIT_margin_pct": 16.75,
+              "labor_pct": 43.47,
+              "purchased_transport_pct": 9.08,
+              "combined_pct": 52.54,
+              "DA_pct": 4.68,
+              "residual_pct": 26.03
+            }
+          ],
+          "unit_growth_spread": [
+            {
+              "period": "2020–2022",
+              "revenue_per_shipment_growth_pct": 14.22,
+              "cost_per_shipment_growth_pct": 9.08,
+              "spread_pp": 5.14
+            },
+            {
+              "period": "2022–2025",
+              "revenue_per_shipment_growth_pct": 0.99,
+              "cost_per_shipment_growth_pct": 3.16,
+              "spread_pp": -2.17
+            },
+            {
+              "period": "2020–2025",
+              "revenue_per_shipment_growth_pct": 6.09,
+              "cost_per_shipment_growth_pct": 5.49,
+              "spread_pp": 0.6
+            },
+            {
+              "period": "Q3 2025–Q3 2026",
+              "revenue_per_shipment_growth_pct": 15.38,
+              "cost_per_shipment_growth_pct": 11.04,
+              "spread_pp": 4.35
+            }
+          ],
+          "ODFL_FY25_exfuel_yield_per_shipment": 419.74,
+          "ODFL_FY25_consolidated_revenue_per_LTL_shipment_proxy": 496.42,
+          "ODFL_FY25_EBIT_per_LTL_shipment_proxy": 122.93,
+          "required_annual_spread_for_35pct_margin_pp": 0.508,
+          "dcf_35pct_margin_40pct_terminal_iroic": 196.54,
+          "joint_stretch_dcf": 203.08
+        },
+        "finding": "Corrects distinction between ex-fuel yield and consolidated revenue per LTL shipment. Unit mix/fuel and cost scope remain non-comparable.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "14",
@@ -509,11 +1030,11 @@
         {
           "id": "14:original",
           "name": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "recorded_outputs": {
         "moderate_dcf": 159.98,
         "favorable_dcf": 171.27,
@@ -522,7 +1043,73 @@
         "required_share_pct": 23.83
       },
       "recorded_parent": "13",
-      "recorded_output_note": "Earlier conversation records; exact horizon/parameters not recovered."
+      "recorded_output_note": "Earlier conversation records; exact horizon/parameters not recovered.",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
+            "file_id": "file_000000004c8c81f4bf6b20e458803474",
+            "library_path": "/Rulesmith/14_ODFL_Customer_Economics_and_Share_of_Wallet.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 17
+          }
+        ],
+        "mechanism": "National revenue-share odds compound with relative tonnage and relative yield; 2031–46 growth, M13 geometric cost/revenue margin, no independent price uplift. Constant cash/shares, midpoint convention.",
+        "outputs": {
+          "sample_shipments_yield": [
+            {
+              "period": "FY 2024",
+              "ODFL_shipments_day": 47288,
+              "XPO_shipments_day": 51508,
+              "SAIA_shipments_day": 35386,
+              "ODFL_sample_share_pct": 35.24,
+              "ODFL_exfuel_usd_cwt": 27.13,
+              "XPO_exfuel_usd_cwt": 23.94,
+              "SAIA_exfuel_usd_cwt": 21.9
+            },
+            {
+              "period": "FY 2025",
+              "ODFL_shipments_day": 43762,
+              "XPO_shipments_day": 49420,
+              "SAIA_shipments_day": 35292,
+              "ODFL_sample_share_pct": 34.06,
+              "ODFL_exfuel_usd_cwt": 28.42,
+              "XPO_exfuel_usd_cwt": 25.39,
+              "SAIA_exfuel_usd_cwt": 21.58
+            },
+            {
+              "period": "Q3 2025",
+              "ODFL_shipments_day": 44201,
+              "XPO_shipments_day": 50094,
+              "SAIA_shipments_day": 36450,
+              "ODFL_sample_share_pct": 33.81,
+              "ODFL_exfuel_usd_cwt": 28.78,
+              "XPO_exfuel_usd_cwt": null,
+              "SAIA_exfuel_usd_cwt": 21.72
+            },
+            {
+              "period": "Q3 2026",
+              "ODFL_shipments_day": 43332,
+              "XPO_shipments_day": 52988,
+              "SAIA_shipments_day": 36730,
+              "ODFL_sample_share_pct": 32.57,
+              "ODFL_exfuel_usd_cwt": 30.25,
+              "XPO_exfuel_usd_cwt": null,
+              "SAIA_exfuel_usd_cwt": 21.25
+            }
+          ],
+          "moderate_dcf": 159.98,
+          "favorable_dcf": 171.27,
+          "high_penetration_dcf": 181.78,
+          "joint_stretch_dcf": 201.61,
+          "required_share_pct": 23.83,
+          "required_relative_tonnage_growth_pct": 4.927
+        },
+        "finding": "Three-carrier shipment share is not national market share or customer wallet share; no causal retention estimate.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "15",
@@ -543,15 +1130,57 @@
         {
           "id": "15:original",
           "name": "15_ODFL_Competitive_Advantage_Duration.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered",
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
       "recorded_outputs": {
         "twelve_year_fade_dcf_target": 203.42
       },
-      "recorded_output_note": "Prior conversation records; not newly reproduced."
+      "recorded_output_note": "Prior conversation records; not newly reproduced.",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "15_ODFL_Competitive_Advantage_Duration.html",
+            "file_id": "file_0000000082c481f4b3c4b75305bcde14",
+            "library_path": "/Rulesmith/15_ODFL_Competitive_Advantage_Duration.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 24
+          }
+        ],
+        "mechanism": "Active ln(share odds) grows uniformly to endpoint; fade log-odds growth z×(1−f)×drift; industry growth converges to g; active margin geometric, mature margin linear; max(0,delta NOPAT)/iROIC. Midpoint terminal annuity correction multiplies TV by sqrt(1+WACC).",
+        "outputs": {
+          "fade_cases": [
+            {
+              "case": "M14 timing convention",
+              "fade_years": 0,
+              "ultimate_share_pct": 20,
+              "target_usd": 181.78
+            },
+            {
+              "case": "M15 corrected midpoint terminal timing",
+              "fade_years": 0,
+              "ultimate_share_pct": 20,
+              "target_usd": 186.12
+            },
+            {
+              "case": "M15 twelve-year fade advocacy",
+              "fade_years": 12,
+              "ultimate_share_pct": 23.57,
+              "target_usd": 203.42
+            }
+          ],
+          "timing_correction_usd": 4.34,
+          "fade_years": 12,
+          "ultimate_share_pct": 23.57,
+          "advocacy_target": 203.42
+        },
+        "finding": "The 12-year fade is a backsolve; timing correction is not moat evidence. Mature 32.01% margin and 30% iROIC remain favorable.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "16",
@@ -581,11 +1210,46 @@
         {
           "id": "16:original",
           "name": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
-          "availability": "identity_recovered_bytes_unavailable",
+          "availability": "library_source_text_recovered_raw_bytes_not_materialized",
           "evidence": "Recorded prior project conversation and/or later module reference"
         }
       ],
-      "original_html_recovery": "not_recovered"
+      "original_html_recovery": "source_text_recovered_raw_bytes_not_materialized",
+      "historical_source_recovery": {
+        "date": "2026-12-10",
+        "previous_recovery_state": "not_recovered",
+        "artifacts": [
+          {
+            "filename": "16_ODFL_Addressable_Market_and_Mode_Substitution.html",
+            "file_id": "file_00000000a65c81f4b9ca9d0c427f6878",
+            "library_path": "/Rulesmith/16_ODFL_Addressable_Market_and_Mode_Substitution.html",
+            "access": "HTML source text including scripts recovered; no byte-level hash or browser execution",
+            "lines": 27
+          }
+        ],
+        "mechanism": "Core M15 odds path; TL 2025 counterfactual 281,023m grows 4% to 2031 and through 2046, then terminal g. Cumulative additional conversion ramps over 1–15 years, then constant; new LTL revenue = TL spend × conversion × revenue ratio; ODFL share via capture; incremental FCFF = extra NOPAT − max(0,delta extra NOPAT)/iROIC. Midpoint terminal timing and ex-distribution target.",
+        "outputs": {
+          "conversion_thresholds": [
+            {
+              "core_share_2046_pct": 18,
+              "capture_pct": 20,
+              "required_conversion_pct": 7.83
+            },
+            {
+              "core_share_2046_pct": 20,
+              "capture_pct": 20,
+              "required_conversion_pct": 4.62
+            }
+          ],
+          "core18_no_conversion": 174.89,
+          "core18_1pct_conversion_15pct_capture": 177.52,
+          "core20_no_conversion": 186.12,
+          "required_conversion_20pct_capture_core20_pct": 4.62,
+          "required_conversion_20pct_capture_core18_pct": 7.83
+        },
+        "finding": "No empirical permanent mode conversion estimate; excluded from current principal candidate.",
+        "validation_scope": "Source reviewed; historical source outputs transcribed, original engine not independently re-executed; no new model adoption."
+      }
     },
     {
       "id": "17",
@@ -939,7 +1603,38 @@
       },
       "limitation": "2025 region weights are proxy; database scope differs; no statistically calibrated recovery or share law; 52bn base inferred; 12-year fade, 29.4% long-run margin, normalized k, forward multiples and timing proxies remain provisional. No unconditional BUY.",
       "artifact": "25_ODFL_Consolidated_Valuation.html",
-      "sha256": "c8039fcc9fe62fad714fbe44c54ddd53bcbbc47ff543fcf5f32d090ec49f0ec5"
+      "sha256": "c8039fcc9fe62fad714fbe44c54ddd53bcbbc47ff543fcf5f32d090ec49f0ec5",
+      "bridge_source_recovery": {
+        "artifact": "25_ODFL_Consolidated_Valuation.html",
+        "access": "original HTML source read",
+        "stages": [
+          {
+            "stage": 0,
+            "label": "M24 extended DCF",
+            "target_price_usd": 179.874925467362,
+            "change_from_previous_usd": null
+          },
+          {
+            "stage": 1,
+            "label": "Regional share rate; 5% industry growth, peak k",
+            "target_price_usd": 156.8510525362514,
+            "change_from_previous_usd": -23.023872931110617
+          },
+          {
+            "stage": 2,
+            "label": "3.9% industry growth; peak k",
+            "target_price_usd": 142.13440710688621,
+            "change_from_previous_usd": -14.716645429365173
+          },
+          {
+            "stage": 3,
+            "label": "3.9% industry growth; normalized k",
+            "target_price_usd": 136.471237564561,
+            "change_from_previous_usd": -5.663169542325221
+          }
+        ],
+        "qualification": "Source definitions old, step1, step2 and current identify exact sequential assumption changes; outputs retained. Interactions/order dependence; not independently re-executed in this recovery."
+      }
     },
     {
       "id": "26",
@@ -3536,6 +4231,13 @@
       "model_modules_preserved": 36,
       "early_artifacts": "Targeted history retrieval recovered initial company-screening excerpts but no original M08–M16 HTML, exact new mechanisms or stage-level DCF attribution. Preserve existing limitations and historical outputs; no guessed reconstruction.",
       "scope": "Repository inventory and consistency of new datasets with existing register; not independent re-execution or economic validation."
+    },
+    "artifact_recovery": {
+      "date": "2026-12-10",
+      "scope": "M01–M16 plus two M04 revisions and M25 bridge; full source text including embedded scripts read; original HTML files located for M01–M34.",
+      "raw_byte_limitation": "Library materialization failed; retrieved source text may differ in encoding/line endings. No byte identity, hash or browser execution claimed.",
+      "pitch_commit": "2d772fd213e32d12146769984ccf0511467e0464",
+      "model_validation": "M10 matched 35/24/12 monthly OLS/relevered estimates independently recalculated; all other historical values are original-source transcription; no rating or principal forecast change."
     }
   },
   "historical_consolidations": [
@@ -3600,9 +4302,9 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "50d344b8be671471018e409754ec79ac2cd6a158",
-    "exhibits": 35,
-    "note": "31 existing exhibits preserved; four additional standalone datasets derived from registered M21, M24–M25, M29 and M33. No new forecasts, models or rating adopted.",
+    "snapshot_commit": "2d772fd213e32d12146769984ccf0511467e0464",
+    "exhibits": 44,
+    "note": "35 prior datasets retained; nine original-source historical exhibits added and M25 bridge labels corrected; no new forecasts or rating.",
     "previous_snapshot": {
       "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
       "snapshot_commit": "ccf66ed4d48a743ff62e0dd49f63e2c021f1fafa",
@@ -3639,6 +4341,116 @@
           "21"
         ],
         "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/industry-growth-and-mode-substitution.json"
+      }
+    ],
+    "previous_recovery_snapshot": {
+      "snapshot_commit": "50d344b8be671471018e409754ec79ac2cd6a158",
+      "exhibits": 35,
+      "note": "31 existing exhibits preserved; four additional standalone datasets derived from registered M21, M24–M25, M29 and M33. No new forecasts, models or rating adopted.",
+      "additions": [
+        {
+          "path": "ODFL/dcf-recalibration-bridge.json",
+          "modules": [
+            "24",
+            "25"
+          ],
+          "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/dcf-recalibration-bridge.json"
+        },
+        {
+          "path": "ODFL/pricing-power-valuation-sensitivity.json",
+          "modules": [
+            "29",
+            "33"
+          ],
+          "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/pricing-power-valuation-sensitivity.json"
+        },
+        {
+          "path": "ODFL/required-versus-historical-market-share-growth.json",
+          "modules": [
+            "25"
+          ],
+          "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/required-versus-historical-market-share-growth.json"
+        },
+        {
+          "path": "ODFL/industry-growth-and-mode-substitution.json",
+          "modules": [
+            "21"
+          ],
+          "url": "https://github.com/MrMittenCrab/pitch-data/blob/50d344b8be671471018e409754ec79ac2cd6a158/ODFL/industry-growth-and-mode-substitution.json"
+        }
+      ]
+    },
+    "historical_source_additions": [
+      {
+        "path": "ODFL/long-duration-reinvestment-timing.json",
+        "modules": [
+          "08",
+          "09"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/long-duration-reinvestment-timing.json"
+      },
+      {
+        "path": "ODFL/ltl-peer-beta-and-wacc.json",
+        "modules": [
+          "10"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/ltl-peer-beta-and-wacc.json"
+      },
+      {
+        "path": "ODFL/ltl-industry-concentration-and-odfl-share.json",
+        "modules": [
+          "11"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/ltl-industry-concentration-and-odfl-share.json"
+      },
+      {
+        "path": "ODFL/yellow-terminal-acquisition-costs.json",
+        "modules": [
+          "12"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/yellow-terminal-acquisition-costs.json"
+      },
+      {
+        "path": "ODFL/carrier-unit-cost-composition.json",
+        "modules": [
+          "13"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/carrier-unit-cost-composition.json"
+      },
+      {
+        "path": "ODFL/odfl-unit-revenue-cost-growth-spread.json",
+        "modules": [
+          "13"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/odfl-unit-revenue-cost-growth-spread.json"
+      },
+      {
+        "path": "ODFL/shipment-share-and-yield-premium.json",
+        "modules": [
+          "14"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/shipment-share-and-yield-premium.json"
+      },
+      {
+        "path": "ODFL/competitive-fade-and-terminal-share.json",
+        "modules": [
+          "15"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/competitive-fade-and-terminal-share.json"
+      },
+      {
+        "path": "ODFL/mode-conversion-required-for-intrinsic-hurdle.json",
+        "modules": [
+          "16"
+        ],
+        "url": "https://github.com/MrMittenCrab/pitch-data/blob/2d772fd213e32d12146769984ccf0511467e0464/ODFL/mode-conversion-required-for-intrinsic-hurdle.json"
+      }
+    ],
+    "revised_exhibits": [
+      {
+        "path": "ODFL/dcf-recalibration-bridge.json",
+        "module": "25",
+        "reason": "Original source establishes sequential bridge stage labels."
       }
     ]
   },
