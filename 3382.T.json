@@ -1696,8 +1696,8 @@
         }
       },
       "status": "adopted_as_conditional_Q2_decision_threshold",
-      "validation": "Independent algebraic indifference checks for all probability/fallback scenarios, stated 40% scenario, sequential option and timing monotonicity passed. {\"base_indifference\":true,\"scenario_indifference\":true,\"all_fallbacks\":true,\"sequential\":true,\"delay_monotonic\":true}",
-      "artifact": null,
+      "validation": "Independent algebraic indifference checks for all probability/fallback scenarios, stated 40% scenario, sequential option and timing monotonicity passed. {\"base_indifference\":true,\"scenario_indifference\":true,\"all_fallbacks\":true,\"sequential\":true,\"delay_monotonic\":true} Standalone workbook exported; base and sequential indifference calculations checked against independent JS results, formula error scan found no matches, and upper worksheet rendered and inspected. Source references in cells rather than comments; original group workbook unchanged.",
+      "artifact": "3382.T_Q2_Execution_Risk.xlsx",
       "source": [
         {
           "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
