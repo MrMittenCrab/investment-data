@@ -1,0 +1,47 @@
+{
+  "ticker": "3382.T",
+  "title": "Discount-rate uncertainty materially changes the operating threshold for matching both offers",
+  "as_of": "2024-11-18",
+  "definition": "Required EBIT margin at illustrative WACC rates, forecast revenue growth and terminal growth both 1%.",
+  "data": [
+    {
+      "wacc_pct": 4.5,
+      "ACT_required_ebit_margin_pct": 4.890929314400848,
+      "Ito_required_ebit_margin_pct": 5.573085397780131,
+      "case_margin_dcf_jpy_per_share": 2904.2950947751783
+    },
+    {
+      "wacc_pct": 5,
+      "ACT_required_ebit_margin_pct": 5.517933514730912,
+      "Ito_required_ebit_margin_pct": 6.295682045087434,
+      "case_margin_dcf_jpy_per_share": 2412.100021753662
+    },
+    {
+      "wacc_pct": 5.5,
+      "ACT_required_ebit_margin_pct": 6.142037810341054,
+      "Ito_required_ebit_margin_pct": 7.014929062794419,
+      "case_margin_dcf_jpy_per_share": 2029.2298590457772
+    },
+    {
+      "wacc_pct": 6,
+      "ACT_required_ebit_margin_pct": 6.7632718178386275,
+      "Ito_required_ebit_margin_pct": 7.730860832513629,
+      "case_margin_dcf_jpy_per_share": 1722.8880376966613
+    }
+  ],
+  "finding": "At 4.5% WACC, case margin suffices to exceed ACT but not J. Ito. A higher WACC increases both thresholds.",
+  "sources": [
+    {
+      "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+      "locator": "Table B p.10, Exhibit 3 p.15, Exhibit 9 p.21, Exhibit 11 p.23; case revision 2026-01-26",
+      "role": "Source offers, historical performance, forecast and valuation convention"
+    },
+    {
+      "title": "FINA5220_Assignment_5_Q3.xlsx",
+      "locator": "Ex 3 S&i Inc Statement E30:F30; Ex 9 Multiples F9; Ex 11 DCF Valuation D9:D32 and E8:I26",
+      "role": "Exact workbook data and formulas"
+    }
+  ],
+  "limitations": "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here.",
+  "model_module": "03"
+}
