@@ -7,17 +7,18 @@
   "currency": "JPY",
   "units": "JPY/share for prices, JPY billions for target financials, USD millions for ACT financials, shares in millions, _pct percentage points",
   "principal": {
-    "status": "conditional_Q1_Q2_quantitative_analysis_completed",
+    "status": "conditional_assignment_Q1_Q2_complete",
     "reference_price": 2556,
     "rating": null,
-    "decision_note": "M06: under common base fallback ¥2,412.10, Ito needs approximately 40% of ACT's closing probability (actual Table B offers), or 26% under hypothetical 40% higher offer. At ACT 80%, actual Ito hurdle approximately 32%. Financing evidence warrants requiring committed funds and preserving ACT negotiations, not assigning a precise probability or claiming unconditional preference. Q3 synergy and Q4 restructuring may update fallback or negotiable consideration.",
+    "decision_note": "M07 integrates Q1–Q2 findings: J. Ito conditional valuation preference; require credible committed financing and preserve ACT as alternative. No precise closing probabilities or unconditional transaction preference asserted.",
     "decision_policy": {
       "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
       "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
     },
     "valuation": "04",
     "financing": "05",
-    "execution_risk": "06"
+    "execution_risk": "06",
+    "assignment_synthesis": "07"
   },
   "inputs": {
     "source": {
@@ -238,7 +239,7 @@
     "ito_quote": "Workbook Exhibit 8 H27 says $22.30, PDF Exhibit 8 says $22.00, Table B $22.05; use Table B for common-date comparison.",
     "financing": "M05 financing screens and M06 conditional thresholds completed. Actual funding commitments, regulatory completion risk, timing, competing-offer availability and probability estimates remain unestablished.",
     "validation": "M03 original DCF base and growth grid independently reproduced; integrated workbook export did not preserve original native DCF what-if table, so standalone worksheet with sourced inputs delivered. Member B original workbook unchanged.",
-    "module_id_integrity": "Two pre-existing Module 04 entries were discovered; both retained unchanged because existing dependencies may reference either. They agree on headline valuation results. M05 references the shared M04 analytical result; later reconciliation should assign unique revision identities without losing history."
+    "module_id_integrity": "Previously duplicated M04 identifier reconciled to 04 and 04-R1 in M07. Both historical entries retained; original references to 04 resolve to canonical first entry."
   },
   "modules": [
     {
@@ -642,7 +643,7 @@
       "limitation": "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here."
     },
     {
-      "id": "04",
+      "id": "04-R1",
       "title": "Valuation triangulation and reverse market benchmarks",
       "parents": [
         "01",
@@ -800,7 +801,9 @@
           "role": "Cross-check base-case values; original group workbook unchanged"
         }
       ],
-      "limitation": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation."
+      "limitation": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation.",
+      "revision_of": "04",
+      "revision_note": "Existing duplicate M04 identifier corrected during M07; content preserved. M04 remains the canonical dependency; 04-R1 is the parallel corroborating analysis."
     },
     {
       "id": "05",
@@ -1716,6 +1719,88 @@
         }
       ],
       "limitation": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates."
+    },
+    {
+      "id": "07",
+      "title": "Integrated workbook and affirmative Q1–Q2 synthesis",
+      "parents": [
+        "03",
+        "04",
+        "04-R1",
+        "05",
+        "06"
+      ],
+      "method": "Consolidate prior analytical worksheets, link common case inputs, reconstruct native two-variable DCF sensitivity table as 35 explicit formulas, compare all original numeric cells and preserve Q3 formulas; compose each answer within 200 words.",
+      "inputs": {
+        "original_workbook": "FINA5220_Assignment_5_Q3.xlsx",
+        "prior_artifacts": [
+          "3382.T_Q1_Standalone_Thresholds.xlsx",
+          "3382.T_Q1_Valuation_Triangulation.xlsx",
+          "3382.T_Q2_Financing_Feasibility.xlsx",
+          "3382.T_Q2_Execution_Risk.xlsx"
+        ]
+      },
+      "outputs": {
+        "Q1": {
+          "conditional_preference": "J. Ito",
+          "offer_ACT_jpy_per_share": 2809,
+          "offer_Ito_jpy_per_share": 3405,
+          "incremental_premium_pct": 21.21751512993948,
+          "base_valuation_range_jpy_per_share": [
+            2399.216770329417,
+            2482.91484297013
+          ],
+          "required_ebit_margin_ACT_pct": 5.517933514730914,
+          "required_ebit_margin_Ito_pct": 6.295682045087435,
+          "synthesis": "J. Ito monetizes a degree of operating improvement not yet demonstrated; rejecting it for standalone operation requires substantially stronger evidence of sustainable profitability."
+        },
+        "Q2": {
+          "recommended_process": "Pursue Ito conditionally with binding financing and credible deleveraging by a defined deadline; preserve ACT negotiations and prefer ACT if sufficient relative execution certainty cannot be substantiated.",
+          "relative_actual_threshold": 0.39973812764841116,
+          "relative_hypothetical_40pct_threshold": 0.2610325445082232,
+          "ACT_scenario_probability": 0.8,
+          "Ito_actual_threshold": 0.31979050211872895,
+          "Ito_hypothetical_threshold": 0.20882603560657859,
+          "pro_forma_gross_debt_ebitda": 9.41016333938294,
+          "debt_service_3pct_20y_jpy_bn": 403.29424558115454,
+          "mean_FCFF_jpy_bn": 372.64,
+          "synthesis": "Preserve both alternatives to capture Ito's premium without unnecessarily losing ACT's offer; actual completion probabilities remain unestablished."
+        },
+        "integration": {
+          "original_numeric_cells_verified": 666,
+          "original_numeric_cell_mismatches": 0,
+          "original_dcf_sensitivity_cells_rebuilt": 35,
+          "original_q3_formulas_preserved": 25,
+          "added_sheets": [
+            "Q1 Standalone Thresholds",
+            "Q1 Valuation Triangulation",
+            "Q2 Financing Feasibility",
+            "Q2 Execution Risk",
+            "Q1 Q2 Summary"
+          ],
+          "member_B_ACT_quote_jpy_per_share": 2686.04454,
+          "common_date_ACT_quote_jpy_per_share": 2809,
+          "FX_gap_jpy_per_share": 122.95546
+        }
+      },
+      "status": "completed_conditional_assignment_synthesis",
+      "validation": "Exported workbook compared with all 666 original numeric cached values, zero mismatches; all 35 sensitivity cells reproduce original values and 25 Q3 formulas preserved; no formula error strings detected in workbook scan; summary rendered and inspected. Q1 and Q2 drafts under 200 words. No actual financing or probability validation.",
+      "artifact": "FINA5220_Assignment_5_Q1_Q2_Q3_Integrated.xlsx",
+      "source": [
+        {
+          "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+          "locator": "Table B pp.8–12 and Exhibits 3–4, 8–11"
+        },
+        {
+          "title": "FINA5220 Assignment Five",
+          "locator": "Q1–Q2; 200 words per question"
+        },
+        {
+          "title": "FINA5220_Assignment_5_Q3.xlsx",
+          "locator": "Original exhibits and Q3 ACT Synergies"
+        }
+      ],
+      "limitation": "Course case perspective 2024-11-18; Q1 conditional on closing and Q2 decision threshold, not calibrated probabilities. Original workbook reconstructed via sheet copies; original numeric cells and Q3 formulas reconciled, native Exhibit 11 what-if object replaced by equivalent explicit formulas; spreadsheet metadata and all visual/conditional formatting not exhaustively audited. Original workbook left untouched. Source references in cells rather than individual cell comments. Q3 August FX intentionally not altered; group must agree normalization. DCF August valuation not rolled forward. Q4/Q5 outside scope."
     }
   ]
 }
