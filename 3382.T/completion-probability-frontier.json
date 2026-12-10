@@ -1,0 +1,66 @@
+{
+  "ticker": "3382.T",
+  "as_of": "2024-11-18",
+  "sources": [
+    {
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+      "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+      "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+    },
+    {
+      "title": "FINA5220 Financial Data Analysis Assignment Five",
+      "locator": "Q2",
+      "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+    },
+    {
+      "title": "3382.T model register",
+      "locator": "M01, M03, M04 and M05",
+      "role": "Prior valuation and financing calculations; internal provenance only"
+    }
+  ],
+  "limitations": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates.",
+  "model_module": "06",
+  "title": "J. Ito needs approximately 40% of ACT's closing probability at the base fallback valuation",
+  "definition": "Relative break-even probabilities, actual Table B and separate hypothetical 40% price premium; common fallback, no delay.",
+  "data": {
+    "ACT_offer": 2809,
+    "Ito_offer": 3405,
+    "hypothetical_Ito_offer": 3932.6,
+    "fallback": 2412.10002175366,
+    "relative_threshold": 0.39973812764841116,
+    "relative_threshold_40pct": 0.2610325445082232,
+    "grid": [
+      {
+        "ACT_probability": 0.25,
+        "ACT_expected_value_jpy_per_share": 2511.3250163152447,
+        "Ito_threshold": 0.09993453191210279,
+        "Ito_threshold_40pct": 0.0652581361270558
+      },
+      {
+        "ACT_probability": 0.5,
+        "ACT_expected_value_jpy_per_share": 2610.55001087683,
+        "Ito_threshold": 0.19986906382420558,
+        "Ito_threshold_40pct": 0.1305162722541116
+      },
+      {
+        "ACT_probability": 0.75,
+        "ACT_expected_value_jpy_per_share": 2709.775005438415,
+        "Ito_threshold": 0.2998035957363084,
+        "Ito_threshold_40pct": 0.19577440838116741
+      },
+      {
+        "ACT_probability": 0.8,
+        "ACT_expected_value_jpy_per_share": 2729.620004350732,
+        "Ito_threshold": 0.31979050211872895,
+        "Ito_threshold_40pct": 0.20882603560657859
+      },
+      {
+        "ACT_probability": 1,
+        "ACT_expected_value_jpy_per_share": 2809,
+        "Ito_threshold": 0.39973812764841116,
+        "Ito_threshold_40pct": 0.2610325445082232
+      }
+    ]
+  },
+  "finding": "At ACT 80% closing probability, Ito needs 32.0% under actual offers or 20.9% under the assignment's hypothetical 40% price gap."
+}
