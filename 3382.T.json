@@ -7,15 +7,16 @@
   "currency": "JPY",
   "units": "JPY/share for prices, JPY billions for target financials, USD millions for ACT financials, shares in millions, _pct percentage points",
   "principal": {
-    "status": "conditional_Q1_valuation_triangulated",
+    "status": "conditional_Q1_and_Q2_financing_screen_completed",
     "reference_price": 2556,
     "rating": null,
-    "decision_note": "M04: both offers exceed all four base valuations. J. Ito also exceeds premium, precedent and SOTP upper benchmarks (and full SOTP case stress grid) but not all illustrative DCF scenarios. Conditional on closing, J. Ito provides higher proceeds and stronger valuation coverage. Q2 feasibility unresolved.",
+    "decision_note": "M05: financing gap ¥3tn before adjustments; incremental ¥6tn borrowing lifts gross lease-inclusive leverage to 9.41x Exhibit 9 EBITDA. Even 20-year level amortization at 2% exhausts more than first-year DCF FCFF before existing debt service; at 3% exceeds all five forecast annual FCFF values. Funding commitments and closing probabilities not established. Q2 expected-value threshold remains next module.",
     "decision_policy": {
       "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
       "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
     },
-    "valuation": "04"
+    "valuation": "04",
+    "financing": "05"
   },
   "inputs": {
     "source": {
@@ -234,8 +235,9 @@
     "assignment_price_gap": "Q2 states 40% higher price; Table B live offer quotes do not directly establish this. Keep stated scenario separate.",
     "fx": "Q3 uses 147.666 August FX; Table B November FX 154.415. Do not silently overwrite.",
     "ito_quote": "Workbook Exhibit 8 H27 says $22.30, PDF Exhibit 8 says $22.00, Table B $22.05; use Table B for common-date comparison.",
-    "financing": "Committed debt/equity schedule, borrowing rates, debt service, exact closing probabilities unavailable.",
-    "validation": "M03 original DCF base and growth grid independently reproduced; integrated workbook export did not preserve original native DCF what-if table, so standalone worksheet with sourced inputs delivered. Member B original workbook unchanged."
+    "financing": "M05 screens incremental debt capacity; actual equity/debt commitments, rates, debt service, priority and closing probabilities still unavailable.",
+    "validation": "M03 original DCF base and growth grid independently reproduced; integrated workbook export did not preserve original native DCF what-if table, so standalone worksheet with sourced inputs delivered. Member B original workbook unchanged.",
+    "module_id_integrity": "Two pre-existing Module 04 entries were discovered; both retained unchanged because existing dependencies may reference either. They agree on headline valuation results. M05 references the shared M04 analytical result; later reconciliation should assign unique revision identities without losing history."
   },
   "modules": [
     {
@@ -798,6 +800,442 @@
         }
       ],
       "limitation": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation."
+    },
+    {
+      "id": "05",
+      "title": "Acquisition financing feasibility and incremental debt service capacity",
+      "parents": [
+        "02",
+        "03",
+        "04"
+      ],
+      "method": "Other funding=reported consideration-new debt. Gross debt=existing lease-inclusive debt+incremental borrowing. Net debt=gross debt-case cash. Leverage divides by Exhibit 9 forecast EBITDA; separately use Exhibit 11 implied EBITDA. Interest=new debt*coupon. EBIT/new interest is incremental-only coverage. Cash remaining=case full-year FCFF-new interest or level debt service; optional interest-only full tax shield. Annual payment=D*r/(1-(1+r)^(-n)), D/n if r=0. Maximum borrowing=first-year FCFF/payment per unit of debt. Reverse-solve rate for 20-year debt service equal to first-year FCFF by bisection. All outputs JPY billions unless identified.",
+      "inputs": {
+        "reported_consideration_jpy_bn": 9000,
+        "exploratory_new_debt_jpy_bn": 6000,
+        "legacy_debt_incl_leases_jpy_bn": 4370,
+        "cash_jpy_bn": 1470,
+        "forecast_EBITDA_ex9_jpy_bn": 1102,
+        "forecast_EBIT_ex11_jpy_bn": 581.4,
+        "forecast_DA_ex11_jpy_bn": 418.8,
+        "forecast_FCFF_ex11_jpy_bn": [
+          358.5,
+          368.6,
+          388.5,
+          376.1,
+          371.5
+        ],
+        "tax_rate_pct": 33,
+        "illustrative_coupon_pct": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "illustrative_amortization_years": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ]
+      },
+      "outputs": {
+        "funding": {
+          "reported_consideration_jpy_bn": 9000,
+          "exploratory_new_debt_jpy_bn": 6000,
+          "other_funding_residual_jpy_bn": 3000,
+          "debt_fraction_pct": 66.66666666666667,
+          "new_debt_to_EBITDA": 5.44464609800363
+        },
+        "leverage": [
+          {
+            "scenario": "Standalone",
+            "gross_debt_jpy_bn": 4370,
+            "net_debt_jpy_bn": 2900,
+            "gross_debt_ebitda": 3.9655172413793105,
+            "net_debt_ebitda": 2.6315789473684212
+          },
+          {
+            "scenario": "MBO, new borrowing incremental",
+            "gross_debt_jpy_bn": 10370,
+            "net_debt_jpy_bn": 8900,
+            "gross_debt_ebitda": 9.41016333938294,
+            "net_debt_ebitda": 8.07622504537205
+          }
+        ],
+        "alternative_dcf_ebitda_jpy_bn": 1000.2,
+        "pro_forma_gross_to_dcf_ebitda": 10.367926414717056,
+        "pro_forma_net_to_dcf_ebitda": 8.898220355928814,
+        "fcff_forecast_jpy_bn": [
+          358.5,
+          368.6,
+          388.5,
+          376.1,
+          371.5
+        ],
+        "mean_fcff_jpy_bn": 372.64,
+        "peak_fcff_jpy_bn": 388.5,
+        "first_year_fcff_jpy_bn": 358.5,
+        "five_year_fcff_jpy_bn": 1863.1999999999998,
+        "principal_only_years_at_mean_fcff": 16.10133104336625,
+        "interest_only_max_rate_pct": 5.975,
+        "level_20y_max_rate_pct_before_legacy": 1.7600925014752162,
+        "scenarios": [
+          {
+            "rate_pct": 0,
+            "initial_new_interest_jpy_bn": 0,
+            "EBIT_to_new_interest_x": null,
+            "fcff_less_new_interest_jpy_bn": 358.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 358.5,
+            "level_debt_service_20y_jpy_bn": 300,
+            "remaining_fcff_20y_before_legacy_jpy_bn": 58.5,
+            "level_debt_service_10y_jpy_bn": 600,
+            "level_debt_service_15y_jpy_bn": 400,
+            "max_new_debt_20y_jpy_bn": 7170,
+            "min_other_funding_20y_jpy_bn": 1830
+          },
+          {
+            "rate_pct": 1,
+            "initial_new_interest_jpy_bn": 60,
+            "EBIT_to_new_interest_x": 9.69,
+            "fcff_less_new_interest_jpy_bn": 298.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 318.3,
+            "level_debt_service_20y_jpy_bn": 332.4918893433079,
+            "remaining_fcff_20y_before_legacy_jpy_bn": 26.00811065669211,
+            "level_debt_service_10y_jpy_bn": 633.492459307028,
+            "level_debt_service_15y_jpy_bn": 432.7426811094456,
+            "max_new_debt_20y_jpy_bn": 6469.33073840796,
+            "min_other_funding_20y_jpy_bn": 2530.66926159204
+          },
+          {
+            "rate_pct": 2,
+            "initial_new_interest_jpy_bn": 120,
+            "EBIT_to_new_interest_x": 4.845,
+            "fcff_less_new_interest_jpy_bn": 238.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 278.1,
+            "level_debt_service_20y_jpy_bn": 366.94030875174207,
+            "remaining_fcff_20y_before_legacy_jpy_bn": -8.440308751742066,
+            "level_debt_service_10y_jpy_bn": 667.9591671918981,
+            "level_debt_service_15y_jpy_bn": 466.9528335014644,
+            "max_new_debt_20y_jpy_bn": 5861.98885403807,
+            "min_other_funding_20y_jpy_bn": 3138.01114596193
+          },
+          {
+            "rate_pct": 3,
+            "initial_new_interest_jpy_bn": 180,
+            "EBIT_to_new_interest_x": 3.23,
+            "fcff_less_new_interest_jpy_bn": 178.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 237.9,
+            "level_debt_service_20y_jpy_bn": 403.29424558115454,
+            "remaining_fcff_20y_before_legacy_jpy_bn": -44.79424558115454,
+            "level_debt_service_10y_jpy_bn": 703.3830396309571,
+            "level_debt_service_15y_jpy_bn": 502.59948277372797,
+            "max_new_debt_20y_jpy_bn": 5333.574737473303,
+            "min_other_funding_20y_jpy_bn": 3666.425262526697
+          },
+          {
+            "rate_pct": 4,
+            "initial_new_interest_jpy_bn": 240,
+            "EBIT_to_new_interest_x": 2.4225,
+            "fcff_less_new_interest_jpy_bn": 118.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 197.70000000000002,
+            "level_debt_service_20y_jpy_bn": 441.4905019717731,
+            "remaining_fcff_20y_before_legacy_jpy_bn": -82.99050197177309,
+            "level_debt_service_10y_jpy_bn": 739.7456659808186,
+            "level_debt_service_15y_jpy_bn": 539.6466022258389,
+            "max_new_debt_20y_jpy_bn": 4872.131994670919,
+            "min_other_funding_20y_jpy_bn": 4127.868005329081
+          },
+          {
+            "rate_pct": 5,
+            "initial_new_interest_jpy_bn": 300,
+            "EBIT_to_new_interest_x": 1.938,
+            "fcff_less_new_interest_jpy_bn": 58.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 157.50000000000003,
+            "level_debt_service_20y_jpy_bn": 481.4555231441477,
+            "remaining_fcff_20y_before_legacy_jpy_bn": -122.95552314414772,
+            "level_debt_service_10y_jpy_bn": 777.0274497927396,
+            "level_debt_service_15y_jpy_bn": 578.053725655466,
+            "max_new_debt_20y_jpy_bn": 4467.702407800587,
+            "min_other_funding_20y_jpy_bn": 4532.297592199413
+          },
+          {
+            "rate_pct": 6,
+            "initial_new_interest_jpy_bn": 360,
+            "EBIT_to_new_interest_x": 1.615,
+            "fcff_less_new_interest_jpy_bn": -1.5,
+            "fcff_less_new_interest_full_tax_shield_jpy_bn": 117.30000000000001,
+            "level_debt_service_20y_jpy_bn": 523.1073418611085,
+            "remaining_fcff_20y_before_legacy_jpy_bn": -164.60734186110847,
+            "level_debt_service_10y_jpy_bn": 815.2077493223023,
+            "level_debt_service_15y_jpy_bn": 617.7765837318759,
+            "max_new_debt_20y_jpy_bn": 4111.966756855647,
+            "min_other_funding_20y_jpy_bn": 4888.033243144353
+          }
+        ],
+        "amortization_matrix": [
+          {
+            "years": 10,
+            "scenarios": [
+              {
+                "rate_pct": 0,
+                "annual_service_jpy_bn": 600,
+                "first_year_fcff_less_service_jpy_bn": -241.5,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3585
+              },
+              {
+                "rate_pct": 1,
+                "annual_service_jpy_bn": 633.492459307028,
+                "first_year_fcff_less_service_jpy_bn": -274.99245930702796,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3395.46267425655
+              },
+              {
+                "rate_pct": 2,
+                "annual_service_jpy_bn": 667.9591671918981,
+                "first_year_fcff_less_service_jpy_bn": -309.45916719189813,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3220.2567247378443
+              },
+              {
+                "rate_pct": 3,
+                "annual_service_jpy_bn": 703.3830396309571,
+                "first_year_fcff_less_service_jpy_bn": -344.8830396309571,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3058.077716984137
+              },
+              {
+                "rate_pct": 4,
+                "annual_service_jpy_bn": 739.7456659808186,
+                "first_year_fcff_less_service_jpy_bn": -381.24566598081856,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 2907.75613689878
+              },
+              {
+                "rate_pct": 5,
+                "annual_service_jpy_bn": 777.0274497927396,
+                "first_year_fcff_less_service_jpy_bn": -418.5274497927396,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 2768.241972112757
+              },
+              {
+                "rate_pct": 6,
+                "annual_service_jpy_bn": 815.2077493223023,
+                "first_year_fcff_less_service_jpy_bn": -456.70774932230233,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 2638.5912079321706
+              }
+            ]
+          },
+          {
+            "years": 15,
+            "scenarios": [
+              {
+                "rate_pct": 0,
+                "annual_service_jpy_bn": 400,
+                "first_year_fcff_less_service_jpy_bn": -41.5,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 5377.5
+              },
+              {
+                "rate_pct": 1,
+                "annual_service_jpy_bn": 432.7426811094456,
+                "first_year_fcff_less_service_jpy_bn": -74.24268110944558,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4970.621327402617
+              },
+              {
+                "rate_pct": 2,
+                "annual_service_jpy_bn": 466.9528335014644,
+                "first_year_fcff_less_service_jpy_bn": -108.4528335014644,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4606.460964955799
+              },
+              {
+                "rate_pct": 3,
+                "annual_service_jpy_bn": 502.59948277372797,
+                "first_year_fcff_less_service_jpy_bn": -144.09948277372797,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4279.749728609227
+              },
+              {
+                "rate_pct": 4,
+                "annual_service_jpy_bn": 539.6466022258389,
+                "first_year_fcff_less_service_jpy_bn": -181.14660222583893,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3985.941894432274
+              },
+              {
+                "rate_pct": 5,
+                "annual_service_jpy_bn": 578.053725655466,
+                "first_year_fcff_less_service_jpy_bn": -219.553725655466,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3721.1074066877445
+              },
+              {
+                "rate_pct": 6,
+                "annual_service_jpy_bn": 617.7765837318759,
+                "first_year_fcff_less_service_jpy_bn": -259.2765837318759,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 3481.8412621051457
+              }
+            ]
+          },
+          {
+            "years": 20,
+            "scenarios": [
+              {
+                "rate_pct": 0,
+                "annual_service_jpy_bn": 300,
+                "first_year_fcff_less_service_jpy_bn": 58.5,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 7170
+              },
+              {
+                "rate_pct": 1,
+                "annual_service_jpy_bn": 332.4918893433079,
+                "first_year_fcff_less_service_jpy_bn": 26.00811065669211,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 6469.33073840796
+              },
+              {
+                "rate_pct": 2,
+                "annual_service_jpy_bn": 366.94030875174207,
+                "first_year_fcff_less_service_jpy_bn": -8.440308751742066,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 5861.98885403807
+              },
+              {
+                "rate_pct": 3,
+                "annual_service_jpy_bn": 403.29424558115454,
+                "first_year_fcff_less_service_jpy_bn": -44.79424558115454,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 5333.574737473303
+              },
+              {
+                "rate_pct": 4,
+                "annual_service_jpy_bn": 441.4905019717731,
+                "first_year_fcff_less_service_jpy_bn": -82.99050197177309,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4872.131994670919
+              },
+              {
+                "rate_pct": 5,
+                "annual_service_jpy_bn": 481.4555231441477,
+                "first_year_fcff_less_service_jpy_bn": -122.95552314414772,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4467.702407800587
+              },
+              {
+                "rate_pct": 6,
+                "annual_service_jpy_bn": 523.1073418611085,
+                "first_year_fcff_less_service_jpy_bn": -164.60734186110847,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4111.966756855647
+              }
+            ]
+          },
+          {
+            "years": 25,
+            "scenarios": [
+              {
+                "rate_pct": 0,
+                "annual_service_jpy_bn": 240,
+                "first_year_fcff_less_service_jpy_bn": 118.5,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 8962.5
+              },
+              {
+                "rate_pct": 1,
+                "annual_service_jpy_bn": 272.4405204032879,
+                "first_year_fcff_less_service_jpy_bn": 86.0594795967121,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 7895.301318672863
+              },
+              {
+                "rate_pct": 2,
+                "annual_service_jpy_bn": 307.3226305043681,
+                "first_year_fcff_less_service_jpy_bn": 51.17736949563192,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 6999.1591457806
+              },
+              {
+                "rate_pct": 3,
+                "annual_service_jpy_bn": 344.5672262347666,
+                "first_year_fcff_less_service_jpy_bn": 13.932773765233378,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 6242.613447323173
+              },
+              {
+                "rate_pct": 4,
+                "annual_service_jpy_bn": 384.0717767187275,
+                "first_year_fcff_less_service_jpy_bn": -25.571776718727506,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 5600.515659798848
+              },
+              {
+                "rate_pct": 5,
+                "annual_service_jpy_bn": 425.71474379537756,
+                "first_year_fcff_less_service_jpy_bn": -67.21474379537756,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 5052.679126927047
+              },
+              {
+                "rate_pct": 6,
+                "annual_service_jpy_bn": 469.3603092736437,
+                "first_year_fcff_less_service_jpy_bn": -110.86030927364368,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4582.833182739226
+              }
+            ]
+          },
+          {
+            "years": 30,
+            "scenarios": [
+              {
+                "rate_pct": 0,
+                "annual_service_jpy_bn": 200,
+                "first_year_fcff_less_service_jpy_bn": 158.5,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 10755
+              },
+              {
+                "rate_pct": 1,
+                "annual_service_jpy_bn": 232.48867929508268,
+                "first_year_fcff_less_service_jpy_bn": 126.01132070491732,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 9252.063397331603
+              },
+              {
+                "rate_pct": 2,
+                "annual_service_jpy_bn": 267.89953376041757,
+                "first_year_fcff_less_service_jpy_bn": 90.60046623958243,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 8029.129315035085
+              },
+              {
+                "rate_pct": 3,
+                "annual_service_jpy_bn": 306.1155559215153,
+                "first_year_fcff_less_service_jpy_bn": 52.384444078484705,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 7026.758223784919
+              },
+              {
+                "rate_pct": 4,
+                "annual_service_jpy_bn": 346.98059480196787,
+                "first_year_fcff_less_service_jpy_bn": 11.519405198032132,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 6199.193938288219
+              },
+              {
+                "rate_pct": 5,
+                "annual_service_jpy_bn": 390.30861048165934,
+                "first_year_fcff_less_service_jpy_bn": -31.808610481659343,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 5511.023693137498
+              },
+              {
+                "rate_pct": 6,
+                "annual_service_jpy_bn": 435.89346894028324,
+                "first_year_fcff_less_service_jpy_bn": -77.39346894028324,
+                "max_new_debt_at_first_year_fcff_jpy_bn": 4934.69196780896
+              }
+            ]
+          }
+        ],
+        "ACT": {
+          "initial_proposal_no_financing_contingency": true,
+          "banker_letter": "highly confident, not a binding commitment",
+          "credit_rating": "BBB+",
+          "regulatory_risks": [
+            "US antitrust",
+            "Japanese foreign-investment review"
+          ],
+          "financing_comparison_limit": "No committed debt/equity schedule for either live offer; cannot infer ACT pro forma leverage or probability from case."
+        }
+      },
+      "status": "adopted_as_conditional_financing_screen_not_probability_estimate",
+      "validation": "Arithmetic and reverse annuity checks: zero-coupon payment equals D/n; payment increases with rate and falls with tenor; 20-year reverse-rate payment equals first-year FCFF to floating point precision. Original group workbook unchanged. No actual financing documentation validated.",
+      "artifact": "3382.T_Q2_Financing_Feasibility.xlsx (standalone working model, subject to file delivery)",
+      "source": [
+        {
+          "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+          "locator": "pp.8–9 bidder funding and regulation; p.3 Table A debt/EBITDA target; Exhibit 4 p.16 balance sheet; Exhibit 7 p.19 ACT rating; Exhibit 9 p.21 forecast EBITDA; Exhibit 11 p.23 EBIT and annual FCFF",
+          "role": "Case-reported transaction facts and operating forecasts"
+        }
+      ],
+      "limitation": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used."
     }
   ]
 }
