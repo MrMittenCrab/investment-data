@@ -14,7 +14,7 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M33 10% TSR and cost-of-equity criterion fixed; legacy stronger-execution screen preserved. M34 supports temporary spare terminal capacity and younger fleet but identifies a 2028 equipment-throughput constraint conditional on historical productivity. Lower capex alone cannot close intrinsic valuation gap even under infeasible favorable tests. Retain M25/M26 operating/intrinsic/relative candidate and M30 median multiple sensitivity; prepare provisional report, explicitly distinguish BUY advocacy candidate from validated formal rating. No further favorable parameter optimization recommended.",
+    "decision_note": "M35 integrates M25/M26/M30–34 into the user's existing workbook with live annual forecast, target-date valuation, peer premium, fuel normalization and physical-capex calculations. Member B's independent forecast is retained. The preferred conditional trading target remains $197.31 with 12.84% TSR; formal BUY remains unvalidated. No forecast or policy change.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
@@ -49,7 +49,8 @@
       "legacy_stronger_execution_price_boundary_usd": 202.2735,
       "qualification": "The 15% price test is preserved in prior models and historical diagnostics, not the current ordinary BUY minimum. No automatic rating from numerical bands. Original assignment requirement not independently verified; original workbook labels 15% proposed, not course requirement. No ex-ante claim since prior outputs known."
     },
-    "maintenance_capital_diagnostic": "34"
+    "maintenance_capital_diagnostic": "34",
+    "workbook_implementation": "35"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -3293,6 +3294,103 @@
       "limitation": "Actual maintenance/expansion split and replacement costs not disclosed; composite stock-life proxy uses historical cost, 2025 fleet and fixed equipment mix, not current replacement cost or estimated economic life. 2022 shipments per unit is not engineering capacity; door statistic not measured throughput. Property and technology budgets are conditional; no post-2031 physical capacity model or depreciation/operating expense response. Inherited timing and repurchase approximations unchanged. Unrealistic zero capex/k tests are restricted favorable diagnostics. No rating adopted; prepare provisional report with material contrary evidence.",
       "artifact": "34_ODFL_Maintenance_Capex_and_Network_Utilization.html",
       "sha256": "5aa1a93215fd97a4b1f765bc3e3ca0b54adf6fd0043e184498b7250406847fb5"
+    },
+    {
+      "id": "35",
+      "title": "Integrated Excel implementation and report exhibits",
+      "parents": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "20",
+        "23",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "method": "Revise original Part C Summary, Inputs, History, Peers, Risks and Review Status. Rebuild historical calibration, 32-year annual operating forecast/FCFF, buyback/dilution, date-aligned DCF, multiple/peer valuations, conditional normalization and physical-capital diagnostics as linked Excel formulas. Preserve original Member B model and historical cases; label legacy scenarios. Import narrative datasets into five subject sheets; create editable charts and exhibit index. Historical peer convergence, pricing-power, controlled-peer DCF and other secondary outputs retained as labelled snapshots, not full dynamic engines.",
+      "inputs": {
+        "original_workbook": "ODFL_Integrated_Equity_Research_Model.xlsx",
+        "as_of": "2026-11-30",
+        "decision_policy": "33",
+        "operating_model": "25",
+        "peer_model": "26",
+        "historical_multiple": "30",
+        "normalized_diagnostic": "32",
+        "capital_diagnostic": "34"
+      },
+      "outputs": {
+        "FY2028_EPS": 7.951778049276438,
+        "spot_DCF": 126.11325814978474,
+        "target_DCF": 136.47123756456105,
+        "unchanged_PE_target": 206.28882611906084,
+        "adjusted_peer_target": 203.98974328697832,
+        "conditional_trading_target": 197.310302272531,
+        "conditional_TSR": 0.12837740788294405,
+        "buy_boundary": 192.31900000000002,
+        "physical_DCF": 141.12688561831098,
+        "physical_five_year_capex_m": 2817.983505358725,
+        "joint_normalized_target": 191.4973541158351,
+        "joint_normalized_DCF": 135.91206076043702,
+        "member_B_spot_DCF": 91.64405720681425,
+        "member_B_FY28_EPS": 7.0733,
+        "original_sheets": 26,
+        "revised_sheets": 40,
+        "new_editable_charts": 16,
+        "original_charts_preserved": 2,
+        "exhibits": 29,
+        "valuation_tieouts": 16,
+        "macro_correction": {
+          "month": "2022-04",
+          "prior_archive": 98.239,
+          "uploaded_EIC": 98.9204,
+          "corrected_2022_yoy_pct": 2.091462930070942,
+          "corrected_2023_yoy_pct": -1.1591137925038741
+        }
+      },
+      "status": "workbook_implementation_reconciled_economic_validation_incomplete",
+      "validation": "16 numerical tie-outs pass at 1e-6 absolute tolerance, including original three five-year DCFs and Member B outputs. Scoped formula-error scan passed; exported ZIP/XML integrity and all 18 native chart references verified; eight existing B sheets' formulas unchanged. Summary rendered and inspected. New pitch files and corrected macro data retrieved; 29 exhibits counted. Not an independent economic or predictive validation. Native Excel chart objects inspected, not each chart's final Excel visual rendering.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "ODFL_Integrated_Equity_Research_Model.xlsx#EIC,Summary,Inputs,WACC,History,Peers,Risks,B Forecast,B Case",
+        "https://github.com/MrMittenCrab/model-data/blob/2e14098daafece5fcb7c3fed4443093bea4b529e/ODFL.json",
+        "https://github.com/MrMittenCrab/pitch-data/tree/6e93c4d1c70a04f955f96ff6f525c8b250294bcf/ODFL"
+      ],
+      "limitation": "Original HTML 01–16 unavailable; archived secondary diagnostics are snapshots, and original data-provider vintages, economic assumptions, exit multiple, cash/share timing and replacement costs remain provisional. Corrected macro transcription follows uploaded workbook rather than independently verified historical FRED vintage. Rating not adopted; report not edited. Excel workbook delivered separately; repository contains JSON only.",
+      "artifact": "ODFL_Integrated_Equity_Research_Model_Revised.xlsx",
+      "sha256": "6fa14139ad5f622147c180df6a692f43ab8753397c829e2953da2aa0c849e79f"
     }
   ],
   "unresolved": [
@@ -3311,11 +3409,12 @@
     "M31: continuous timestamped same-basis FY1/FY2 analyst estimates and independently matched price history needed to identify revision lead–lag; observed positive EPS surprises are insufficient. Conclude conditional price targets only, do not claim a tradable revision signal.",
     "M32: actual net fuel margin and cost-offset dynamics not separately disclosed; identify physical network utilization and cost productivity independently from surcharge revenue/denominator effects. Evaluate maintenance capex and spare-capacity transition before interpreting 2026 cash growth. Do not assume gain inclusion in forecast or permanence of low capex.",
     "M33: apply frozen revised rating convention prospectively, do not further lower the floor in response to unfavorable results. Continue maintenance-capex and physical-network-utilization investigation to substantiate the principal forecast. Confirm actual assignment rating requirements if available; independently justify market exit expectations and disclose intrinsic downside.",
-    "M34: detailed maintenance capex, physical route-level capacity, current equipment prices and renewal cycles not established. Capex improvement insufficient to reconcile DCF and trading target. Stop isolated parameter advocacy for provisional report; label the preferred rating conditional until evidential standard met."
+    "M34: detailed maintenance capex, physical route-level capacity, current equipment prices and renewal cycles not established. Capex improvement insufficient to reconcile DCF and trading target. Stop isolated parameter advocacy for provisional report; label the preferred rating conditional until evidential standard met.",
+    "M35: retain original source vintage caveats; secondary scenario tables are historical diagnostic snapshots, not all fully linked engines. Need report synthesis from verified workbook outputs and select native Excel charts. Do not equate conditional trading target with final validated rating."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M34 preserved M01–33, exact M33 source hash and valuation baselines matched; independent Python and browser tests passed; three new pitch exhibits committed and verified. Original HTML 01–16 unavailable.",
+    "validation": "M35 workbook reconciles all 16 registered and original output benchmarks; original B formulas preserved; pitch commit retrieved and 29 files counted. Earlier entries preserved.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
@@ -3382,8 +3481,8 @@
   ],
   "pitch_data": {
     "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
-    "snapshot_commit": "60d89cf6f5ce0dda52445227a26cd7bf67033d19",
-    "exhibits": 21,
-    "note": "Standalone narrative exhibits; three new data tables on asset-class gross capex, fleet size/age and conditional shipment throughput. Not model inputs."
+    "snapshot_commit": "6e93c4d1c70a04f955f96ff6f525c8b250294bcf",
+    "exhibits": 29,
+    "note": "Eight additional self-contained datasets; one archived macro observation and dependent YoY values reconciled to uploaded EIC. No images or workbook stored in repository."
   }
 }
