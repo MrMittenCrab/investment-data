@@ -16,13 +16,14 @@
     "rating": null,
     "preferred_rating": "BUY",
     "preferred_execution": "accumulate on weakness",
-    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M31 observed price rally preceded positive reported EPS growth; all four 2026 releases beat retrospective consensus, three had negative raw report-day returns. Cross-vendor FY27 estimate snapshots show higher estimate and lower indicative multiple; not causal or vintage-correct revision series. No unconditional BUY or revised execution policy adopted.",
+    "decision_note": "M25/M26 principal candidate and 15% price hurdle unchanged. M32 separates gross surcharge revenue growth from underlying ex-fuel yield and shipments, excludes asset disposal gains/losses and tests fuel normalization with conditional cost offset. Earnings growth survives disposal adjustment but the BUY buffer is fragile; no independently identified net fuel profitability or adopted rating.",
     "relative": "26",
     "peer_intrinsic_diagnostic": "27",
     "competitor_convergence_diagnostic": "28",
     "pricing_power_diagnostic": "29",
     "trading_horizon_diagnostic": "30",
-    "market_recognition_diagnostic": "31"
+    "market_recognition_diagnostic": "31",
+    "earnings_quality_diagnostic": "32"
   },
   "inputs": {
     "wacc_pct": 9.912344631253651,
@@ -2381,6 +2382,315 @@
       "limitation": "Four earnings events, retrospective surprise estimates not authenticated vintage data; provider quote conflict resolved using actual closing prices (July −1.54%). Market-adjusted return not causal or risk-matched. Earlier Barchart archived window inferred from page, exact quote date and capitalization/share consistency unverified; two vendors and analyst panels may differ in adjusted earnings definition. No identified revision lead–lag, no calibrated probability or exit multiple. No after-cutoff estimate admitted.",
       "artifact": "31_ODFL_Market_Recognition_and_Earnings_Revisions.html",
       "sha256": "72a770f9fb290aab9ba221c928f30465d31aa0b0c1a542fa4995d33bd565c117"
+    },
+    {
+      "id": "32",
+      "title": "Earnings quality and fuel normalization",
+      "parents": [
+        "03",
+        "05",
+        "13",
+        "20",
+        "23",
+        "25",
+        "26",
+        "30",
+        "31"
+      ],
+      "method": "Retain exact M31 engine. Sequential revenue bridge using billed LTL shipment statistics: volume=(Q1-Q0)*prior gross yield; ex-fuel yield=Q1*(ex1-ex0); surcharge=Q1*((gross1-ex1)-(gross0-ex0)); residual reconciles consolidated revenue. Normalize EBIT and net income for disposal gains/losses using period tax rates and diluted shares. Normalize FY26E EBIT anchor only conditional on inclusion of known gains; re-evaluate inherited 45% ex-fuel incremental margin and 30% ceiling on baseline revenue. Apply temporary surcharge-per-shipment shock, with conditional net EBIT retention; preserve physical investment, core market/share path and realized stub; NWC adjustment only for temporary revenue delta. Reprice with inherited WACC and share/cash bridge; compare unchanged and growth-regime median P/E.",
+      "inputs": {
+        "raw_columns": [
+          "period",
+          "2025_shipments_m",
+          "2026_shipments_m",
+          "2025_exfuel_yield_per_shipment",
+          "2026_exfuel_yield_per_shipment",
+          "2025_gross_yield_per_shipment",
+          "2026_gross_yield_per_shipment",
+          "2025_revenue_m",
+          "2026_revenue_m",
+          "2025_EBIT_m",
+          "2026_EBIT_m",
+          "2025_net_disposal_gain_m",
+          "2026_net_disposal_gain_m",
+          "2025_net_income_m",
+          "2026_net_income_m",
+          "2025_diluted_shares_m",
+          "2026_diluted_shares_m",
+          "2025_tax",
+          "2026_tax"
+        ],
+        "raw_rows": [
+          [
+            "Q2",
+            2.874,
+            2.709,
+            416.31,
+            446.44,
+            485.31,
+            568.55,
+            1407.724,
+            1554.004,
+            357.895,
+            465.301,
+            -1.6,
+            17.2,
+            268.626,
+            350.601,
+            212.164,
+            208.715,
+            0.248,
+            0.25
+          ],
+          [
+            "Q3",
+            2.829,
+            2.773,
+            419.67,
+            449.47,
+            494.17,
+            570.55,
+            1406.511,
+            1590.726,
+            360.844,
+            452.645,
+            -2.684,
+            -1.108,
+            270.947,
+            343.749,
+            210.898,
+            208.122,
+            0.248,
+            0.245
+          ],
+          [
+            "9M",
+            8.511,
+            8.068,
+            416.89,
+            443.55,
+            488.41,
+            551.93,
+            4189.093,
+            4479.426,
+            1056.794,
+            1235.287,
+            -6.019,
+            18.959,
+            794.233,
+            932.608,
+            212.173,
+            208.714,
+            0.248,
+            0.248
+          ]
+        ],
+        "surcharge_shock": -0.34009964938180404,
+        "shock_weights_2027_31": [
+          1,
+          1,
+          0.6666666666666666,
+          0.3333333333333333,
+          0
+        ],
+        "conditional_gain_removal_m": 18.959,
+        "net_fuel_retention_tests": [
+          0,
+          0.1,
+          0.2
+        ],
+        "cash_columns": [
+          "period",
+          "CFO_m",
+          "gross_capex_m"
+        ],
+        "cash": [
+          [
+            "9M2025",
+            1059.84,
+            369.258
+          ],
+          [
+            "9M2026",
+            1115.803,
+            206.65
+          ]
+        ]
+      },
+      "outputs": {
+        "bridge_columns": [
+          "period",
+          "volume_m",
+          "exfuel_yield_m",
+          "gross_fuel_yield_m",
+          "residual_m",
+          "revenue_delta_m",
+          "prior_disposal_adjusted_EBIT_m",
+          "current_disposal_adjusted_EBIT_m",
+          "disposal_adjusted_EBIT_growth",
+          "prior_disposal_adjusted_EPS",
+          "current_disposal_adjusted_EPS"
+        ],
+        "bridge": [
+          [
+            "Q2",
+            -80.07615,
+            81.62217,
+            143.87499,
+            0.85899,
+            146.28,
+            359.495,
+            448.101,
+            0.2464735253619661,
+            1.2717954035557397,
+            1.6180006228589225
+          ],
+          [
+            "Q3",
+            -27.67352,
+            82.6354,
+            129.16634,
+            0.08678,
+            184.215,
+            363.528,
+            453.753,
+            0.24819271142800536,
+            1.2943004106250415,
+            1.6556901240618485
+          ],
+          [
+            "9M",
+            -216.36563,
+            215.09288,
+            297.38648,
+            -5.78073,
+            290.333,
+            1062.813,
+            1216.328,
+            0.14444215492283208,
+            3.7646603856287086,
+            4.400044232777868
+          ]
+        ],
+        "nine_month_fuel_share_proxy": 0.19520577859752553,
+        "nine_month_gross_fuel_share_of_revenue_growth": 1.0242944480992466,
+        "case_columns": [
+          "test",
+          "DCF_target",
+          "spot_DCF",
+          "PE_target",
+          "peer_target",
+          "FY28_EPS",
+          "FY28_EBIT_m",
+          "FY28_revenue_m"
+        ],
+        "cases": [
+          [
+            "Inherited model",
+            136.471237564561,
+            126.11325814978471,
+            206.28882611906084,
+            203.98974328697835,
+            7.951778049276438,
+            2149.24504825539,
+            7243.410634445735
+          ],
+          [
+            "Remove known 9M disposal gain if embedded",
+            136.33806201513252,
+            125.99396748415462,
+            204.4691034878206,
+            202.16547487587388,
+            7.881633530316811,
+            2130.2860482553897,
+            7243.410634445735
+          ],
+          [
+            "Fuel yield returns to 2025 level; complete offset",
+            136.48475143133646,
+            126.1250763690299,
+            206.28882611906084,
+            204.03689929724206,
+            7.951778049276438,
+            2149.24504825539,
+            6799.812711785336
+          ],
+          [
+            "Joint normalization; complete fuel offset",
+            136.35157588190793,
+            126.00578570339978,
+            204.4691034878206,
+            202.21263088613756,
+            7.881633530316811,
+            2130.2860482553897,
+            6799.812711785336
+          ],
+          [
+            "Joint normalization; 10% net fuel retention",
+            135.91206076043702,
+            125.61160083083422,
+            200.2113621563355,
+            197.9525818823126,
+            7.717511145715815,
+            2085.92625598935,
+            6799.812711785336
+          ],
+          [
+            "Joint normalization; 20% net fuel retention",
+            135.4725456389661,
+            125.21741595826866,
+            195.9536208248503,
+            193.69253287848753,
+            7.553388761114817,
+            2041.5664637233099,
+            6799.812711785336
+          ],
+          [
+            "Joint 10% retention plus historical median P/E compression",
+            135.91206076043702,
+            125.61160083083422,
+            191.4973541158351,
+            197.9525818823126,
+            7.717511145715815,
+            2085.92625598935,
+            6799.812711785336
+          ]
+        ],
+        "conditional_maximum_net_fuel_retention_for_buy": 0.05156732917485195
+      },
+      "status": "earnings_quality_diagnostic_not_adopted",
+      "validation": "Exact M31 SHA-256 matched; Node zero-adjustment baselines and revenue bridge/root assertions passed; 84 independent Python checks using inherited annual schedule passed; Chromium default, invalid input, reset and 32 annual rows passed via set_content. Economic validation remains incomplete.",
+      "neo16": {
+        "pass_scoped": [
+          "01",
+          "03",
+          "04"
+        ],
+        "unverified": [
+          "02",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/878927/000087892726000021/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000031/odfl-ex99_1.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000023/odfl-20260630.htm",
+        "https://ir.odfl.com/sec-filings/all-sec-filings/content/0000878927-26-000033/odfl-20260930.htm"
+      ],
+      "limitation": "Gross surcharge contribution is a proxy from rounded billed LTL statistics, not net fuel profit or audited surcharge revenue. Q2 disposal rounded; Q3 derived from 9M less 6M; tax proxy. Full inclusion of disposal gain in FY26 forecast not established. Net fuel retention, return to 2025 surcharge level, temporary fade and fixed physical investment conditional; not forecasts. Inherited cash/valuation timing proxies unchanged. No probability or rating adopted.",
+      "artifact": "32_ODFL_Earnings_Quality_and_Fuel_Normalization.html",
+      "sha256": "003948fa0472db4c4bc655402fea9c325dd6bcdf897e6de6c01d3821a4cc110b"
     }
   ],
   "unresolved": [
@@ -2396,11 +2706,12 @@
     "M28: historical-reference competitor improvements reverse relative discount; determine independently attainable incremental margins and associated reinvestment with comparable segment and cohort evidence before adoption. Consider competitor growth feedback on ODFL share and pricing. Do not equate conditional parity price with 12-month target.",
     "M29: service advantage evidenced; matched-lane rate/choice/retention, customer disruption loss and causal WTP elasticity not disclosed. Do not add a pricing premium already embedded in yield. Small erosion breaks conditional BUY; DCF requires extraordinary uplift. Subordinate further isolated service-premium optimization; revisit overall decision criteria and remaining material specification risk.",
     "M30: obtain vintage-correct historical FY1/FY2 estimates and matched adjusted closes, verify release dates, test nonoverlapping and benchmark-adjusted returns. No independently justified 12-month exit multiple or probability model; candidate trading target requires expansion of market/DCF ratio. Avoid additional unsupported favorable assumptions; determine decision using existing threshold and explicit residual uncertainty.",
-    "M31: continuous timestamped same-basis FY1/FY2 analyst estimates and independently matched price history needed to identify revision lead–lag; observed positive EPS surprises are insufficient. Conclude conditional price targets only, do not claim a tradable revision signal."
+    "M31: continuous timestamped same-basis FY1/FY2 analyst estimates and independently matched price history needed to identify revision lead–lag; observed positive EPS surprises are insufficient. Conclude conditional price targets only, do not claim a tradable revision signal.",
+    "M32: actual net fuel margin and cost-offset dynamics not separately disclosed; identify physical network utilization and cost productivity independently from surcharge revenue/denominator effects. Evaluate maintenance capex and spare-capacity transition before interpreting 2026 cash growth. Do not assume gain inclusion in forecast or permanence of low capex."
   ],
   "provenance": {
     "register": "ODFL_Model_Register.md and local module HTML snapshots",
-    "validation": "M31 preserved M01–30 entries; M30 source hash and valuation baselines matched. Independent Python and Chromium checks passed for scoped diagnostic; historical raw modules incomplete.",
+    "validation": "M32 preserved M01–31 entries; exact M31 source hash matched; independently checked 84 normalization/valuation values and browser interaction. Original HTML 01–16 unavailable.",
     "source_locations": "Primary disclosures and data links remain in each identified model; workbook source IDs are in original Sources sheet.",
     "repository": "https://github.com/MrMittenCrab/model-data",
     "update": "2026-12-10"
@@ -2464,5 +2775,11 @@
       "status": "identity_recovered_bytes_unavailable",
       "note": "Original research inputs cited in workbook Sources; ZIP not recovered."
     }
-  ]
+  ],
+  "pitch_data": {
+    "repository": "https://github.com/MrMittenCrab/pitch-data/tree/main/ODFL",
+    "snapshot_commit": "31350d4290f2374a7550826ece8d6dd7aaad99dc",
+    "exhibits": 18,
+    "note": "Independent narrative exhibits; not model inputs. Each file contains source, units, definition and limitations; historical original scenario data marked superseded."
+  }
 }
