@@ -7,16 +7,17 @@
   "currency": "JPY",
   "units": "JPY/share for prices, JPY billions for target financials, USD millions for ACT financials, shares in millions, _pct percentage points",
   "principal": {
-    "status": "conditional_Q1_and_Q2_financing_screen_completed",
+    "status": "conditional_Q1_Q2_quantitative_analysis_completed",
     "reference_price": 2556,
     "rating": null,
-    "decision_note": "M05: financing gap ¥3tn before adjustments; incremental ¥6tn borrowing lifts gross lease-inclusive leverage to 9.41x Exhibit 9 EBITDA. Even 20-year level amortization at 2% exhausts more than first-year DCF FCFF before existing debt service; at 3% exceeds all five forecast annual FCFF values. Funding commitments and closing probabilities not established. Q2 expected-value threshold remains next module.",
+    "decision_note": "M06: under common base fallback ¥2,412.10, Ito needs approximately 40% of ACT's closing probability (actual Table B offers), or 26% under hypothetical 40% higher offer. At ACT 80%, actual Ito hurdle approximately 32%. Financing evidence warrants requiring committed funds and preserving ACT negotiations, not assigning a precise probability or claiming unconditional preference. Q3 synergy and Q4 restructuring may update fallback or negotiable consideration.",
     "decision_policy": {
       "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
       "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
     },
     "valuation": "04",
-    "financing": "05"
+    "financing": "05",
+    "execution_risk": "06"
   },
   "inputs": {
     "source": {
@@ -235,7 +236,7 @@
     "assignment_price_gap": "Q2 states 40% higher price; Table B live offer quotes do not directly establish this. Keep stated scenario separate.",
     "fx": "Q3 uses 147.666 August FX; Table B November FX 154.415. Do not silently overwrite.",
     "ito_quote": "Workbook Exhibit 8 H27 says $22.30, PDF Exhibit 8 says $22.00, Table B $22.05; use Table B for common-date comparison.",
-    "financing": "M05 screens incremental debt capacity; actual equity/debt commitments, rates, debt service, priority and closing probabilities still unavailable.",
+    "financing": "M05 financing screens and M06 conditional thresholds completed. Actual funding commitments, regulatory completion risk, timing, competing-offer availability and probability estimates remain unestablished.",
     "validation": "M03 original DCF base and growth grid independently reproduced; integrated workbook export did not preserve original native DCF what-if table, so standalone worksheet with sourced inputs delivered. Member B original workbook unchanged.",
     "module_id_integrity": "Two pre-existing Module 04 entries were discovered; both retained unchanged because existing dependencies may reference either. They agree on headline valuation results. M05 references the shared M04 analytical result; later reconciliation should assign unique revision identities without losing history."
   },
@@ -1348,6 +1349,373 @@
         }
       ],
       "limitation": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations."
+    },
+    {
+      "id": "06",
+      "title": "Break-even completion probability and negotiation optionality",
+      "parents": [
+        "03",
+        "04",
+        "05"
+      ],
+      "method": "Exclusive-choice expected shareholder value V=F+p(P-F). At common F<A<I, choose Ito iff pI>pA*(A-F)/(I-F); equality is indifference. Repeat using I=1.4*A for stated assignment assumption. Timing diagnostic substitutes PV cash consideration P/(1+k)^t with F held fixed as present value. Sequential diagnostic V_A=F+pA*(A-F), V_fail=F+q*(A-F), Ito-first threshold=(V_A-V_fail)/(I-V_fail), with q conditional successful ACT completion after Ito failure; equality only, not estimated q.",
+      "inputs": {
+        "A": 2809,
+        "I": 3405,
+        "F": 2412.10002175366,
+        "hypothetical_Ito_price": 3932.6,
+        "ACT_probability_grid": [
+          0.25,
+          0.5,
+          0.75,
+          0.8,
+          1
+        ],
+        "fallback_scenarios": [
+          {
+            "label": "Unaffected share price",
+            "value": 1801
+          },
+          {
+            "label": "Illustrative weaker standalone outcome",
+            "value": 2000
+          },
+          {
+            "label": "Case SOTP",
+            "value": 2399.21677032942
+          },
+          {
+            "label": "Case DCF (base)",
+            "value": 2412.10002175366
+          },
+          {
+            "label": "Illustrative stronger standalone outcome",
+            "value": 2600
+          }
+        ],
+        "illustrative_discount_rate_pct": 5,
+        "ACT_years": 0.5,
+        "Ito_years_grid": [
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "sequential_ACT_first_probability": 0.8,
+        "conditional_rescue_probability_grid": [
+          0,
+          0.2,
+          0.4,
+          0.6,
+          0.8
+        ]
+      },
+      "outputs": {
+        "ACT_offer_jpy_per_share": 2809,
+        "Ito_actual_offer_jpy_per_share": 3405,
+        "actual_offer_gap_pct": 21.21751512993948,
+        "hypothetical_Ito_40pct_offer_jpy_per_share": 3932.6,
+        "base_fallback_jpy_per_share": 2412.10002175366,
+        "relative_threshold": 0.39973812764841116,
+        "relative_threshold_40pct": 0.2610325445082232,
+        "base_ACT_success_grid": [
+          {
+            "ACT_probability": 0.25,
+            "ACT_expected_value_jpy_per_share": 2511.3250163152447,
+            "Ito_threshold": 0.09993453191210279,
+            "Ito_threshold_40pct": 0.0652581361270558
+          },
+          {
+            "ACT_probability": 0.5,
+            "ACT_expected_value_jpy_per_share": 2610.55001087683,
+            "Ito_threshold": 0.19986906382420558,
+            "Ito_threshold_40pct": 0.1305162722541116
+          },
+          {
+            "ACT_probability": 0.75,
+            "ACT_expected_value_jpy_per_share": 2709.775005438415,
+            "Ito_threshold": 0.2998035957363084,
+            "Ito_threshold_40pct": 0.19577440838116741
+          },
+          {
+            "ACT_probability": 0.8,
+            "ACT_expected_value_jpy_per_share": 2729.620004350732,
+            "Ito_threshold": 0.31979050211872895,
+            "Ito_threshold_40pct": 0.20882603560657859
+          },
+          {
+            "ACT_probability": 1,
+            "ACT_expected_value_jpy_per_share": 2809,
+            "Ito_threshold": 0.39973812764841116,
+            "Ito_threshold_40pct": 0.2610325445082232
+          }
+        ],
+        "fallback_sensitivity": [
+          {
+            "label": "Unaffected share price",
+            "value": 1801,
+            "relative_threshold": 0.628428927680798,
+            "relative_threshold_40pct": 0.47288421842747236,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.1571072319201995,
+                "ito_min_probability_40pct": 0.11822105460686809
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.314214463840399,
+                "ito_min_probability_40pct": 0.23644210921373618
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.47132169576059857,
+                "ito_min_probability_40pct": 0.35466316382060425
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.5027431421446384,
+                "ito_min_probability_40pct": 0.3783073747419779
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.628428927680798,
+                "ito_min_probability_40pct": 0.47288421842747236
+              }
+            ]
+          },
+          {
+            "label": "Illustrative weaker standalone outcome",
+            "value": 2000,
+            "relative_threshold": 0.5758007117437722,
+            "relative_threshold_40pct": 0.4186070578495292,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.14395017793594306,
+                "ito_min_probability_40pct": 0.1046517644623823
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.2879003558718861,
+                "ito_min_probability_40pct": 0.2093035289247646
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.4318505338078292,
+                "ito_min_probability_40pct": 0.3139552933871469
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.4606405693950178,
+                "ito_min_probability_40pct": 0.33488564627962336
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.5758007117437722,
+                "ito_min_probability_40pct": 0.4186070578495292
+              }
+            ]
+          },
+          {
+            "label": "Case SOTP",
+            "value": 2399.21677032942,
+            "relative_threshold": 0.4074269858374897,
+            "relative_threshold_40pct": 0.26724123607287315,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.10185674645937243,
+                "ito_min_probability_40pct": 0.06681030901821829
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.20371349291874485,
+                "ito_min_probability_40pct": 0.13362061803643657
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.3055702393781173,
+                "ito_min_probability_40pct": 0.20043092705465487
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.3259415886699918,
+                "ito_min_probability_40pct": 0.21379298885829853
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.4074269858374897,
+                "ito_min_probability_40pct": 0.26724123607287315
+              }
+            ]
+          },
+          {
+            "label": "Case DCF (base)",
+            "value": 2412.10002175366,
+            "relative_threshold": 0.39973812764841116,
+            "relative_threshold_40pct": 0.2610325445082232,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.09993453191210279,
+                "ito_min_probability_40pct": 0.0652581361270558
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.19986906382420558,
+                "ito_min_probability_40pct": 0.1305162722541116
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.2998035957363084,
+                "ito_min_probability_40pct": 0.19577440838116741
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.31979050211872895,
+                "ito_min_probability_40pct": 0.20882603560657859
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.39973812764841116,
+                "ito_min_probability_40pct": 0.2610325445082232
+              }
+            ]
+          },
+          {
+            "label": "Illustrative stronger standalone outcome",
+            "value": 2600,
+            "relative_threshold": 0.2596273291925466,
+            "relative_threshold_40pct": 0.15683625994296865,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.06490683229813665,
+                "ito_min_probability_40pct": 0.03920906498574216
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.1298136645962733,
+                "ito_min_probability_40pct": 0.07841812997148433
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.19472049689440996,
+                "ito_min_probability_40pct": 0.11762719495722648
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.20770186335403729,
+                "ito_min_probability_40pct": 0.12546900795437493
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.2596273291925466,
+                "ito_min_probability_40pct": 0.15683625994296865
+              }
+            ]
+          }
+        ],
+        "timing_sensitivity": [
+          {
+            "ACT_years": 0.5,
+            "Ito_years": 0.5,
+            "discount_rate_pct": 5,
+            "ACT_offer_PV": 2741.3033049124297,
+            "Ito_offer_PV": 3322.939748389755,
+            "relative_threshold": 0.36142833204539765,
+            "ito_threshold_if_ACT_80pct": 0.28914266563631813
+          },
+          {
+            "ACT_years": 0.5,
+            "Ito_years": 1,
+            "discount_rate_pct": 5,
+            "ACT_offer_PV": 2741.3033049124297,
+            "Ito_offer_PV": 3242.8571428571427,
+            "relative_threshold": 0.3962689874045182,
+            "ito_threshold_if_ACT_80pct": 0.3170151899236146
+          },
+          {
+            "ACT_years": 0.5,
+            "Ito_years": 1.5,
+            "discount_rate_pct": 5,
+            "ACT_offer_PV": 2741.3033049124297,
+            "Ito_offer_PV": 3164.7045222759575,
+            "relative_threshold": 0.4374187012306026,
+            "ito_threshold_if_ACT_80pct": 0.3499349609844821
+          },
+          {
+            "ACT_years": 0.5,
+            "Ito_years": 2,
+            "discount_rate_pct": 5,
+            "ACT_offer_PV": 2741.3033049124297,
+            "Ito_offer_PV": 3088.4353741496598,
+            "relative_threshold": 0.48674563882033867,
+            "ito_threshold_if_ACT_80pct": 0.38939651105627093
+          }
+        ],
+        "sequential_option_sensitivity": [
+          {
+            "conditional_ACT_close_after_Ito_failure": 0,
+            "ACT_first_expected_value": 2729.620004350732,
+            "Ito_failure_expected_value": 2412.10002175366,
+            "ito_min_probability": 0.31979050211872895
+          },
+          {
+            "conditional_ACT_close_after_Ito_failure": 0.2,
+            "ACT_first_expected_value": 2729.620004350732,
+            "Ito_failure_expected_value": 2491.480017402928,
+            "ito_min_probability": 0.2606839384846176
+          },
+          {
+            "conditional_ACT_close_after_Ito_failure": 0.4,
+            "ACT_first_expected_value": 2729.620004350732,
+            "Ito_failure_expected_value": 2570.860013052196,
+            "ito_min_probability": 0.190327755272174
+          },
+          {
+            "conditional_ACT_close_after_Ito_failure": 0.6,
+            "ACT_first_expected_value": 2729.620004350732,
+            "Ito_failure_expected_value": 2650.240008701464,
+            "ito_min_probability": 0.10517250061532508
+          },
+          {
+            "conditional_ACT_close_after_Ito_failure": 0.8,
+            "ACT_first_expected_value": 2729.620004350732,
+            "Ito_failure_expected_value": 2729.620004350732,
+            "ito_min_probability": 0
+          }
+        ],
+        "illustrative_joint_example": {
+          "ACT_probability": 0.8,
+          "Ito_probability": 0.3,
+          "ACT_expected_value": 2729.620004350732,
+          "Ito_expected_value": 2709.970015227562,
+          "Ito_40pct_expected_value": 2868.250015227562
+        }
+      },
+      "status": "adopted_as_conditional_Q2_decision_threshold",
+      "validation": "Independent algebraic indifference checks for all probability/fallback scenarios, stated 40% scenario, sequential option and timing monotonicity passed. {\"base_indifference\":true,\"scenario_indifference\":true,\"all_fallbacks\":true,\"sequential\":true,\"delay_monotonic\":true}",
+      "artifact": null,
+      "source": [
+        {
+          "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+          "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+          "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+        },
+        {
+          "title": "FINA5220 Financial Data Analysis Assignment Five",
+          "locator": "Q2",
+          "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+        },
+        {
+          "title": "3382.T model register",
+          "locator": "M01, M03, M04 and M05",
+          "role": "Prior valuation and financing calculations; internal provenance only"
+        }
+      ],
+      "limitation": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates."
     }
   ]
 }
