@@ -1,0 +1,340 @@
+{
+  "ticker": "3382.T",
+  "issuer": "Seven & i Holdings",
+  "schema": 1,
+  "as_of": "2024-11-18",
+  "target_date": null,
+  "currency": "JPY",
+  "units": "JPY/share for prices, JPY billions for target financials, USD millions for ACT financials, shares in millions, _pct percentage points",
+  "principal": {
+    "status": "inputs_extracted_no_recommendation",
+    "reference_price": 2556,
+    "rating": null,
+    "decision_note": "FDA Assignment 5 Q1 compares cash offers conditional on closing against case valuation benchmarks; Q2 evaluates relative closing feasibility and expected shareholder value. No investment rating or new valuation adopted.",
+    "decision_policy": {
+      "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
+      "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
+    }
+  },
+  "inputs": {
+    "source": {
+      "title": "Assessing the Offers for Seven & i Holdings",
+      "publisher": "Harvard Business School",
+      "case": "225-108",
+      "revision": "2026-01-26",
+      "scope": "Course case, decision date 2024-11-18; user-supplied licensed materials. Selective quantitative inputs and original analytical plan only."
+    },
+    "offers": [
+      {
+        "date": "2024-07-19",
+        "event": "Unaffected stock price",
+        "jpy_per_share": 1801,
+        "usd_per_share": 11.5,
+        "jpy_per_usd": 156.649,
+        "common_date_jpy_per_share": null
+      },
+      {
+        "date": "2024-08-19",
+        "event": "ACT initial offer revealed",
+        "jpy_per_share": 2194,
+        "usd_per_share": 14.86,
+        "jpy_per_usd": 147.666,
+        "common_date_jpy_per_share": 2295
+      },
+      {
+        "date": "2024-10-09",
+        "event": "ACT revised offer revealed",
+        "jpy_per_share": 2693,
+        "usd_per_share": 18.19,
+        "jpy_per_usd": 148.046,
+        "common_date_jpy_per_share": 2809
+      },
+      {
+        "date": "2024-11-13",
+        "event": "J. Ito MBO offer revealed",
+        "jpy_per_share": 3400,
+        "usd_per_share": 22.05,
+        "jpy_per_usd": 154.186,
+        "common_date_jpy_per_share": 3405
+      },
+      {
+        "date": "2024-11-18",
+        "event": "Reference market price",
+        "jpy_per_share": 2556,
+        "usd_per_share": 16.55,
+        "jpy_per_usd": 154.415,
+        "common_date_jpy_per_share": null
+      }
+    ],
+    "valuation_benchmarks": [
+      {
+        "method": "Acquisition premium",
+        "base_jpy_per_share": 2413.34,
+        "source": "Ex 8 Price Premia!F9; case p.10, Exhibit 8",
+        "assumptions": {
+          "median_premium_pct": 34,
+          "japanese_deals_interquartile_premium_pct": [
+            15,
+            50
+          ],
+          "unaffected_jpy_per_share": 1801
+        }
+      },
+      {
+        "method": "Precedent transactions",
+        "base_jpy_per_share": 2482.91484297013,
+        "source": "Ex 9 Multiples!F15; case p.11, Exhibit 9",
+        "assumptions": {
+          "base_ev_ebitda": 8.5,
+          "ACT_four_deal_median_ev_ebitda": 8.3,
+          "broader_retail_ev_ebitda_range": [
+            6,
+            10
+          ],
+          "sensitivity_multiple_grid": [
+            6,
+            7,
+            7.5,
+            8,
+            8.5,
+            9,
+            10,
+            11
+          ]
+        }
+      },
+      {
+        "method": "Sum-of-the-parts",
+        "base_jpy_per_share": 2399.21677032942,
+        "source": "Ex 10 SoTP Valuation!G19; case p.11, Exhibit 10",
+        "assumptions": {
+          "segment_names": [
+            "Domestic convenience",
+            "Overseas convenience",
+            "Superstore",
+            "Financial services/others/eliminations"
+          ],
+          "segment_ebitda_jpy_bn": [
+            355,
+            655,
+            55,
+            37
+          ],
+          "segment_multiples": [
+            7,
+            9.5,
+            5,
+            4.5
+          ],
+          "analyst_domestic_multiple_range": [
+            6,
+            7
+          ],
+          "analyst_overseas_multiple_range": [
+            6.6,
+            10.2
+          ]
+        }
+      },
+      {
+        "method": "DCF",
+        "base_jpy_per_share": 2412.10002175366,
+        "source": "Ex 11 DCF Valuation!D32; case Exhibit 11, p.23",
+        "assumptions": {
+          "wacc_pct": 5,
+          "terminal_growth_pct": 1,
+          "revenue_growth_pct": 1,
+          "ebit_margin_pct": 5,
+          "tax_pct": 33,
+          "valuation_date": "2024-08-31",
+          "revenue_growth_sensitivity_pct": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "ebit_margin_sensitivity_pct": [
+            3.5,
+            4,
+            4.5,
+            5,
+            5.5,
+            6,
+            6.5
+          ]
+        }
+      }
+    ],
+    "shares_m": 2604.6,
+    "forecast_fy24_ebitda_jpy_bn": 1102,
+    "case_valuation_cash_jpy_bn": 1470,
+    "case_valuation_debt_incl_leases_jpy_bn": 4370,
+    "forecast_2025_2029": {
+      "revenues_first_jpy_bn": 11628.9,
+      "da_jpy_bn": [
+        418.8,
+        424.2,
+        420,
+        415,
+        410
+      ],
+      "delta_nwc_outflow_jpy_bn": [
+        42.9,
+        53.2,
+        38.9,
+        45.3,
+        43.9
+      ],
+      "capex_outflow_jpy_bn": [
+        407,
+        395.9,
+        390,
+        395,
+        400
+      ]
+    },
+    "financing": {
+      "ito_reported_equity_offer_jpy_bn": 9000,
+      "ito_potential_bank_financing_jpy_bn": 6000,
+      "ito_bank_financing_status": "Exploratory; no commitments established in case p.9",
+      "ACT_initial_offer_financing": "No financing contingency; highly confident banker letter, not proof of binding funding",
+      "ACT_credit_rating": "BBB+",
+      "ACT_fy24_ebitda_usd_m": 5596.1,
+      "ACT_fy24_interest_bearing_debt_usd_m": 14471.7,
+      "ACT_oct2024_interest_bearing_debt_usd_m": 14184.5,
+      "ACT_regulatory_risks": "US antitrust; Japan foreign-investment core designation",
+      "target_h1_fy24_cash_jpy_bn": 1470.393,
+      "target_h1_fy24_total_debt_incl_leases_jpy_bn": 4370.155,
+      "target_h1_fy24_ebit_jpy_bn": 186.997,
+      "target_fy23_ebitda_jpy_bn": 1054.951
+    },
+    "member_b": {
+      "artifact": "FINA5220_Assignment_5_Q3.xlsx",
+      "sheet": "Q3 ACT Synergies",
+      "historical_synergy_pct": 46,
+      "ACT_offer_usd": 18.19,
+      "fx_jpy_per_usd": 147.666,
+      "offer_jpy_per_share": 2686.04454,
+      "standalone_dcf_jpy_per_share": 2412.10002175366,
+      "incremental_equity_premium_jpy_bn": 713.515892224415,
+      "illustrative_multiple": 8.5,
+      "break_even_recurring_synergy_jpy_bn": 83.9430461440488,
+      "break_even_benchmark_share_pct": 16.5594267624179,
+      "status": "teammate_work_preserved_not_independently_validated"
+    }
+  },
+  "principal_mechanisms": {
+    "normalization": "Use Table B common-date offer values and retain original offer currency and event-date FX; reconcile Q3 August conversion separately.",
+    "valuation": "Premium benchmark=P_unaffected*(1+premium); transaction EV=EBITDA*multiple; SOTP EV=sum(segment EBITDA*multiple); equity/share=(EV+cash-debt)*1000/shares_m; DCF uses case FCFF and WACC.",
+    "execution": "Simplified expected shareholder value=p*offer+(1-p)*fallback; extend for timing and offer availability where defensible."
+  },
+  "missing": {
+    "assignment_price_gap": "Q2 states 40% higher price; Table B live offer quotes do not directly establish this. Keep stated scenario separate.",
+    "fx": "Q3 uses 147.666 August FX; Table B November FX 154.415. Do not silently overwrite.",
+    "ito_quote": "Workbook Exhibit 8 H27 says $22.30, PDF Exhibit 8 says $22.00, Table B $22.05; use Table B for common-date comparison.",
+    "financing": "Committed debt/equity schedule, borrowing rates, debt service, exact closing probabilities unavailable.",
+    "validation": "Extracted stored workbook values and source text; original valuation formulas not independently recalculated; no Excel modifications yet."
+  },
+  "modules": [
+    {
+      "id": "01",
+      "title": "Case offer normalization and valuation input extraction",
+      "parents": [],
+      "method": "Record case Table B and Exhibits 8–11, reconcile source vintages",
+      "inputs": {
+        "source": "Table B p.10; workbook valuation sheets"
+      },
+      "outputs": {
+        "offers": [
+          {
+            "date": "2024-07-19",
+            "event": "Unaffected stock price",
+            "jpy_per_share": 1801,
+            "usd_per_share": 11.5,
+            "jpy_per_usd": 156.649,
+            "common_date_jpy_per_share": null
+          },
+          {
+            "date": "2024-08-19",
+            "event": "ACT initial offer revealed",
+            "jpy_per_share": 2194,
+            "usd_per_share": 14.86,
+            "jpy_per_usd": 147.666,
+            "common_date_jpy_per_share": 2295
+          },
+          {
+            "date": "2024-10-09",
+            "event": "ACT revised offer revealed",
+            "jpy_per_share": 2693,
+            "usd_per_share": 18.19,
+            "jpy_per_usd": 148.046,
+            "common_date_jpy_per_share": 2809
+          },
+          {
+            "date": "2024-11-13",
+            "event": "J. Ito MBO offer revealed",
+            "jpy_per_share": 3400,
+            "usd_per_share": 22.05,
+            "jpy_per_usd": 154.186,
+            "common_date_jpy_per_share": 3405
+          },
+          {
+            "date": "2024-11-18",
+            "event": "Reference market price",
+            "jpy_per_share": 2556,
+            "usd_per_share": 16.55,
+            "jpy_per_usd": 154.415,
+            "common_date_jpy_per_share": null
+          }
+        ],
+        "valuation_benchmarks": [
+          {
+            "method": "Acquisition premium",
+            "base_jpy_per_share": 2413.34,
+            "source": "Ex 8 Price Premia!F9; case p.10, Exhibit 8"
+          },
+          {
+            "method": "Precedent transactions",
+            "base_jpy_per_share": 2482.91484297013,
+            "source": "Ex 9 Multiples!F15; case p.11, Exhibit 9"
+          },
+          {
+            "method": "Sum-of-the-parts",
+            "base_jpy_per_share": 2399.21677032942,
+            "source": "Ex 10 SoTP Valuation!G19; case p.11, Exhibit 10"
+          },
+          {
+            "method": "DCF",
+            "base_jpy_per_share": 2412.10002175366,
+            "source": "Ex 11 DCF Valuation!D32; case Exhibit 11, p.23"
+          }
+        ]
+      },
+      "status": "source_inputs_extracted",
+      "validation": "Case and stored spreadsheet outputs inspected; no new model calculation or final recommendation",
+      "artifact": "FINA5220_Assignment_5_Q3.xlsx; original courseware workbook; HBS case 225-108",
+      "source": "Table B; Exhibits 8–11",
+      "limitation": "Exchange-rate and offer-quote discrepancy; sensitivity ranges not selected."
+    },
+    {
+      "id": "02",
+      "title": "Financing feasibility and closing-risk inputs",
+      "parents": [
+        "01"
+      ],
+      "method": "Source facts for future funding and completion threshold analysis",
+      "inputs": {
+        "source": "Case pp.8–9,12; Exhibits 3,4,7,9"
+      },
+      "outputs": {
+        "status": "inputs_only"
+      },
+      "status": "planned",
+      "validation": "No financing model or probability estimate",
+      "artifact": null,
+      "source": "HBS case pp.8–9,12",
+      "limitation": "Funding structure incomplete."
+    }
+  ]
+}
