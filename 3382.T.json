@@ -7,10 +7,10 @@
   "currency": "JPY",
   "units": "JPY/share for prices, JPY billions for target financials, USD millions for ACT financials, shares in millions, _pct percentage points",
   "principal": {
-    "status": "Q1_conditional_analysis_completed_Q2_pending",
+    "status": "conditional_Q1_valuation_triangulated",
     "reference_price": 2556,
     "rating": null,
-    "decision_note": "J. Ito, conditional on equal successful execution; all central valuations and source-supported market-based upper bounds are below its offer. DCF high scenarios can exceed it; Q2 is separate. No investment rating adopted.",
+    "decision_note": "M04: both offers exceed all four base valuations. J. Ito also exceeds premium, precedent and SOTP upper benchmarks (and full SOTP case stress grid) but not all illustrative DCF scenarios. Conditional on closing, J. Ito provides higher proceeds and stronger valuation coverage. Q2 feasibility unresolved.",
     "decision_policy": {
       "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
       "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
@@ -637,6 +637,167 @@
         }
       ],
       "limitation": "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here."
+    },
+    {
+      "id": "04",
+      "title": "Valuation triangulation and reverse market benchmarks",
+      "parents": [
+        "01",
+        "03"
+      ],
+      "method": "Premium valuation=P0*(1+premium). Transaction equity/share=(EBITDA*multiple-net debt)*1000/shares_m. SOTP equity/share=(sum(segment EBITDA*multiple)-net debt)*1000/shares_m. Reverse implied transaction multiple=(offer*shares_m/1000+net debt)/EBITDA. Required overseas multiple=(offer-implied EV minus other segment EV)/overseas EBITDA. Use case-reported DCF grid endpoints, not estimated confidence bounds.",
+      "inputs": {
+        "unaffected_price_jpy": 1801,
+        "offer_jpy_per_share": {
+          "ACT": 2809,
+          "Ito": 3405
+        },
+        "shares_m": 2604.6,
+        "net_debt_jpy_bn": 2900,
+        "fy24_forecast_ebitda_jpy_bn": 1102,
+        "segment_ebitda_jpy_bn": [
+          355,
+          655,
+          55,
+          37
+        ],
+        "base_segment_multiples": [
+          7,
+          9.5,
+          5,
+          4.5
+        ],
+        "premium_range_pct": [
+          15,
+          34,
+          50
+        ],
+        "transaction_multiple_range": [
+          6,
+          8.5,
+          10
+        ],
+        "analyst_domestic_range": [
+          6,
+          7
+        ],
+        "analyst_overseas_range": [
+          6.6,
+          10.2
+        ],
+        "stress_grid_high": [
+          8,
+          12
+        ]
+      },
+      "outputs": {
+        "ranges": [
+          {
+            "method": "Acquisition premium",
+            "low": 2071.1499999999996,
+            "base": 2413.34,
+            "high": 2701.5,
+            "definition": "Japanese public-company acquisition premium interquartile range 15–50%; food/beverage median 34%",
+            "source": "Case p.10, Exhibit 8",
+            "ACT_premium_to_base_pct": 16.39470609197211,
+            "Ito_premium_to_base_pct": 41.09077046748488
+          },
+          {
+            "method": "Precedent transactions",
+            "low": 1425.1708515702987,
+            "base": 2482.91484297013,
+            "high": 3117.5612378100286,
+            "definition": "Broader retail food/automotive industry median range 6–10x; case base 8.5x; ACT four-deal median 8.3x",
+            "source": "Case p.11, Exhibit 9",
+            "ACT_premium_to_base_pct": 13.133159115509496,
+            "Ito_premium_to_base_pct": 37.13720426782123
+          },
+          {
+            "method": "SOTP",
+            "low": 1533.6328035014974,
+            "base": 2399.216770329417,
+            "high": 2575.2514781540353,
+            "definition": "Domestic analyst 6–7x and overseas analyst 6.6–10.2x; other segments held at case base multiples; case full grid is a distinct stress",
+            "source": "Case p.11, Exhibit 10",
+            "ACT_premium_to_base_pct": 17.079875180028804,
+            "Ito_premium_to_base_pct": 41.92131541046569
+          },
+          {
+            "method": "DCF",
+            "low": 1168,
+            "base": 2412.10002175366,
+            "high": 4123,
+            "definition": "Full case illustrative grid: revenue growth 0–4%, EBIT margin 3.5–6.5%, WACC 5%, terminal growth 1%; August 31 valuation",
+            "source": "Exhibit 11 p.23; M03",
+            "ACT_premium_to_base_pct": 16.454540635416247,
+            "Ito_premium_to_base_pct": 41.16330041423721
+          }
+        ],
+        "bids": [
+          {
+            "bidder": "ACT",
+            "offer_jpy_per_share": 2809,
+            "unaffected_premium_pct": 55.968906163242636,
+            "implied_ev_jpy_bn": 10216.3214,
+            "implied_ev_ebitda": 9.270709074410163,
+            "required_overseas_multiple_by_domestic": [
+              {
+                "domestic_multiple": 6,
+                "overseas_multiple": 11.671483053435116
+              },
+              {
+                "domestic_multiple": 7,
+                "overseas_multiple": 11.129498320610688
+              },
+              {
+                "domestic_multiple": 8,
+                "overseas_multiple": 10.58751358778626
+              }
+            ]
+          },
+          {
+            "bidder": "J. Ito",
+            "offer_jpy_per_share": 3405,
+            "unaffected_premium_pct": 89.06163242642977,
+            "implied_ev_jpy_bn": 11768.663,
+            "implied_ev_ebitda": 10.679367513611616,
+            "required_overseas_multiple_by_domestic": [
+              {
+                "domestic_multiple": 6,
+                "overseas_multiple": 14.041470229007635
+              },
+              {
+                "domestic_multiple": 7,
+                "overseas_multiple": 13.499485496183206
+              },
+              {
+                "domestic_multiple": 8,
+                "overseas_multiple": 12.95750076335878
+              }
+            ]
+          }
+        ],
+        "ACT_precedent_median_value_jpy_per_share": 2398.2953236581434,
+        "sotp_full_grid_max_jpy_per_share": 3164.2094755432695,
+        "Ito_incremental_offer_jpy_per_share": 596,
+        "Ito_premium_to_ACT_pct": 21.21751512993948
+      },
+      "status": "adopted_as_conditional_Q1_diagnostic",
+      "validation": "Independent formula calculations reproduce workbook cached outputs and rounded case base benchmarks; source ranges reconciled to narrative p.10–11 rather than arbitrary grid endpoints. Standalone workbook formula outputs and rendered preview inspected; no modification to Member B workbook. Source notes included in cells, not comments.",
+      "artifact": "3382.T_Q1_Valuation_Triangulation.xlsx",
+      "source": [
+        {
+          "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+          "locator": "Table B p.10; acquisition premium range p.10 and Exhibit 8 p.20; transaction and analyst multiple ranges p.11 and Exhibits 9–10 pp.21–22; DCF Exhibit 11 p.23",
+          "role": "Reported historical deal and analyst benchmarks, source financials and sensitivity grid"
+        },
+        {
+          "title": "Course workbook FINA5220_Assignment_5_Q3.xlsx",
+          "locator": "Ex 8 Price Premia, Ex 9 Multiples, Ex 10 SoTP Valuation, Ex 11 DCF Valuation",
+          "role": "Cross-check base-case values; original group workbook unchanged"
+        }
+      ],
+      "limitation": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation."
     }
   ]
 }
