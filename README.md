@@ -57,3 +57,27 @@ Use `model/<TICKER>.json` and `pitch/<TICKER>.json`. The `records` map is the lo
 `source.role` distinguishes primary, secondary, unclassified and lineage. `source.verification` describes inspection in the current migration, not a claim of original authenticity. Use `record.lineage` for internal artifact references; external source references belong in `record.sources`. A bibliographic source without a working URL is permitted. Inherited values remain unverified until matched to originating evidence; legacy source lists are not independent verification. `assessment` records the five tests for the candidate contents and their tested base commit; Git identifies the exact resulting revision. Do not interpret the presence of payload or a successful commit as passing the rules.
 
 The prior v1 standard remains available in Git at `99a124bf42777c615d76db1b6cc21d5d694e2729`. The legacy branches remain unchanged. Migration proceeds per ticker; a partial migration must explicitly state the missing tests and evidence. No rating or forecast is adopted by this structural revision.
+
+## Second migration — 11 December 2026
+
+The five-rule standard supersedes the previous indexing-only migration. Six canonical files now contain 176 records, each with an embedded analytical payload. The test baseline for the following results is `e61c69bdf1acc0c9051f4a3fea2d12b07d30a02d`. This is **partial acceptance, not complete migration under Rules 1–5**.
+
+| Ticker | Restored model records | Restored pitch records | Independent numerical checks |
+|---|---:|---:|---:|
+| WIX | 24 | 33 | 1 guidance target; 15 Python scripts and 76/76 CSV hashes |
+| ODFL | 39 | 56 | 20 |
+| 3382.T | 9 | 15 | 9 |
+
+Read-back equality checks found zero discrepancies in the 383 WIX input definitions and 22 calculation-source blocks, the 38 ODFL module input/output structures and methods, and the eight 3382.T module input/output structures and methods. All 105 extracted WIX module tables, 54 ODFL standalone exhibits and 14 3382.T standalone exhibits are included. The WIX native pipeline is self-contained: extract the embedded 15 scripts and 11 seeds, execute in recorded order, and regenerate all 76 archived CSVs (7,785 rows) without external data. Its payload was replayed in a clean directory and verified exactly against the committed payload. Thirty selected numerical checks across all tickers passed, maximum absolute discrepancy 3.19e-12 in the tested units. The complete historical HTML engines and original workbook deliverables have not been reconstructed.
+
+Groundedness: three scoped primary-source checks were performed (WIX FY2025 Form 20-F premium subscriptions, ODFL FY2025 Form 10-K shipment counts, 3382.T September 2024 issuer board letter initial USD bid). Their bibliographic details and exact scope are in `primary-check-20261211`; all other inherited references remain unverified. No new forecast, rating, or historical conclusion adopted. External source roles do not imply that the source was inspected. Legacy locations remain analytical lineage only.
+
+| Rule | Status | Outstanding condition |
+|---|---|---|
+| Completeness | Fail | Earlier WIX HTML revisions, original ODFL engines and original workbook/case material remain unavailable or unreplayed. |
+| Groundedness | Unverified | Material premise-by-premise primary evidence verification incomplete. |
+| Separation | Unverified | No independent isolated reviewer. |
+| Compactness | Unverified | Retention and removal tests follow successful reconstruction; lossless record-per-line serialization applied. |
+| Accessibility | Unverified | Schema/links and retrieval checked, complete static/interactive output reproduction not demonstrated. |
+
+Do not delete the legacy branches or original repositories. The current main branch is a more complete research memory, but missing original source artifacts and unverified material evidence must remain explicit. Neo16 Rule 2 still references the prior repository; the five rules govern this repository. Amend that separate project instruction if authorized.
