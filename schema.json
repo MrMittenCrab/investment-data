@@ -1,10 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Investment research memory record v1",
+  "title": "Investment research memory record v2 (v1 retained for historical compatibility)",
   "type": "object",
   "properties": {
     "schema_version": {
-      "const": 1
+      "enum": [
+        1,
+        2
+      ]
     },
     "ticker": {
       "type": "string",
@@ -47,6 +50,59 @@
       "additionalProperties": {
         "$ref": "#/$defs/source"
       }
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tested_base_commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "object",
+          "required": [
+            "completeness",
+            "groundedness",
+            "separation",
+            "compactness",
+            "accessibility"
+          ],
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "status",
+              "evidence"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "pass",
+                  "fail",
+                  "unverified",
+                  "not_applicable"
+                ]
+              },
+              "evidence": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "tolerances": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "tested_base_commit",
+        "scope",
+        "rules",
+        "tolerances"
+      ]
     }
   },
   "required": [
@@ -99,6 +155,41 @@
           }
         }
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": 2
+          }
+        },
+        "required": [
+          "schema_version"
+        ]
+      },
+      "then": {
+        "required": [
+          "assessment",
+          "sources"
+        ],
+        "properties": {
+          "sources": {
+            "additionalProperties": {
+              "required": [
+                "role",
+                "verification"
+              ]
+            }
+          },
+          "records": {
+            "additionalProperties": {
+              "required": [
+                "evidence_status"
+              ]
+            }
+          }
+        }
+      }
     }
   ],
   "$defs": {
@@ -128,6 +219,39 @@
         "as_of": {
           "type": "string",
           "format": "date"
+        },
+        "role": {
+          "enum": [
+            "lineage",
+            "primary",
+            "secondary",
+            "unclassified"
+          ]
+        },
+        "institution": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "publication_date": {
+          "type": "string"
+        },
+        "period": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "verification": {
+          "enum": [
+            "unverified",
+            "inspected",
+            "not_applicable"
+          ]
+        },
+        "note": {
+          "type": "string"
         }
       },
       "required": [
@@ -168,6 +292,35 @@
           "not": {
             "required": [
               "url"
+            ]
+          }
+        },
+        {
+          "required": [
+            "title"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "url"
+                ]
+              },
+              {
+                "required": [
+                  "repo"
+                ]
+              },
+              {
+                "required": [
+                  "commit"
+                ]
+              },
+              {
+                "required": [
+                  "path"
+                ]
+              }
             ]
           }
         }
@@ -282,6 +435,14 @@
         "tolerance": {
           "type": "number",
           "minimum": 0
+        },
+        "evidence_status": {
+          "enum": [
+            "unverified",
+            "partially_verified",
+            "verified",
+            "not_applicable"
+          ]
         }
       },
       "required": [
@@ -464,6 +625,28 @@
         "change": {
           "type": "string",
           "minLength": 1
+        },
+        "payload": {
+          "type": "object",
+          "minProperties": 1,
+          "description": "Self-contained analytical content: structured original inputs, equations or executable calculation logic, output benchmarks, data arrays with column definitions, chart series/axes, revision context. No external reconstruction dependencies."
+        },
+        "lineage": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence_status": {
+          "enum": [
+            "unverified",
+            "partially_verified",
+            "verified",
+            "not_applicable"
+          ]
         }
       },
       "required": [
