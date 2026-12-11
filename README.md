@@ -1,6 +1,6 @@
 # Investment Data — Research Memory Rules
 
-**Standard:** v1.0 (proposed) · 11 December 2026
+**Standard:** v1.0 · 11 December 2026 (initial archive-backed migration; full recoverability tests outstanding)
 
 **Objective.** Preserve the minimum sufficient research context from which a new investigator can recover, verify, revise and present previous investment models and pitches without the originating conversations. Optimize retrieval cost and intellectual continuity, not the appearance or executability of the storage file.
 
@@ -151,7 +151,7 @@ Suggested commit message: `WIX guidance-stress r2: revise persistence; reconcile
 
 ## One-time migration plan (audited 11 December 2026)
 
-The two existing private repositories contain 77 files at the observed heads; `investment-data/main` was not accessible (404), so creation and migration remain pending. A 404 does not establish whether the repo exists outside the connector's permissions.
+The two original private repositories contain 77 files at the audited heads. Both original histories are preserved on `legacy-model` and `legacy-pitch`; initial compact migration of all three tickers is committed on `main`. The following bootstrap instructions are retained for recovery/reference, not for repetition. Full recoverability acceptance remains outstanding.
 
 | Legacy repository | Observed main commit | Inventory |
 |---|---|---|
@@ -205,4 +205,17 @@ After all three tickers are accepted, revise the stored Neo16 Rule 2 to point to
 
 ## Pilot evidence and limits
 
-The downloadable standard bundle contains two examples, `examples/model/WIX.json` and `examples/pitch/WIX.json`. They cover only the original v0.15 conditional guidance stress submodel and a corresponding historical pitch decision. Both validate against the schema; five malformed examples (missing predecessor, unknown non-null input, missing method, wrong component type, extraneous field) were rejected. Their source IDs and current-snapshot cross-record links resolve. Recomputed original full-precision reference exit ($77.0265887270), guidance-only exit ($69.4906763421) and stressed target ($43.9706186227); reference and target matched the original archived CSVs within 1e-10 USD/share. Sequential re-rating accounts for 77.2025678% of the reference-to-target decline. This is not empirical validation, a new rating, or proof that all Wix models can be reconstructed from the sample. Upstream calculations are referenced to the original ZIP. Complete history traversal and full-ticker migration have not been tested. No GitHub changes were made for this standard; neither legacy repository nor the Neo16 rules have been altered.
+The downloadable standard bundle contains two examples, `examples/model/WIX.json` and `examples/pitch/WIX.json`. They cover only the original v0.15 conditional guidance stress submodel and a corresponding historical pitch decision. Both validate against the schema; five malformed examples (missing predecessor, unknown non-null input, missing method, wrong component type, extraneous field) were rejected. Their source IDs and current-snapshot cross-record links resolve. Recomputed original full-precision reference exit ($77.0265887270), guidance-only exit ($69.4906763421) and stressed target ($43.9706186227); reference and target matched the original archived CSVs within 1e-10 USD/share. Sequential re-rating accounts for 77.2025678% of the reference-to-target decline. This is not empirical validation, a new rating, or proof that all Wix models can be reconstructed from the sample. Upstream calculations are referenced to the original ZIP. Complete history traversal and full-ticker migration have not been tested. At the time of the pilot, no GitHub changes had been made. The migration status below supersedes that historical statement; neither original repository nor the Neo16 rules have been altered.
+
+
+## Migration status — 11 December 2026
+
+Initial archive-backed registration is complete for WIX, ODFL and 3382.T. The six canonical files are now present on `main`. The legacy histories remain reachable at their original heads. This is a compact, source-linked migration, not a declaration that all original computations are recoverable without consulting their dependencies.
+
+| Ticker | Model records | Pitch records | Migration commit | Validation scope |
+|---|---:|---:|---|---|
+| WIX | 24 | 8 | `0da869386548726e67ab3f69fb2b9e05f37a023c` | Guidance stress target reproduced; all 25 prior HTML modules mapped; original Python pipeline and archive retained. |
+| 3382.T | 9 | 15 | `989fa5dab3aef1e675afcbf91fb3c69b2f29a1e6` | All eight modules and 14 exhibits mapped; two completion-probability threshold checks reproduced. |
+| ODFL | 39 | 56 | `5cff52864481f4c200cc4d5c4f5dd268384097a3` | M01–M38 and all 54 exhibits mapped; 13 selected CAPM, decision boundary, Part B/C reconciliation, OLS and two-carrier share checks passed. |
+
+All six files were checked against schema constraints and read back from their commits. Original datasets, detailed output grids and source implementations remain at pinned legacy locators where not inlined. ODFL M06, M09, M15, M16, M17, M28 and M32 have benchmarks not inlined; WIX v07-valuation, v07-comparables and v07-risk also require additional extraction. ODFL scalar units were selected from legacy field names where reasonably identifiable; exact original units, definitions, classification and scenario basis must be reviewed against the referenced source before reuse. Relevant model links on pitch exhibits are contextual links, not proof of the exact generation version. Historical workbook/HTML availability and full executable replay remain incomplete. Do not promote any model or pitch to a validated principal based on this migration. Keep both legacy branches and original repositories; use compact records as retrieval entry points and original sources for unmigrated detail. Neo16 Rule 2 has not yet been revised.
