@@ -1433,7 +1433,7 @@
     },
     "standalone-ebit-margin-thresholds": {
       "type": "evidence",
-      "rev": 2,
+      "rev": 3,
       "as_of": "2024-11-18",
       "title": "Reverse DCF margin",
       "status": "historical",
@@ -1446,18 +1446,64 @@
         }
       ],
       "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
       ],
-      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
-      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "previous": "8845acf854fafaac01fc1ab9bda5453922b91304",
+      "change": "Embed original exhibit data and definition.",
       "evidence_status": "unverified",
       "lineage": [
         "exhibit-standalone-ebit-margin-thresholds"
+      ],
+      "payload": {
+        "definition": "Historical actual EBIT margins and case reverse-DCF EBIT margin thresholds at 1% revenue growth and 5% WACC.",
+        "data": [
+          {
+            "label": "1H FY2024 actual",
+            "ebit_margin_pct": 3.0982676926349852
+          },
+          {
+            "label": "FY2023 actual",
+            "ebit_margin_pct": 4.657082487741848
+          },
+          {
+            "label": "Case DCF forecast",
+            "ebit_margin_pct": 5
+          },
+          {
+            "label": "ACT offer equivalent",
+            "ebit_margin_pct": 5.517933514730912,
+            "offer_jpy_per_share": 2809
+          },
+          {
+            "label": "J. Ito offer equivalent",
+            "ebit_margin_pct": 6.295682045087434,
+            "offer_jpy_per_share": 3405
+          }
+        ],
+        "finding": "ACT requires 5.52% EBIT margin; J. Ito requires 6.30%, versus FY2023 4.66%.",
+        "sources": [
+          {
+            "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+            "locator": "Table B p.10, Exhibit 3 p.15, Exhibit 9 p.21, Exhibit 11 p.23; case revision 2026-01-26",
+            "role": "Source offers, historical performance, forecast and valuation convention"
+          },
+          {
+            "title": "FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 3 S&i Inc Statement E30:F30; Ex 9 Multiples F9; Ex 11 DCF Valuation D9:D32 and E8:I26",
+            "role": "Exact workbook data and formulas"
+          }
+        ],
+        "limitations": "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here.",
+        "model_module": "03"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "standalone-threshold-revenue-growth": {
       "type": "evidence",
-      "rev": 2,
+      "rev": 3,
       "as_of": "2024-11-18",
       "title": "Reverse DCF revenue growth",
       "status": "historical",
@@ -1470,18 +1516,72 @@
         }
       ],
       "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
       ],
-      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
-      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "previous": "8845acf854fafaac01fc1ab9bda5453922b91304",
+      "change": "Embed original exhibit data and definition.",
       "evidence_status": "unverified",
       "lineage": [
         "exhibit-standalone-threshold-revenue-growth"
+      ],
+      "payload": {
+        "definition": "Required EBIT margin at each specified forecast revenue growth rate, case WACC 5% and terminal growth 1%.",
+        "data": [
+          {
+            "revenue_growth_pct": 0,
+            "ACT_required_ebit_margin_pct": 5.7207898927758665,
+            "Ito_required_ebit_margin_pct": 6.527130875266273,
+            "case_margin_dcf_jpy_per_share": 2276.2343519392825
+          },
+          {
+            "revenue_growth_pct": 1,
+            "ACT_required_ebit_margin_pct": 5.517933514730912,
+            "Ito_required_ebit_margin_pct": 6.295682045087434,
+            "case_margin_dcf_jpy_per_share": 2412.100021753662
+          },
+          {
+            "revenue_growth_pct": 2,
+            "ACT_required_ebit_margin_pct": 5.3236549211792035,
+            "Ito_required_ebit_margin_pct": 6.074020031599404,
+            "case_margin_dcf_jpy_per_share": 2551.927369164615
+          },
+          {
+            "revenue_growth_pct": 3,
+            "ACT_required_ebit_margin_pct": 5.137544018921839,
+            "Ito_required_ebit_margin_pct": 5.861676939278936,
+            "case_margin_dcf_jpy_per_share": 2695.7939393820247
+          },
+          {
+            "revenue_growth_pct": 4,
+            "ACT_required_ebit_margin_pct": 4.959211835190905,
+            "Ito_required_ebit_margin_pct": 5.658208969942442,
+            "case_margin_dcf_jpy_per_share": 2843.778034154406
+          }
+        ],
+        "finding": "At 4% growth, the ACT threshold is 4.96% while J. Ito still requires 5.66%.",
+        "sources": [
+          {
+            "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+            "locator": "Table B p.10, Exhibit 3 p.15, Exhibit 9 p.21, Exhibit 11 p.23; case revision 2026-01-26",
+            "role": "Source offers, historical performance, forecast and valuation convention"
+          },
+          {
+            "title": "FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 3 S&i Inc Statement E30:F30; Ex 9 Multiples F9; Ex 11 DCF Valuation D9:D32 and E8:I26",
+            "role": "Exact workbook data and formulas"
+          }
+        ],
+        "limitations": "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here.",
+        "model_module": "03"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "standalone-threshold-wacc": {
       "type": "evidence",
-      "rev": 2,
+      "rev": 3,
       "as_of": "2024-11-18",
       "title": "Reverse DCF WACC",
       "status": "historical",
@@ -1494,18 +1594,66 @@
         }
       ],
       "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
       ],
-      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
-      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "previous": "8845acf854fafaac01fc1ab9bda5453922b91304",
+      "change": "Embed original exhibit data and definition.",
       "evidence_status": "unverified",
       "lineage": [
         "exhibit-standalone-threshold-wacc"
+      ],
+      "payload": {
+        "definition": "Required EBIT margin at illustrative WACC rates, forecast revenue growth and terminal growth both 1%.",
+        "data": [
+          {
+            "wacc_pct": 4.5,
+            "ACT_required_ebit_margin_pct": 4.890929314400848,
+            "Ito_required_ebit_margin_pct": 5.573085397780131,
+            "case_margin_dcf_jpy_per_share": 2904.2950947751783
+          },
+          {
+            "wacc_pct": 5,
+            "ACT_required_ebit_margin_pct": 5.517933514730912,
+            "Ito_required_ebit_margin_pct": 6.295682045087434,
+            "case_margin_dcf_jpy_per_share": 2412.100021753662
+          },
+          {
+            "wacc_pct": 5.5,
+            "ACT_required_ebit_margin_pct": 6.142037810341054,
+            "Ito_required_ebit_margin_pct": 7.014929062794419,
+            "case_margin_dcf_jpy_per_share": 2029.2298590457772
+          },
+          {
+            "wacc_pct": 6,
+            "ACT_required_ebit_margin_pct": 6.7632718178386275,
+            "Ito_required_ebit_margin_pct": 7.730860832513629,
+            "case_margin_dcf_jpy_per_share": 1722.8880376966613
+          }
+        ],
+        "finding": "At 4.5% WACC, case margin suffices to exceed ACT but not J. Ito. A higher WACC increases both thresholds.",
+        "sources": [
+          {
+            "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+            "locator": "Table B p.10, Exhibit 3 p.15, Exhibit 9 p.21, Exhibit 11 p.23; case revision 2026-01-26",
+            "role": "Source offers, historical performance, forecast and valuation convention"
+          },
+          {
+            "title": "FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 3 S&i Inc Statement E30:F30; Ex 9 Multiples F9; Ex 11 DCF Valuation D9:D32 and E8:I26",
+            "role": "Exact workbook data and formulas"
+          }
+        ],
+        "limitations": "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here.",
+        "model_module": "03"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "valuation-football-field": {
       "type": "evidence",
-      "rev": 2,
+      "rev": 3,
       "as_of": "2024-11-18",
       "title": "Valuation triangulation",
       "status": "historical",
@@ -1518,13 +1666,89 @@
         }
       ],
       "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
       ],
-      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
-      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "previous": "8845acf854fafaac01fc1ab9bda5453922b91304",
+      "change": "Embed original exhibit data and definition.",
       "evidence_status": "unverified",
       "lineage": [
         "exhibit-valuation-football-field"
+      ],
+      "payload": {
+        "definition": "Each valuation range uses its distinct source-based benchmark or illustrative DCF grid; central values and live offer prices in JPY/share, case common comparison date.",
+        "data": {
+          "valuations": [
+            {
+              "method": "Acquisition premium",
+              "low": 2071.1499999999996,
+              "base": 2413.34,
+              "high": 2701.5,
+              "range_basis": "25th–75th percentiles of four-week premiums for Japanese public acquisitions in case p.10 (15%–50%); base is 34% food and beverage retail median.",
+              "kind": "transaction benchmark",
+              "ACT_premium_to_base_pct": 16.39470609197211,
+              "Ito_premium_to_base_pct": 41.09077046748488
+            },
+            {
+              "method": "Precedent transactions",
+              "low": 1425.1708515702987,
+              "base": 2482.91484297013,
+              "high": 3117.5612378100286,
+              "range_basis": "Case p.11 broader retail-food and automotive-retail industry median multiples 6–10x; base Exhibit 9 8.5x.",
+              "kind": "transaction benchmark",
+              "ACT_premium_to_base_pct": 13.133159115509496,
+              "Ito_premium_to_base_pct": 37.13720426782123
+            },
+            {
+              "method": "SOTP",
+              "low": 1533.6328035014974,
+              "base": 2399.216770329417,
+              "high": 2575.2514781540353,
+              "range_basis": "Case p.11 analyst domestic 6–7x and overseas 6.6–10.2x; other segment multiples held at Exhibit 10 base.",
+              "kind": "standalone segment valuation",
+              "ACT_premium_to_base_pct": 17.079875180028804,
+              "Ito_premium_to_base_pct": 41.92131541046569
+            },
+            {
+              "method": "DCF",
+              "low": 1168,
+              "base": 2412.100021753662,
+              "high": 4123,
+              "range_basis": "Exhibit 11 full illustrative operating sensitivity grid (0–4% annual revenue growth; 3.5–6.5% EBIT margin); rounded source endpoints, 5% WACC and 1% terminal growth.",
+              "kind": "standalone intrinsic valuation; illustrative stress range",
+              "ACT_premium_to_base_pct": 16.454540635416137,
+              "Ito_premium_to_base_pct": 41.16330041423708
+            }
+          ],
+          "offers": [
+            {
+              "bidder": "ACT",
+              "offer_jpy_per_share": 2809
+            },
+            {
+              "bidder": "J. Ito",
+              "offer_jpy_per_share": 3405
+            }
+          ]
+        },
+        "finding": "J. Ito, conditional on equal successful execution; all central valuations and source-supported market-based upper bounds are below its offer. DCF high scenarios can exceed it; Q2 is separate.",
+        "sources": [
+          {
+            "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+            "locator": "Table B p.10; pp.10–11 benchmark ranges; Exhibits 8–11 pp.20–23; revision 2026-01-26",
+            "role": "Historical offers, comparable transaction metrics, analyst segment multiples, DCF stress scenarios"
+          },
+          {
+            "title": "FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 8 Price Premia F7:F9; Ex 9 Multiples F8:F15; Ex 10 SoTP Valuation E9:G19; Ex 11 DCF Valuation D32",
+            "role": "Stored source inputs and valuation output reconciliation"
+          }
+        ],
+        "limitations": "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here.",
+        "model_module": "04"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "assignment-decision": {
@@ -1751,8 +1975,8 @@
     "tolerances": "Absolute 1e-8 JPY/share for reconstructed DCF; 1e-10 for relative probability thresholds.",
     "rules": {
       "completeness": {
-        "status": "fail",
-        "evidence": "10 of 14 full exhibit datasets embedded in this intermediate commit; remaining four pending."
+        "status": "unverified",
+        "evidence": "All 14 standalone exhibits now embed original data and analytical definitions; assignment decision embedded. Original case/workbook and full reconstruction/rendering acceptance tests outstanding."
       },
       "groundedness": {
         "status": "unverified",
