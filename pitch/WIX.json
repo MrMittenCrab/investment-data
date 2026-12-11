@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "ticker": "WIX",
+  "kind": "pitch",
+  "principal": null,
+  "records": {
+    "v07-thesis": {
+      "type": "pitch",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "WIX · Speculative short",
+      "status": "historical",
+      "text": "AI enables low-cost website substitutes, weakening Wix’s highest-margin subscription business while its replacement, Base44, requires continued investment.\nClass recommendation: speculative short, December 2027 horizon. The central evidence is the product-by-product comparison: $204 for Wix Light versus about $11 for an independent basic site with existing AI access. Even with a $60 infrastructure allowance, the alternative remains substantially cheaper. Complex commerce is more defensible.\nThe target assumes $350m adjusted FCF guidance, 50% persistence of the modeled miss into 2028 core economic cash flow and 6× core FCFF / 4× Base44 ARR at exit by default. It is not a probability-weighted fair value. Comparable and hybrid DCF estimates disagree; oppose an unrestricted trade without better underwriting or executable defined-risk premiums. The severe bear case is a financing stress test, not a liquidation estimate.",
+      "sources": [
+        "legacy-v07-thesis"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations."
+      ],
+      "change": "Initial encoding of 2026-11-20-v0.7.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-product-exposure",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-forecast",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "guidance-stress",
+          "rev": 1,
+          "output": "target-price"
+        }
+      ]
+    },
+    "v07-product-map": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "I.A · Product substitution and pricing",
+      "status": "historical",
+      "text": "AI and independent infrastructure can replace basic website subscriptions at a fraction of Wix’s price; complex commerce remains more defensible.\nWix helps individuals, businesses and agencies create, host and operate websites. Creative Subscriptions sells recurring site bundles; Business Solutions sells additional services including payments and marketing. The live demo establishes creation feasibility, not full commercial parity. The relevant competitor is an AI-assisted stack, compared against Wix’s own AI-enabled offerings.\nFull online store fees and features vary; $371.17/year for Workers + Supabase + domain is only a backend budget, not Business Elite parity. An existing ChatGPT subscription is assumed; add $240/year if a dedicated Plus subscription is required, or $20 for each incremental month subscribed. Free static assets remain subject to platform limits; independent backend operation, monitoring and security cost additional resources.",
+      "sources": [
+        "legacy-v07-product-map"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations."
+      ],
+      "change": "Initial encoding of 2026-11-20-v0.7."
+    },
+    "v07-substitution": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "I.D · Adoption evidence and defenses",
+      "status": "historical",
+      "text": "AI adoption exposes DIY economics even if Wix retains professional and infrastructure workflows.\nFor a user who can describe site requirements to ChatGPT/Codex or Cursor, the cost of translating requirements into HTML, CSS and JavaScript has fallen. The relevant alternative includes hosting, domains, maintenance and business infrastructure, not just code generation. Compare equivalent requirements with Wix Harmony, which is also AI-assisted.\nGeneralized annual cost: C = P + wH + M + L",
+      "sources": [
+        "legacy-v07-substitution"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations."
+      ],
+      "change": "Initial encoding of 2026-11-20-v0.7."
+    },
+    "v07-base44-capability": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "II.A · Differentiation",
+      "status": "historical",
+      "text": "Base44’s advantages in accessibility and simple builds face convergence by more general-purpose rivals.\nEarlier complex-app results suggest weaker engineering, while the simpler CRM benchmark shows near-equivalent functionality at a lower build cost and time. These are different tasks, not a time series. Both predate or do not explicitly evaluate Base 1.\nThe complex benchmark has just three prompts per platform and two authors affiliated with a competing platform; the CRM benchmark is one prompt with nine scored runs. Neither comparison establishes current relative performance after Base 1.",
+      "sources": [
+        "legacy-v07-base44-capability"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations."
+      ],
+      "change": "Initial encoding of 2026-11-20-v0.7."
+    },
+    "thesis-postmortem": {
+      "type": "review",
+      "rev": 1,
+      "as_of": "2026-12-03",
+      "title": "WIX · Thesis post-mortem",
+      "status": "historical",
+      "text": "POST-MORTEM / EVIDENCE CUTOFF\nThe original short has moved against the market price, but its fundamental catalyst has not occurred. A newly disclosed activist position exposed an omitted event risk.\nThis report compares the original November 2026 Wix short thesis with information published through 3 December. It distinguishes realized price performance, new evidence, pre-existing facts, forecast assumptions, and questions that cannot yet be tested. The last verified US closing price is 2 December 2026.\nThe initial recommendation was conditional. No trade execution is documented. Price performance is therefore an observed challenge to the view, not an actual investment loss.",
+      "sources": [
+        "legacy-thesis-postmortem"
+      ],
+      "limits": [
+        "Historical workpaper formulas and tables preserved; no independent source or full executable model validation."
+      ],
+      "change": "Initial encoding of 2026-12-03.",
+      "links": [
+        {
+          "kind": "pitch",
+          "id": "v07-thesis",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "market-implied-expectations",
+          "rev": 1
+        }
+      ],
+      "outputs": {
+        "price-dec2": {
+          "value": 67.08,
+          "unit": "USD/share",
+          "basis": "Dec 2 2026 close",
+          "class": "observed",
+          "sources": [
+            "legacy-thesis-postmortem"
+          ]
+        },
+        "hypothetical-return": {
+          "value": -13.22,
+          "unit": "%",
+          "basis": "Hypothetical unhedged short from Nov19; no execution",
+          "class": "derived",
+          "sources": [
+            "legacy-thesis-postmortem"
+          ]
+        }
+      }
+    },
+    "conditional-short": {
+      "type": "pitch",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Original conditional short decision",
+      "status": "historical",
+      "text": "AI lowers the cost of basic website creation, threatening higher-margin core subscriptions; Base44 growth may absorb shareholder cash through customer acquisition and development; economic FCF and financial flexibility may deteriorate. Catalyst: FY2026 results and FY2027 guidance, anticipated Feb–Mar 2027; guidance below $350m for persistent competitive spending. Horizon: December 2027. Original price anchors $59.25 (Nov 19) and $63.54 (class reference Nov 18); no execution established. Selected stress input and exit multiples were not validated; comparable and intrinsic estimates diverged.",
+      "links": [
+        {
+          "kind": "pitch",
+          "id": "v07-thesis",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "guidance-stress",
+          "rev": 1,
+          "output": "target-price"
+        },
+        {
+          "kind": "model",
+          "id": "guidance-stress",
+          "rev": 1,
+          "output": "miss-only-price"
+        },
+        {
+          "kind": "model",
+          "id": "guidance-stress",
+          "rev": 1,
+          "output": "rerating-share"
+        },
+        {
+          "kind": "model",
+          "id": "v07-trade",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "original-pitch"
+      ],
+      "limits": [
+        "Historical conditional scenario, not validated or adopted."
+      ]
+    },
+    "research-review": {
+      "type": "review",
+      "rev": 1,
+      "as_of": "2026-12-03",
+      "title": "December evidence and limitations",
+      "status": "historical",
+      "text": "The $44 target required both a cash-flow miss and a lower multiple; ValueAct introduced previously omitted event risk. The operating catalyst remained untested. The December diagnostic models did not constitute an integrated group forecast. Third-party VIC pitch is preserved separately in external_pitch_context; not the user's decision.",
+      "links": [
+        {
+          "kind": "pitch",
+          "id": "conditional-short",
+          "rev": 1
+        },
+        {
+          "kind": "pitch",
+          "id": "thesis-postmortem",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "economic-fcf-reconstruction",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "ai-substitution-core",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "base44-economics-offset",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "market-implied-expectations",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "consolidated-report"
+      ],
+      "limits": [
+        "Only source workpapers retrieved; three user-identified chat titles not independently indexed and full transcripts unavailable.",
+        "Original v0.7 snapshot recovered from line 10 (embedded JSON) with 20 original modules; earlier v0.1–v0.6 variants, standalone pitch MD/HTML and historical CSV/SQLite archives not recovered.",
+        "Original source links preserved as recorded, not re-fetched; historical price and consensus snapshots not refreshed.",
+        "Source scripts preserved as text, not executed; no full browser model replay, independent primary-source validation, or complete dataset recovery. Selected arithmetic checks are not full Neo16 validation.",
+        "Historical research only. The original stress threshold and target remain unvalidated; no new rating or executed trade inferred."
+      ]
+    },
+    "original-pitch-evidence": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Original v0.15 supporting tables and product/competition notes",
+      "status": "historical",
+      "text": "Archived 14 supporting tables include legacy and revised valuation, risk, guidance, forecast bridge, options, comparables, funding and competitive budgets. Original product substitution and competition dilemma Markdown are retained at the source.",
+      "sources": [
+        "v015-pitch-evidence"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "product-led-revaluation",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "original-python-pipeline",
+          "rev": 1
+        }
+      ]
+    }
+  },
+  "sources": {
+    "legacy-v07-thesis": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-thesis]; statements, tables, sources"
+    },
+    "legacy-v07-product-map": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-product-map]; statements, tables, sources"
+    },
+    "legacy-v07-substitution": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-substitution]; statements, tables, sources"
+    },
+    "legacy-v07-base44-capability": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-base44-capability]; statements, tables, sources"
+    },
+    "legacy-thesis-postmortem": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "followup_workpapers[id=thesis-postmortem]; statements, tables, sources"
+    },
+    "original-pitch": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_pitch; original_modules; consolidated_report; limitations"
+    },
+    "consolidated-report": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "consolidated_report; completion_checklist; external_pitch_context; limitations"
+    },
+    "v015-pitch-evidence": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/v0.15-pitch-evidence.json",
+      "locator": "tables (14); product_substitution_markdown; competition_dilemma_markdown; notes"
+    }
+  }
+}

@@ -1,0 +1,1730 @@
+{
+  "schema_version": 1,
+  "ticker": "WIX",
+  "kind": "model",
+  "principal": null,
+  "records": {
+    "v07-product-exposure": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "I.B · Product exposure — forecast driver",
+      "status": "historical",
+      "method": [
+        "A product-specific stress improves the economic basis for revenue losses, but the undisclosed revenue mix and adoption rates still control the valuation.",
+        "Creative Subscriptions generates an estimated 69% of core revenue and 85% of core gross profit. No published mix across Light, Core, Business and Elite is available. The three Creative requirement categories below are assumed revenue allocations, not subscriber shares or disclosed plan mix. Prices establish feasibility, not migration probabilities.",
+        "Loss factor E = sum of each product’s fraction of total core revenue × net conditional loss (after spending retained by Wix, including Headless, downgrades and Wix’s own AI features). Forecast loss = counterfactual core revenue × E × cumulative adoption × realization. Adoption denotes the share engaging with alternatives, not observed churn; realization captures the transition into recognized revenue. Old adoption paths are unchanged.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-product-exposure: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "creative-share": {
+          "value": 69,
+          "unit": "%",
+          "basis": "Estimated core Creative revenue share (rounded)",
+          "class": "estimate",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-product-exposure",
+        "table-v07-product-exposure"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-core",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-exposure",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-core": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "I.C · Core growth and gross profit",
+      "status": "historical",
+      "method": [
+        "Base44 masks a material slowdown in core Wix’s recurring revenue growth.",
+        "Base44 generated an estimated $44.8m of the $64.9m group revenue increase in Q3 (69%), despite accounting for only 8.8% of group revenue. Under alternative monotone growth paths between the disclosed milestones, estimated Q3 core growth ranges from 1.9% to 7.4%; the range is conditional, not a confidence interval.",
+        "Group ARR rose 10.1% from Q4 2025 to Q3 2026; estimated core ARR rose 1.1%. This indicates an underlying slowdown, not established revenue contraction or its cause. Bookings are also ambiguous: assuming Base44 bookings equal 1×, 1.25× or 1.5× its estimated revenue implies Q3 core bookings growth of 2.7%, 0.5% or −1.7%, respectively. Standalone billing data are unavailable.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-core: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "core-yoy": {
+          "value": 4.04,
+          "unit": "%",
+          "basis": "Q3 2026 estimated core revenue YoY",
+          "class": "estimate",
+          "sources": [
+            "legacy-status"
+          ]
+        },
+        "core-revenue": {
+          "value": 520.2,
+          "unit": "USDm",
+          "basis": "Q3 2026 estimated core revenue",
+          "class": "estimate",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-core",
+        "table-v07-core"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated."
+    },
+    "v07-base44-units": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "II.B · Acquisition economics",
+      "status": "historical",
+      "method": [
+        "Base44’s acquisition spending is large relative to gross profit; durable returns require strong retention.",
+        "USD millions. Central allocation assumes $115m quarterly core S&M. Combined Q1 acquisition marketing was about $90m; allocating $30–50m to core Wix leaves $40–60m for Base44. The implied Q1 blended marketing cost per dollar of new ARR is about $0.58–1.00, central $0.79. This is not paid-channel CAC.",
+        "Q1 2026 transcript; Q3 2026 release; Q3 non-GAAP S&M secondary reproduction. Quarterly revenue from ARR interpolation, Q2 margin inferred; standalone costs undisclosed; not operating profit.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-base44-units: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "q3-gp-less-sm": {
+          "value": -41.5,
+          "unit": "USDm",
+          "basis": "Q3 2026 estimated Base44 gross profit less sales and marketing",
+          "class": "estimate"
+        }
+      },
+      "sources": [
+        "legacy-v07-base44-units",
+        "table-v07-base44-units"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated."
+    },
+    "v07-base44-feasibility": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "II.C · Competitive investment",
+      "status": "historical",
+      "method": [
+        "Base44 must improve several unit economics simultaneously to finance product development at attractive margins.",
+        "Base44 reported approximately 300 total employees in November 2026. The following annual budget scenarios use assumed technical headcount and loaded economic compensation, not observed R&D or an identified competitive minimum.",
+        "Permissible budget = Revenue × (gross margin − hurdle) − new ARR × acquisition cost × (1 + uplift)",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-base44-feasibility: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "central-budget": {
+          "value": 66.6,
+          "unit": "USDm/year",
+          "basis": "Central assumed technical staffing and overhead budget",
+          "class": "assumption"
+        }
+      },
+      "sources": [
+        "legacy-v07-base44-feasibility",
+        "table-v07-base44-feasibility"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated."
+    },
+    "v07-funding": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "III.A · Shareholder cash generation",
+      "status": "historical",
+      "method": [
+        "Core deterioration and Base44’s investment needs compress shareholder returns before threatening liquidity.",
+        "Conventional FCF is CFO less company-defined capex before designated management adjustments. SBC is an economic compensation cost, not a current-period cash payment. Keep both measures: debt capacity depends on actual liquidity, while shareholder value depends on the economic cost of compensation.",
+        "Q3 2026 results, nine-month cash flows and SBC reconciliation. FCF less SBC is an analytical proxy, not cash available to repay debt or a GAAP measure.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-funding: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "nine-month-economic-fcf": {
+          "value": 41,
+          "unit": "USDm",
+          "basis": "9M 2026 conventional FCF less SBC (rounded, original pitch table 1)",
+          "class": "derived"
+        }
+      },
+      "sources": [
+        "legacy-v07-funding",
+        "table-v07-funding"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-core",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-exposure",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-base44-feasibility",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-liquidity": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "III.B · Financial flexibility",
+      "status": "historical",
+      "method": [
+        "Debt and contingent acquisition payments constrain capital allocation without establishing imminent distress.",
+        "The $1.6bn tender offer reduced the cash buffer. Debt is measured at principal, and broad liquid assets may include pledged funds. The zero-coupon convertible notes mature in 2030; the bank facility’s March 2027 drawdown deadline is not an established repayment date.",
+        "Q3 results, balance sheet; FY2025 Form 20-F, loan facility, convertibles and acquisition terms. The reported credit agreement excludes specified collateralized borrowing from the debt numerator and nonrecurring payments from FCF. This report does not establish actual covenant headroom.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-liquidity: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "net-debt": {
+          "value": 604.6,
+          "unit": "USDm",
+          "basis": "Sep 30 2026 principal debt less broad liquid assets; rounded original pitch table 1",
+          "class": "derived"
+        }
+      },
+      "sources": [
+        "legacy-v07-liquidity",
+        "table-v07-liquidity"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-funding",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-forecast": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "IV.A · Integrated financial forecast",
+      "status": "historical",
+      "method": [
+        "Core deterioration can overwhelm Base44 growth; the financial consequence is lower economic FCF rather than necessarily lower consolidated revenue.",
+        "Q4 assumes 12% revenue growth, $275m closing Base44 ARR, 16% full-year adjusted FCF margin, $15m Q4 FCF addbacks, $25m additional acquisition payments and $54m SBC. FY2027 consensus revenue snapshot: $2,500m; BofA: $2,520m. Estimates are approximate, not current consensus.",
+        "Core revenue = baseline revenue × (1 − exposure × cumulative adoption × realization). Base44 revenue ≈ average opening and closing ARR.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-forecast: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "fy26-group-revenue": {
+          "value": 2261.6,
+          "unit": "USDm",
+          "basis": "FY2026E original pitch forecast table 1 rounded",
+          "class": "estimate"
+        },
+        "fy26-economic-fcf": {
+          "value": 60.8,
+          "unit": "USDm",
+          "basis": "FY2026E group FCF less SBC, rounded",
+          "class": "estimate"
+        }
+      },
+      "sources": [
+        "legacy-v07-forecast",
+        "table-v07-forecast"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_reference_bear_bull_not_validated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-core",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-product-exposure",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-expectations": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "IV.B · Market expectations",
+      "status": "historical",
+      "method": [
+        "Consensus already recognizes core weakness; the variant perception concerns the durability and magnitude of the expected cash flow recovery.",
+        "BofA estimates core ARR growth at 3–4%, similar to our estimated 3.9%. Selected earlier revisions: March 4 Needham $140→$115; May 13 Wells Fargo cut FY2026/27 FCF by 26%/13%; August 4 Cantor $65→$80 while Evercore $120→$95; November 10 Cantor $90→$80. Aggregator snapshots are not a synchronized point-in-time earnings event study; the FCF definition is unverified.",
+        "BofA Nov 10, Investing.com · BofA core ARR estimate · Simply Wall St snapshots (dynamic page)",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-expectations: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "consensus-fcf": {
+          "value": 408,
+          "unit": "USDm",
+          "basis": "Original captured FY2027 consensus FCF; definition not reverified",
+          "class": "estimate",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-expectations",
+        "table-v07-expectations"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-forecast",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-valuation",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-valuation": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "V.A · Intrinsic and reverse valuation",
+      "status": "historical",
+      "method": [
+        "Reference intrinsic value is below the historical price benchmark, but an attractive short requires a sufficiently pessimistic estimate of core value or Base44 profitability.",
+        "Split SBC by revenue unless an explicit allocation is chosen below. Segment cash flows are unlevered proxies; deduct group one-offs and separate acquisition payments once. Debt principal is deducted in the equity bridge, not in FCFF. Core terminal growth is lower and Base44 discount rate higher in the SOTP; rates are assumed, not measured WACC.",
+        "Terminal value = normalized final cash flow × (1 + g) / (k − g). Negative segment terminal cash flow is retained for the tie-out, not interpreted as a literal negative asset resale value. Group DCF floors negative terminal cash generation at zero; negative common equity is a stress result, not a practical zero-dollar target. Group/segment DCFs use end-2026 timing convention.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-valuation: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "material-output": {
+          "value": null,
+          "unit": "not established",
+          "basis": "Original result benchmark not independently extracted in this migration; retrieve archived code and analytical tables, then reproduce before adoption.",
+          "class": "unknown",
+          "sources": [
+            "table-v07-valuation"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-valuation",
+        "table-v07-valuation"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_valuation_not_validated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-forecast",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-comparables": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "V.B · Comparable valuation",
+      "status": "historical",
+      "method": [
+        "Comparable benchmarks challenge the reference DCF: core Wix may deserve a less punitive multiple, and Base44’s implied ARR multiple is not obviously excessive relative to private marks.",
+        "GoDaddy EV $15.19bn / economic FCFF proxy $1.553bn = 9.78x (FCF after SBC plus $137.4m gross interest × 75%). Yext and Commerce.com are low-growth/turnaround checks; their thin cash flow makes direct multiples unstable. Squarespace’s 2024 $7.2bn take-private at over 20x projected 2025 unlevered FCF is historical, includes control value and predates much AI substitution. Shopify and DigitalOcean excluded from core multiple selection due to different revenue mix.",
+        "Lovable’s 22.2x and Replit’s 9–17x are noncontemporaneous equity funding marks divided by estimated annualized revenue. They may include new cash and preferred rights and are not directly comparable with EV/ARR. Replit November $1bn revenue scale is unaudited and not clearly ARR. Relative margins and retention are unknown. Base44 reference DCF and market-implied EV/ARR are — and —; the latter is — on a 58% run-rate gross-profit proxy.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-comparables: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "material-output": {
+          "value": null,
+          "unit": "not established",
+          "basis": "Original result benchmark not independently extracted in this migration; retrieve archived code and analytical tables, then reproduce before adoption.",
+          "class": "unknown",
+          "sources": [
+            "table-v07-comparables"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-comparables",
+        "table-v07-comparables"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-forecast",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-valuation",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-risk": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "VI · Risk–reward and catalysts",
+      "status": "historical",
+      "method": [
+        "Speculative short for class presentation; comparable-based exits still expose large upside risk and do not establish an attractive unrestricted trade.",
+        "Exit value uses FY2028 core economic FCFF, December 2027 Base44 ARR and net financial claims at December 2027 (cash adjusted for SBC to represent dilution-offset compensation, plus remaining modeled acquisition and operating costs discounted at the common rate). Same forecast and discount-rate inputs flow from IV and V.A. No future fundraising or forced deleveraging is modeled.",
+        "Hybrid DCF uses the bear scenario comparable price in place of the raw DCF stress value; reference and bull use rolled-forward SOTP DCF. It is intentionally not a pure DCF. Constant multiples test operating change without scenario-specific re-rating. Exit multiples are analyst assumptions; no probability calibration. Negative core FCFF is floored at zero before applying an earnings multiple: the bear exit is a zero-core-value stress proxy, not a reliable distressed equity valuation. Negative DCF and funding gaps are diagnostic, not literal targets.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-risk: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "material-output": {
+          "value": null,
+          "unit": "not established",
+          "basis": "Original result benchmark not independently extracted in this migration; retrieve archived code and analytical tables, then reproduce before adoption.",
+          "class": "unknown",
+          "sources": [
+            "table-v07-risk"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-risk",
+        "table-v07-risk"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_risk_incomplete_activism_omitted.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-valuation",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-guidance": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "VII · Earnings catalyst stress test",
+      "status": "historical",
+      "method": [
+        "A durable cash-flow miss and loss of confidence in Base44’s valuation are jointly required for attractive downside under the comparable model.",
+        "Only four heterogeneous events; not market-adjusted and insufficient for a price-response regression. Guidance reaction is not the December 2027 exit price. The June FCF increase alongside revenue weakness and November revenue beat alongside FCF decline demonstrate the importance of both drivers.",
+        "2026-05-13 reaction · 2026-06-08 reaction · 2026-08-04 reaction · 2026-11-10 reaction",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-guidance: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "conditional-target": {
+          "value": 43.97,
+          "unit": "USD/share",
+          "basis": "Historical Dec 2027 stress target (rounded)",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-v07-guidance",
+        "table-v07-guidance"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_stress_not_forecast.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-forecast",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-valuation",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-risk",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-trade": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "VIII · Trade structure and execution",
+      "status": "historical",
+      "method": [
+        "Defined-risk options reduce squeeze exposure, but the historical premiums and valuation disagreement do not yet support execution.",
+        "November 19 historical chain snapshot, page timestamp 12:46 ET, spot $61.80 vs $59.25 closing share-price anchor. Quote latency is unverified; the archived lookup URL contains a different contract identifier, so verify both strikes and executable multi-leg prices with a broker. Quoted spread debit $10.70 leaves only $1.80 maximum profit/share (16.8% on premium); midpoint $6.55 leaves $5.95 (90.8%). Midpoint is not a guaranteed fill. A long put at $18.90 has break-even $43.60; a $10.70 spread breaks even at $51.80. Short stock has unlimited loss; puts and properly maintained spreads have limited premium loss, but early assignment of the lower put can require funding and stock handling.",
+        "Market Chameleon term structure · Stocknear historical chain lookup (verify contract IDs)",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-trade: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "spread-max-profit": {
+          "value": 1.8,
+          "unit": "USD/share",
+          "basis": "Historical bid–ask debit spread, max profit excluding other costs",
+          "class": "derived"
+        }
+      },
+      "sources": [
+        "legacy-v07-trade",
+        "table-v07-trade"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_execution_not_established.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-risk",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-guidance",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-exposure": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Appendix A · Legacy generic exposure",
+      "status": "superseded",
+      "method": [
+        "Disruption threatens Creative Subscriptions, which generates approximately 85% of estimated core gross profit.",
+        "Creative Subscriptions includes website creation, hosting, domains and bundled functionality. Base44 is assumed entirely within Creative; its estimated $50.0m revenue and approximately 58% non-GAAP gross margin are removed from consolidated results. Business Solutions includes $73.1m of transactions and $90.4m of other services. A customer migrating outside Wix may also abandon payments or commerce, so lower direct substitution risk does not imply immunity.",
+        "Core gross margin has remained relatively resilient; the threat is prospective. Replacing high-margin subscription revenue with lower-margin services could reduce gross profit even if total revenue holds up. Standalone operating expenses and cash flow are not identified.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-exposure: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "creative-gross-margin": {
+          "value": 86.3,
+          "unit": "%",
+          "basis": "Estimated Q3 2026 core Creative margin (rounded)",
+          "class": "estimate"
+        }
+      },
+      "sources": [
+        "legacy-v07-exposure",
+        "table-v07-exposure"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status legacy_sensitivity_superseded_by_product_exposure.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-core",
+          "rev": 1
+        }
+      ]
+    },
+    "v07-substitution-cost": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Appendix B · Prototype and cost sensitivity",
+      "status": "historical",
+      "method": [
+        "AI-generated code plus independent services can replace a basic paid Wix site at substantially lower cash cost; the advantage narrows when booking, maintenance and owner time are included.",
+        "Two fictional US businesses define the scope: (A) an informational website with responsive pages, a custom domain, HTTPS, contact by email and traffic measurement; (B) a single-practitioner tutor offering the same features plus multiple paid appointment types, calendar availability, reminders and hosted checkout. No inventory, shopping cart, staff scheduling, customer portal, newsletter or regulated data is required. The comparison takes a new customer’s perspective; migration would require additional time and cost.",
+        "For the defined scope, an independent stack can remove the Wix subscription entirely without recreating Wix’s underlying payment or booking software. This is a narrower and more plausible claim than complete feature parity. Harmony itself supports prompt-based creation, so the difference is the need to pay for the platform, not whether Wix uses AI.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-substitution-cost: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "basic-wix-annual": {
+          "value": 204,
+          "unit": "USD/year",
+          "basis": "Wix Light reference subscription cost",
+          "class": "observed"
+        },
+        "basic-independent": {
+          "value": 11,
+          "unit": "USD/year",
+          "basis": "Approximate independent basic site cost assuming existing AI access",
+          "class": "estimate"
+        }
+      },
+      "sources": [
+        "legacy-v07-substitution-cost",
+        "table-v07-substitution-cost"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated."
+    },
+    "v07-acquisition": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Appendix C · Acquisition and retention bridge",
+      "status": "historical",
+      "method": [
+        "Weaker acquisition volumes are more directly evidenced than rising customer attrition.",
+        "Management attributes fewer gross paid subscription additions to its focus on higher-value users and discontinued regular reporting of subscription counts. In Q1 2026, the new core user cohort was smaller than in Q1 2025 while its bookings remained healthy. The evidence supports weaker acquisition volume but does not distinguish deliberate targeting from external disruption.",
+        "The Q1 2025 cohort generated $4m more than the 2024 cohort in its initial quarter ($36m vs $32m). Subsequent quarterly increments were equal at reported precision ($11m, $8m, $10m). The stronger 2026 consolidated cohort includes Base44 and is not a pure core comparison.",
+        "For exact original v0.7 HTML module mechanics retrieve legacy-v07-acquisition: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "premium-subscriptions": {
+          "value": [
+            6.2,
+            6.1
+          ],
+          "unit": "million subscriptions",
+          "basis": "2024, 2025 reported year-end paid subscriptions",
+          "class": "reported"
+        }
+      },
+      "sources": [
+        "legacy-v07-acquisition",
+        "table-v07-acquisition"
+      ],
+      "limits": [
+        "No independent browser replay or upstream dataset verification performed. Historical scenario assumptions are not observations.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-11-20-v0.7; legacy status historical_model_or_sensitivity_not_revalidated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-core",
+          "rev": 1
+        }
+      ]
+    },
+    "economic-fcf-reconstruction": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-03",
+      "title": "Reconstructing economic free cash flow",
+      "status": "historical",
+      "method": [
+        "How much cash generation remains after the economic cost of employee compensation, and how much can be treated as sustainable?",
+        "Over the twelve months ended September 2026, Wix reported $357.7 million of conventional free cash flow. It recognized $219.2 million of stock compensation. The difference is $138.5 million.",
+        "Stock compensation accounts for 61% of conventional free cash flow. If all $71.0 million of acquisition and restructuring adjustments are nonrecurring, the proxy rises to $209.5 million. This conditional range is 41%–61% below reported FCF. Neither endpoint is a forecast of next year’s cash generation.",
+        "Cash available for operations and debt repayment remains $357.7 million before financing decisions. Shareholder economics are different because new equity awards transfer value to employees.",
+        "For exact original December workpaper mechanics retrieve legacy-economic-fcf-reconstruction: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "economic-fcf": {
+          "value": 138.5,
+          "unit": "USDm",
+          "basis": "TTM Sep 2026 conventional FCF less SBC",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        },
+        "conditional-addback": {
+          "value": 209.5,
+          "unit": "USDm",
+          "basis": "TTM Sep 2026 economic FCF if all $71m addbacks nonrecurring",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-economic-fcf-reconstruction",
+        "table-economic-fcf-reconstruction"
+      ],
+      "limits": [
+        "Historical workpaper formulas and tables preserved; no independent source or full executable model validation.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-12-03; legacy status historical_cash_flow_proxy_not_forward_forecast.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-funding",
+          "rev": 1
+        }
+      ]
+    },
+    "ai-substitution-core": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-03",
+      "title": "AI substitution and the economics of Wix's core business",
+      "status": "historical",
+      "method": [
+        "How much revenue and gross profit could Wix lose as customers build sites elsewhere, new buyers bypass the platform, and competition constrains pricing?",
+        "The model measures three distinct effects: paid customers leave, prospective customers never subscribe, and remaining customers pay less. It does not treat website migration data as subscription churn.",
+        "USD millions. The benchmark holds the estimated core business's 2026 conditions constant. It is not a reconstruction of a world without AI.",
+        "2027 revenue recognized. The model assumes customer departures and price changes occur evenly through each year.",
+        "For exact original December workpaper mechanics retrieve legacy-ai-substitution-core: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "pretax-gaps": {
+          "value": [
+            18.6,
+            48.4,
+            111.8
+          ],
+          "unit": "USDm",
+          "basis": "FY2027 limited/moderate/severe incremental contribution loss plus defense spending",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-ai-substitution-core",
+        "table-ai-substitution-core"
+      ],
+      "limits": [
+        "Historical workpaper formulas and tables preserved; no independent source or full executable model validation.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-12-03; legacy status scenario_diagnostic_not_observed_causal_loss.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-core",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-product-exposure",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-acquisition",
+          "rev": 1
+        }
+      ]
+    },
+    "base44-economics-offset": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-03",
+      "title": "Can Base44 replace the profit that AI competition puts at risk?",
+      "status": "historical",
+      "method": [
+        "Base44 can raise Wix's reported revenue while contributing little cash profit. The outcome depends on retention, the cost of winning customers, AI gross margins and the engineering resources required to compete.",
+        "Standalone model · 2027–2028 scenarios · Company disclosures separated from analyst assumptions",
+        "Base44's revenue growth does not automatically offset the contribution lost from Wix's core business.",
+        "—",
+        "For exact original December workpaper mechanics retrieve legacy-base44-economics-offset: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "economic-contribution": {
+          "value": 14.2,
+          "unit": "USDm",
+          "basis": "FY2027 reference standalone modeled Base44 annual cash contribution",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        },
+        "scenario-contribution": {
+          "value": [
+            69.6,
+            -68.8
+          ],
+          "unit": "USDm",
+          "basis": "Favorable and stress standalone Base44 annual cash contribution",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        },
+        "tax-aligned-gap": {
+          "value": 24.5,
+          "unit": "USDm",
+          "basis": "Conditional gap versus moderate core loss after illustrative tax alignment; zero Base44 baseline",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-base44-economics-offset",
+        "table-base44-economics-offset"
+      ],
+      "limits": [
+        "Historical workpaper formulas and tables preserved; no independent source or full executable model validation.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-12-03; legacy status scenario_diagnostic_not_integrated_fcf_forecast.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-base44-units",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-base44-feasibility",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "ai-substitution-core",
+          "rev": 1
+        }
+      ]
+    },
+    "market-implied-expectations": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-03",
+      "title": "What did the market price imply—and what did the $44 short target require?",
+      "status": "historical",
+      "method": [
+        "The market had already reduced its expectations for Wix. The original short needed two further outcomes: weaker sustained cash generation and lower exit multiples. Neither follows automatically from a disappointing earnings report.",
+        "Historical prices: Stock Analysis. Share count: Wix AGM proxy, 18 Nov 2026. Conditional target: WIX_Pitch_v0.7(1).html, section VII.",
+        "The variant perception was not that analysts had overlooked AI. It was that the expected cash-flow recovery might not materialize—and that Base44 might deserve a lower valuation than its growth suggests.",
+        "BofA downgraded Wix to Underperform on 10 November. The $408 million estimate was recorded in the original research file. Its aggregator definition and exact historical snapshot are not independently archived.",
+        "For exact original December workpaper mechanics retrieve legacy-market-implied-expectations: original JavaScript in calculation_source, input and select defaults (and saved overrides where applicable). Preserve original input conventions, including sentinel values and boundaries. Resolve ctx.read dependency IDs to the corresponding v07-* records. Use archived code as computational authority; do not assume it is identical to Python stages."
+      ],
+      "inputs": {},
+      "outputs": {
+        "implied-multiples": {
+          "value": [
+            6.65,
+            9.77
+          ],
+          "unit": "x",
+          "basis": "Base44 residual EV/ARR under core EV assumptions USD1845m, USD1065.8m respectively",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        },
+        "rerating-effect": {
+          "value": 25.52,
+          "unit": "USD/share",
+          "basis": "Sequential exit multiple effect reference to stressed target",
+          "class": "derived",
+          "sources": [
+            "legacy-status"
+          ]
+        }
+      },
+      "sources": [
+        "legacy-market-implied-expectations",
+        "table-market-implied-expectations"
+      ],
+      "limits": [
+        "Historical workpaper formulas and tables preserved; no independent source or full executable model validation.",
+        "Input values, detailed definitions and exact algorithms retained at the pinned native source; not inlined. Numerical reproduction from this compact entry alone has not been tested."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy source extraction and source mapping only; HTML computation has not been independently replayed for this migration."
+      },
+      "change": "Initial encoding of original 2026-12-03; legacy status conditional_reverse_valuation_and_attribution_not_adopted.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "v07-expectations",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-valuation",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "v07-guidance",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "economic-fcf-reconstruction",
+          "rev": 1
+        }
+      ]
+    },
+    "original-python-pipeline": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Original v0.15 Python pipeline (all 15 stages)",
+      "status": "historical",
+      "method": [
+        "Extract ZIP preserving WIX folder layout. From WIX/ run scripts in the listed order with Python 3. See pinned index for table locations, checksums and row counts.",
+        "WIX/build_dataset.py: derived, observations, quality_checks, quarterly, sources",
+        "WIX/build_core.py: base44_anchors, core_annual, core_evidence, core_quality_checks, core_quarterly, gross_profit_inputs",
+        "WIX/build_acquisition.py: acquisition_arr_bridge, acquisition_cohort_curves, acquisition_evidence, acquisition_inputs, acquisition_partner_sensitivity",
+        "WIX/build_exposure.py: exposure_assumptions, exposure_bounds, exposure_cross_tab, exposure_evidence, exposure_inputs, exposure_product_mix, exposure_scenarios",
+        "WIX/build_base44_units.py: base44_acquisition_sensitivity, base44_cohort_unit_sensitivity, base44_sm_sensitivity, base44_unit_inputs",
+        "WIX/build_base44_competition.py: base44_competition_budgets, base44_competition_inputs, base44_competition_scenarios",
+        "WIX/build_base44_capability.py: base44_capability_benchmarks, base44_capability_boundaries, base44_capability_evidence",
+        "WIX/build_funding.py: funding_assumptions, funding_historical, funding_inputs, funding_scenarios, funding_sensitivity",
+        "WIX/build_forecast.py: forecast_2026_bridge, forecast_annual, forecast_assumptions, forecast_inputs, forecast_terminal_sensitivity, forecast_valuation, forecast_valuation_sensitivity",
+        "WIX/build_sotp.py: sotp_inputs, sotp_reverse, sotp_segment_cashflows, sotp_sensitivity, sotp_tieout, sotp_valuation",
+        "WIX/build_comps.py: comps_private, comps_public, comps_sotp_sensitivity",
+        "WIX/build_risk_reward.py: risk_exit_marks, risk_inputs, risk_probability_scenarios, risk_probability_thresholds",
+        "WIX/build_guidance_stress.py: guidance_entry_thresholds, guidance_event_evidence, guidance_pacing, guidance_stress_inputs, guidance_stress_scenarios, guidance_stress_thresholds",
+        "WIX/build_trade_options.py: options_april_theoretical, options_expected_returns, options_payoffs, options_quotes, options_term_structure",
+        "WIX/build_product_revaluation.py: product_revaluation_annual, product_revaluation_assumptions, product_revaluation_guidance, product_revaluation_legacy, product_revaluation_risk, product_revaluation_sensitivity, product_revaluation_valuation"
+      ],
+      "inputs": {},
+      "outputs": {
+        "reproduced-csv-count": {
+          "value": 76,
+          "unit": "files",
+          "basis": "Original replay matched all CSV files byte-for-byte",
+          "class": "observed",
+          "sources": [
+            "pipeline-index"
+          ]
+        },
+        "build-scripts": {
+          "value": 15,
+          "unit": "scripts",
+          "basis": "Original replay script count",
+          "class": "observed",
+          "sources": [
+            "pipeline-index"
+          ]
+        },
+        "data-rows": {
+          "value": 7785,
+          "unit": "rows",
+          "basis": "Original 76 CSV data rows combined",
+          "class": "derived",
+          "sources": [
+            "pipeline-index"
+          ]
+        }
+      },
+      "sources": [
+        "python-pipeline",
+        "pipeline-index"
+      ],
+      "limits": [
+        "Reproduction does not validate economic assumptions, external sources or browser implementation."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Original ZIP replay reported 15/15 scripts, 76/76 byte-identical CSVs, SQLite integrity ok; archived evidence in index.validation. Not rerun during this migration."
+      },
+      "change": "Initial compact pointer to exact original Python package, stages and data; retains historical results without copying native code."
+    },
+    "product-led-revaluation": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "v0.15 product-led versus v0.14 generic exposure valuation",
+      "status": "historical",
+      "method": [
+        "Use final Python stage WIX/build_product_revaluation.py after preceding stages. Replaces generic aggregate exposure with scenario-specific weighted product exposure. Retains legacy v0.14 valuation in product_revaluation_legacy.csv; exact annual and risk paths are in the selected tables and ZIP. Compare reference and alternate scenarios using the original script; do not substitute HTML defaults."
+      ],
+      "inputs": {},
+      "outputs": {
+        "dcf26": {
+          "value": 36.62097879247858,
+          "unit": "USD/share",
+          "basis": "Reference product-led v0.15 valuation; period suffix 26/27; dcf26",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "sotp26": {
+          "value": 25.985965704131726,
+          "unit": "USD/share",
+          "basis": "Reference product-led v0.15 valuation; period suffix 26/27; sotp26",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "dcf27": {
+          "value": 42.975115186526644,
+          "unit": "USD/share",
+          "basis": "Reference product-led v0.15 valuation; period suffix 26/27; dcf27",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "sotp27": {
+          "value": 32.00747418897938,
+          "unit": "USD/share",
+          "basis": "Reference product-led v0.15 valuation; period suffix 26/27; sotp27",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "comparable27": {
+          "value": 77.0265887270178,
+          "unit": "USD/share",
+          "basis": "Reference product-led v0.15 valuation; period suffix 26/27; comparable27",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "legacy-dcf26": {
+          "value": 42.394756436713706,
+          "unit": "USD/share",
+          "basis": "Reference legacy generic-exposure valuation; period suffix 26/27; dcf26",
+          "class": "derived",
+          "sources": [
+            "legacy-results"
+          ]
+        },
+        "legacy-sotp26": {
+          "value": 30.693113224462422,
+          "unit": "USD/share",
+          "basis": "Reference legacy generic-exposure valuation; period suffix 26/27; sotp26",
+          "class": "derived",
+          "sources": [
+            "legacy-results"
+          ]
+        },
+        "legacy-dcf27": {
+          "value": 49.44174614806999,
+          "unit": "USD/share",
+          "basis": "Reference legacy generic-exposure valuation; period suffix 26/27; dcf27",
+          "class": "derived",
+          "sources": [
+            "legacy-results"
+          ]
+        },
+        "legacy-sotp27": {
+          "value": 37.286211908251005,
+          "unit": "USD/share",
+          "basis": "Reference legacy generic-exposure valuation; period suffix 26/27; sotp27",
+          "class": "derived",
+          "sources": [
+            "legacy-results"
+          ]
+        },
+        "legacy-comparable27": {
+          "value": 79.71238088267158,
+          "unit": "USD/share",
+          "basis": "Reference legacy generic-exposure valuation; period suffix 26/27; comparable27",
+          "class": "derived",
+          "sources": [
+            "legacy-results"
+          ]
+        },
+        "reference-fcf": {
+          "value": 393.1645105560786,
+          "unit": "USDm",
+          "basis": "FY2027 reference conventional FCF",
+          "class": "derived",
+          "sources": [
+            "product-led-annual"
+          ]
+        },
+        "reference-core": {
+          "value": 215.06391890577038,
+          "unit": "USDm",
+          "basis": "FY2028 reference core economic FCFF",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "reference-claims": {
+          "value": 778.5223017867788,
+          "unit": "USDm",
+          "basis": "December 2027 reference net claims incl reserve and future shared costs",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        },
+        "base44-arr": {
+          "value": 412.5,
+          "unit": "USDm",
+          "basis": "FY2027 end Base44 ARR",
+          "class": "derived",
+          "sources": [
+            "product-led-results"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "original-python-pipeline",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "product-led-results",
+        "product-led-annual",
+        "legacy-results",
+        "python-pipeline"
+      ],
+      "limits": [
+        "Both variants are historical; no new adoption or empirical validation."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Prior original ZIP replay reproduced all product-revaluation CSVs byte-for-byte. Source values transferred directly from index; full model not rerun in this migration."
+      },
+      "change": "Initial encoding of the archived v0.14 versus v0.15 revision; both results preserved."
+    },
+    "guidance-stress": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-20",
+      "title": "Conditional FY2027 guidance stress / Dec 2027 exit valuation",
+      "status": "historical",
+      "method": [
+        "conventional-fcf = adjusted-guidance - excluded-cash",
+        "miss = reference-fcf - conventional-fcf",
+        "stressed-core = max(0, reference-core - persistence * miss)",
+        "stressed-claims = reference-claims + miss",
+        "price(C,N,Mcore,Mbase) = max(0,C*Mcore + base44-arr*Mbase - N)/shares",
+        "reference-price = price(reference-core,reference-claims,reference-core-multiple,reference-base44-multiple)",
+        "miss-only-price = price(stressed-core,stressed-claims,reference-core-multiple,reference-base44-multiple)",
+        "target-price = price(stressed-core,stressed-claims,stress-core-multiple,stress-base44-multiple)",
+        "rerating-share = (miss-only-price-target-price)/(reference-price-target-price); undefined if denominator zero"
+      ],
+      "inputs": {
+        "adjusted-guidance": {
+          "value": 350,
+          "unit": "USDm",
+          "basis": "FY2027 hypothetical adjusted FCF guidance",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "excluded-cash": {
+          "value": 25,
+          "unit": "USDm",
+          "basis": "FY2027 cash costs excluded from adjusted guidance",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "persistence": {
+          "value": 0.5,
+          "unit": "fraction",
+          "basis": "Share of cash-flow miss carried into FY2028 core FCFF",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "shares": {
+          "value": 42.965126,
+          "unit": "million shares",
+          "basis": "Original basic share count, no incremental dilution",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "reference-core-multiple": {
+          "value": 7.5,
+          "unit": "x",
+          "basis": "Reference FY2028 core FCFF multiple",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "reference-base44-multiple": {
+          "value": 6,
+          "unit": "x",
+          "basis": "Reference Base44 ARR multiple",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "stress-core-multiple": {
+          "value": 6,
+          "unit": "x",
+          "basis": "Stress core FCFF multiple",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "stress-base44-multiple": {
+          "value": 4,
+          "unit": "x",
+          "basis": "Stress Base44 ARR multiple",
+          "class": "assumption",
+          "sources": [
+            "python-pipeline"
+          ]
+        },
+        "reference-fcf": {
+          "ref": {
+            "kind": "model",
+            "id": "product-led-revaluation",
+            "rev": 1,
+            "output": "reference-fcf"
+          }
+        },
+        "reference-core": {
+          "ref": {
+            "kind": "model",
+            "id": "product-led-revaluation",
+            "rev": 1,
+            "output": "reference-core"
+          }
+        },
+        "reference-claims": {
+          "ref": {
+            "kind": "model",
+            "id": "product-led-revaluation",
+            "rev": 1,
+            "output": "reference-claims"
+          }
+        },
+        "base44-arr": {
+          "ref": {
+            "kind": "model",
+            "id": "product-led-revaluation",
+            "rev": 1,
+            "output": "base44-arr"
+          }
+        }
+      },
+      "outputs": {
+        "conventional-fcf": {
+          "value": 325,
+          "unit": "USDm",
+          "basis": "FY2027 conventional FCF stress",
+          "class": "derived"
+        },
+        "miss": {
+          "value": 68.1645105560786,
+          "unit": "USDm",
+          "basis": "Reference less stressed conventional FCF",
+          "class": "derived"
+        },
+        "stressed-core": {
+          "value": 180.98166362773108,
+          "unit": "USDm",
+          "basis": "FY2028 stressed core economic FCFF",
+          "class": "derived"
+        },
+        "stressed-claims": {
+          "value": 846.6868123428574,
+          "unit": "USDm",
+          "basis": "Dec 2027 stressed net claims",
+          "class": "derived"
+        },
+        "reference-price": {
+          "value": 77.0265887270178,
+          "unit": "USD/share",
+          "basis": "Dec 2027 reference exit",
+          "class": "derived"
+        },
+        "miss-only-price": {
+          "value": 69.49067634213677,
+          "unit": "USD/share",
+          "basis": "Dec 2027 miss with unchanged multiples",
+          "class": "derived"
+        },
+        "target-price": {
+          "value": 43.970618622729724,
+          "unit": "USD/share",
+          "basis": "Dec 2027 stress including multiple compression",
+          "class": "derived",
+          "sources": [
+            "product-led-guidance"
+          ],
+          "tolerance": 1e-8
+        },
+        "rerating-share": {
+          "value": 0.7720256776277923,
+          "unit": "fraction",
+          "basis": "Sequential share of modeled decline attributable to re-rating",
+          "class": "derived"
+        }
+      },
+      "sources": [
+        "python-pipeline",
+        "product-led-results",
+        "product-led-annual",
+        "product-led-guidance"
+      ],
+      "limits": [
+        "Selected $350m stress and 6x/4x exit multiples not independently justified. No unconditional recommendation."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Recomputed reference and stress prices from pinned original CSV values; matched archived outputs within 1e-8 USD/share. No empirical validation."
+      },
+      "change": "Initial encoding of native v0.15 guidance stress with dependency-linked original valuation inputs."
+    },
+    "migration-scope": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-12-11",
+      "title": "WIX migration coverage and remaining validation",
+      "status": "historical",
+      "text": "Initial archive-backed migration: all 25 prior HTML register modules are mapped across model and pitch; native v0.15 pipeline, its table index and both pitch archive files retained at immutable legacy branch commits. Earlier HTML revisions v0.1–v0.6 located previously but original bytes not recovered; original November Python revisions remain in ZIP. Original sources not freshly verified. Unverified records may require reading source code, tables and assumptions; migration is not a full-ticker recoverability pass. No current adopted model.",
+      "sources": [
+        "legacy-status",
+        "python-pipeline",
+        "pipeline-index"
+      ],
+      "limits": [
+        "Only source workpapers retrieved; three user-identified chat titles not independently indexed and full transcripts unavailable.",
+        "Original v0.1–v0.6 HTML versions located and compared during prior audit but their source snapshots were not committed. Original November Python build pipeline, CSV and SQLite data now recovered and fully reproduced from v0.15 ZIP.",
+        "Original source links preserved as recorded, not re-fetched; historical price and consensus snapshots not refreshed.",
+        "Original November v0.15 Python package reproduced; December HTML model execution and full source verification remain outstanding.",
+        "Historical research only. The original stress threshold and target remain unvalidated; no new rating or executed trade inferred."
+      ]
+    }
+  },
+  "sources": {
+    "python-pipeline": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "locator": "WIX/README.md; WIX/build_*.py; WIX/data/*.csv; wix.sqlite; run in build order in v0.15-index.json"
+    },
+    "pipeline-index": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX/archive/v0.15-index.json",
+      "locator": "rebuild_order; table_inventory; validation; selected_tables"
+    },
+    "legacy-status": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "principal_model; selected_outputs; unresolved_limitations"
+    },
+    "legacy-v07-product-exposure": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-product-exposure]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-product-exposure": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-product-exposure]; tables, statements, sources"
+    },
+    "legacy-v07-core": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-core]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-core": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-core]; tables, statements, sources"
+    },
+    "legacy-v07-base44-units": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-base44-units]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-base44-units": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-base44-units]; tables, statements, sources"
+    },
+    "legacy-v07-base44-feasibility": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-base44-feasibility]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-base44-feasibility": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-base44-feasibility]; tables, statements, sources"
+    },
+    "legacy-v07-funding": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-funding]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-funding": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-funding]; tables, statements, sources"
+    },
+    "legacy-v07-liquidity": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-liquidity]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-liquidity": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-liquidity]; tables, statements, sources"
+    },
+    "legacy-v07-forecast": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-forecast]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-forecast": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-forecast]; tables, statements, sources"
+    },
+    "legacy-v07-expectations": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-expectations]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-expectations": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-expectations]; tables, statements, sources"
+    },
+    "legacy-v07-valuation": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-valuation]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-valuation": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-valuation]; tables, statements, sources"
+    },
+    "legacy-v07-comparables": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-comparables]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-comparables": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-comparables]; tables, statements, sources"
+    },
+    "legacy-v07-risk": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-risk]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-risk": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-risk]; tables, statements, sources"
+    },
+    "legacy-v07-guidance": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-guidance]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-guidance": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-guidance]; tables, statements, sources"
+    },
+    "legacy-v07-trade": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-trade]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-trade": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-trade]; tables, statements, sources"
+    },
+    "legacy-v07-exposure": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-exposure]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-exposure": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-exposure]; tables, statements, sources"
+    },
+    "legacy-v07-substitution-cost": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-substitution-cost]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-substitution-cost": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-substitution-cost]; tables, statements, sources"
+    },
+    "legacy-v07-acquisition": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=v07-acquisition]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-v07-acquisition": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "original_modules[id=v07-acquisition]; tables, statements, sources"
+    },
+    "legacy-economic-fcf-reconstruction": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=economic-fcf-reconstruction]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-economic-fcf-reconstruction": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "followup_workpapers[id=economic-fcf-reconstruction]; tables, statements, sources"
+    },
+    "legacy-ai-substitution-core": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=ai-substitution-core]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-ai-substitution-core": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "followup_workpapers[id=ai-substitution-core]; tables, statements, sources"
+    },
+    "legacy-base44-economics-offset": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=base44-economics-offset]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-base44-economics-offset": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "followup_workpapers[id=base44-economics-offset]; tables, statements, sources"
+    },
+    "legacy-market-implied-expectations": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX.json",
+      "locator": "modules[id=market-implied-expectations]; method, inputs, selects, saved_input_overrides, calculation_source, source_references, validation"
+    },
+    "table-market-implied-expectations": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "WIX/research-archive.json",
+      "locator": "followup_workpapers[id=market-implied-expectations]; tables, statements, sources"
+    },
+    "product-led-results": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "locator": "WIX/data/product_revaluation_valuation.csv; reference row"
+    },
+    "product-led-annual": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "locator": "WIX/data/product_revaluation_annual.csv; reference 2027 row"
+    },
+    "legacy-results": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "locator": "WIX/data/product_revaluation_legacy.csv; reference row"
+    },
+    "product-led-guidance": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "locator": "WIX/data/product_revaluation_guidance.csv; guide=350, core_multiple=6, base44_multiple=4"
+    }
+  }
+}
