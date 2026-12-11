@@ -1,0 +1,4320 @@
+{
+  "schema_version": 1,
+  "ticker": "ODFL",
+  "kind": "model",
+  "principal": null,
+  "records": {
+    "m01": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Market and consensus inputs",
+      "status": "historical",
+      "sources": [
+        "legacy-m01"
+      ],
+      "limits": [
+        "Consensus dated 20 Nov 2026 proxy, point-in-time vintage unverified.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M01; status recovered_workbook_evidence. Original revision and artifact lineage retained in pinned record.",
+      "text": "Dated historical price and analyst estimates Detailed evidence retained in pinned record."
+    },
+    "m02": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "WACC and beta",
+      "status": "historical",
+      "sources": [
+        "legacy-m02"
+      ],
+      "limits": [
+        "Market price return vintages and corporate actions not independently verified.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M02; status adopted_as_provisional_input. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "CAPM; five-year monthly OLS; market capital weights",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "risk-free-pct": {
+          "value": 4.93,
+          "unit": "%",
+          "basis": "Legacy M02 inputs.risk_free_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m02"
+          ]
+        },
+        "erp-pct": {
+          "value": 4.41,
+          "unit": "%",
+          "basis": "Legacy M02 inputs.erp_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m02"
+          ]
+        },
+        "beta": {
+          "value": 1.1305456677680292,
+          "unit": "coefficient",
+          "basis": "Legacy M02 inputs.beta; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m02"
+          ]
+        }
+      },
+      "outputs": {
+        "wacc-pct": {
+          "value": 9.912344631253651,
+          "unit": "%",
+          "basis": "Legacy M02 outputs.wacc_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m02"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): extracted_workbook_values_not_raw_formula_source"
+      }
+    },
+    "m03": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Economy–industry–company analysis",
+      "status": "historical",
+      "sources": [
+        "legacy-m03"
+      ],
+      "limits": [
+        "Original causal/lead-lag evidence and executable unavailable; forecast anchor retained.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M03; status recovered_workbook_evidence. Original revision and artifact lineage retained in pinned record.",
+      "text": "Macro/freight indicators and operating forecast anchors Detailed evidence retained in pinned record."
+    },
+    "m04": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Peer valuation",
+      "status": "historical",
+      "sources": [
+        "legacy-m04"
+      ],
+      "limits": [
+        "Estimate vintage and lease/metric definitions unverified; premium mechanism not fully recovered.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M04; status restored_diagnostic. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Primary peers XPO and Saia; mean FY27 EV/EBITDA; ODFL premium",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "peer-ev-ebitda": {
+          "value": 12.041413681697232,
+          "unit": "x",
+          "basis": "Legacy M04 inputs.peer_ev_ebitda; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m04"
+          ]
+        },
+        "observed-premium-pct": {
+          "value": 29.202955632022487,
+          "unit": "%",
+          "basis": "Legacy M04 inputs.observed_premium_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m04"
+          ]
+        },
+        "illustrative-justified-premium-pct": {
+          "value": 36.82912742934412,
+          "unit": "%",
+          "basis": "Legacy M04 inputs.illustrative_justified_premium_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m04"
+          ]
+        }
+      },
+      "outputs": {
+        "odfl-fy27-ev-ebitda": {
+          "value": 15.557862376631542,
+          "unit": "x",
+          "basis": "Legacy M04 outputs.odfl_fy27_ev_ebitda; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m04"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): extracted_workbook_values_not_raw_formula_source"
+      }
+    },
+    "m05": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Five-year FCFF valuation",
+      "status": "historical",
+      "sources": [
+        "legacy-m05"
+      ],
+      "limits": [
+        "Original raw workbook formulas unavailable; all three outputs reproduced by executable engines.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M05; status adopted_mechanism. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Ex-fuel revenue-driven incremental EBIT, capex, D&A, NWC; Gordon terminal with reinvestment",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "terminal-growth-pct": {
+          "value": 3,
+          "unit": "%",
+          "basis": "Legacy M05 inputs.terminal_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m05"
+          ]
+        },
+        "terminal-iroic-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M05 inputs.terminal_iroic_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m05"
+          ]
+        }
+      },
+      "outputs": {
+        "neutral-spot": {
+          "value": 86.33549275660634,
+          "unit": "USD/share",
+          "basis": "Legacy M05 outputs.neutral_spot; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m05"
+          ]
+        },
+        "supportive-spot": {
+          "value": 98.98154645966163,
+          "unit": "USD/share",
+          "basis": "Legacy M05 outputs.supportive_spot; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m05"
+          ]
+        },
+        "stretch-spot": {
+          "value": 102.0729733965137,
+          "unit": "USD/share",
+          "basis": "Legacy M05 outputs.stretch_spot; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m05"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): extracted_workbook_values_not_raw_formula_source"
+      }
+    },
+    "m06": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Risk and payoff",
+      "status": "historical",
+      "sources": [
+        "legacy-m06"
+      ],
+      "limits": [
+        "Illustrative probabilities not calibrated; do not adopt weighted value.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M06; status recovered_workbook_evidence. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Scenario and payoff thresholds; EV/EBITDA premium diagnostic",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "peer-premium-pct": {
+          "value": 25,
+          "unit": "%",
+          "basis": "Legacy M06 inputs.peer_premium_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m06"
+          ]
+        }
+      },
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m06"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): extracted_workbook_values_not_raw_formula_source"
+      }
+    },
+    "m07": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Historical valuation and decision criteria",
+      "status": "historical",
+      "sources": [
+        "legacy-m07"
+      ],
+      "limits": [
+        "Forward earnings vintages unverified. Hurdle is analyst-selected; not assignment requirement.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M07; status adopted_as_provisional_input. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "FY27 forward P/E; 42 quarterly observations; 12-month price hurdle",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "buy-hurdle-pct": {
+          "value": 15,
+          "unit": "%",
+          "basis": "Legacy M07 inputs.buy_hurdle_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m07"
+          ]
+        }
+      },
+      "outputs": {
+        "historic-median-pe": {
+          "value": 26.785,
+          "unit": "x",
+          "basis": "Legacy M07 outputs.historic_median_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m07"
+          ]
+        },
+        "buy-price": {
+          "value": 202.2735,
+          "unit": "USD/share",
+          "basis": "Legacy M07 outputs.buy_price; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m07"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): extracted_workbook_values_not_raw_formula_source"
+      }
+    },
+    "m08": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Long-duration thesis",
+      "status": "historical",
+      "sources": [
+        "legacy-m08"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Exact filename and subject recovered from Module 10's reference to Module 08; original executable and quantitative outputs unavailable.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M08; status recorded_history_not_executable. Original revision and artifact lineage retained in pinned record.",
+      "text": "Long-duration competitive advantage analysis Detailed evidence retained in pinned record."
+    },
+    "m09": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Model validation and investment decision",
+      "status": "historical",
+      "sources": [
+        "legacy-m09"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m08",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Recorded range conditional on growth/WACC; original valuation horizon, formula and individual parameter mapping not verified.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M09; status recorded_history_not_executable. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Validate reinvestment timing, terminal growth and repurchases",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m09"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): prior_conversation_record_not_reexecuted"
+      }
+    },
+    "m10": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "LTL-specific bottom-up beta",
+      "status": "historical",
+      "sources": [
+        "legacy-m10"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m02",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m09",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Original peer estimates and regression unavailable; conclusion recorded, not newly reproduced.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M10; status recorded_history_not_executable. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Peer bottom-up beta; test lower WACC",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "retained-wacc-pct": {
+          "value": 9.91,
+          "unit": "%",
+          "basis": "Legacy M10 outputs.retained_wacc_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m10"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): prior_conversation_record_not_reexecuted"
+      }
+    },
+    "m11": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Industry consolidation",
+      "status": "historical",
+      "sources": [
+        "legacy-m11"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m10",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Original HTML not recovered; no quantified incremental effect asserted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M11; status recorded_history_not_executable. Original revision and artifact lineage retained in pinned record.",
+      "text": "Consolidation as a potential driver of market-share capture Detailed evidence retained in pinned record."
+    },
+    "m12": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Terminal scarcity and capital efficiency",
+      "status": "historical",
+      "sources": [
+        "legacy-m12"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m11",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Original HTML identity recovered; exact equations and outputs not available.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M12; status recorded_history_not_executable. Original revision and artifact lineage retained in pinned record.",
+      "text": "Terminal infrastructure scarcity and capital-efficiency investigation Detailed evidence retained in pinned record."
+    },
+    "m13": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Comparative unit economics and sustainable operating margins",
+      "status": "historical",
+      "sources": [
+        "legacy-m13"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m12",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Prior-chat reported unit-revenue and EBIT definitions and valuation horizon not recovered; do not reconcile or adopt these unit values without original evidence.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M13; status recorded_history_not_executable. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Unit revenue/cost growth spread and long-term margin/return sensitivity",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "recorded-2025-margin-pct": {
+          "value": 24.76,
+          "unit": "%",
+          "basis": "Legacy M13 outputs.recorded_2025_margin_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m13"
+          ]
+        },
+        "recorded-2020-25-unit-growth-spread-pp": {
+          "value": 0.6,
+          "unit": "percentage points",
+          "basis": "Legacy M13 outputs.recorded_2020_25_unit_growth_spread_pp; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m13"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): prior_conversation_record_not_reexecuted"
+      }
+    },
+    "m14": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Customer economics and share of wallet",
+      "status": "historical",
+      "sources": [
+        "legacy-m14"
+      ],
+      "limits": [
+        "Exact source and estimates unavailable; not added independently to market share.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M14; status unrecovered. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Share-of-wallet hypothesis recorded in earlier discussion; not independently reproduced",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "required-share-pct": {
+          "value": 23.83,
+          "unit": "%",
+          "basis": "Legacy M14 recorded_outputs.required_share_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m14"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): unverified"
+      }
+    },
+    "m15": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Competitive advantage duration",
+      "status": "historical",
+      "sources": [
+        "legacy-m15"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m14",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Original fade algorithm not recovered; M19 interpolation provisional; M25 derives endpoints from regional proxy.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M15; status partially_inherited. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Competitive fade, recovered through M19",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "final-share-pct": {
+          "value": 23.57,
+          "unit": "%",
+          "basis": "Legacy M15 inputs.final_share_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m15"
+          ]
+        }
+      },
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m15"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): indirect_not_reproduced"
+      }
+    },
+    "m16": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Addressable market and mode substitution",
+      "status": "historical",
+      "sources": [
+        "legacy-m16"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m15",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Exact original formulas, adoption profile and valuation horizon unverified; extra conversion excluded from principal candidate.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M16; status diagnostic_only. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Core share plus conversion; M17 reports anchors",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "core-growth-pct": {
+          "value": 5.5,
+          "unit": "%",
+          "basis": "Legacy M16 inputs.core_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m16"
+          ]
+        },
+        "truckload-growth-pct": {
+          "value": 4,
+          "unit": "%",
+          "basis": "Legacy M16 inputs.truckload_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m16"
+          ]
+        },
+        "conversion-pct": {
+          "value": 4.62,
+          "unit": "%",
+          "basis": "Legacy M16 inputs.conversion_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m16"
+          ]
+        },
+        "capture-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M16 inputs.capture_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m16"
+          ]
+        }
+      },
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m16"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): indirect_not_reproduced"
+      }
+    },
+    "m17": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Joint economic validation and reverse valuation",
+      "status": "historical",
+      "sources": [
+        "legacy-m17"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m16",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "M16 exact code and valuation horizon unverified; not a full DCF.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M17; status diagnostic. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Linear share/conversion/capture response surface from M16 anchors",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "capture-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M17 inputs.capture_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m17"
+          ]
+        }
+      },
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m17"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m18": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Integrated economic forecast",
+      "status": "superseded",
+      "sources": [
+        "legacy-m18"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m17",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Standalone reconstruction not reconciled to workbook.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M18; status superseded. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Capacity/utilization reinvestment; inferred near-term PV",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "favorable-spot-dcf-usd": {
+          "value": 148.32,
+          "unit": "USD/share",
+          "basis": "Legacy M18 outputs.favorable_spot_dcf_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m18"
+          ]
+        },
+        "stretch-spot-dcf-usd": {
+          "value": 152.26,
+          "unit": "USD/share",
+          "basis": "Legacy M18 outputs.stretch_spot_dcf_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m18"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m19": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Reconciled BUY advocacy",
+      "status": "historical",
+      "sources": [
+        "legacy-m19"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m17",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Five-year engine and extension inherited; raw workbook formulas and M15–16 unavailable; parameters revised.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M19; status partially_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Reproduced original five-year schedules; market-share and conversion extension; ROIC reinvestment; fade and DCF roll-forward",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "core-growth-pct": {
+          "value": 5.5,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.core_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "core-share-2046-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.core_share_2046_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "conversion-pct": {
+          "value": 4.62,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.conversion_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "capture-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.capture_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "margin-pct": {
+          "value": 32.01,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.margin_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "core-iroic-pct": {
+          "value": 30,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.core_iroic_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "final-share-pct": {
+          "value": 23.57,
+          "unit": "%",
+          "basis": "Legacy M19 inputs.final_share_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m19"
+          ]
+        }
+      },
+      "outputs": {
+        "dcf-target-usd": {
+          "value": 207.92,
+          "unit": "USD/share",
+          "basis": "Legacy M19 outputs.dcf_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "conservative-dcf-target-usd": {
+          "value": 202.56,
+          "unit": "USD/share",
+          "basis": "Legacy M19 outputs.conservative_dcf_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m19"
+          ]
+        },
+        "pe-target-usd": {
+          "value": 204.72,
+          "unit": "USD/share",
+          "basis": "Legacy M19 outputs.pe_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m19"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m20": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Network economics and capital allocation",
+      "status": "historical",
+      "sources": [
+        "legacy-m20"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m19",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Historical k is a proxy; financing/share timing approximate; expansion k used later.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M20; status partially_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "k=(cumulative capex-D&A+change NWC)/change revenue; reinvestment=k*change revenue; share-count and net-cash bridge",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "core-margin-pct": {
+          "value": 29.4,
+          "unit": "%",
+          "basis": "Legacy M20 inputs.core_margin_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m20"
+          ]
+        }
+      },
+      "outputs": {
+        "dcf-target-usd": {
+          "value": 196.55,
+          "unit": "USD/share",
+          "basis": "Legacy M20 outputs.dcf_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m20"
+          ]
+        },
+        "pe-target-usd": {
+          "value": 207.52,
+          "unit": "USD/share",
+          "basis": "Legacy M20 outputs.pe_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m20"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m21": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Joint economic feasibility",
+      "status": "historical",
+      "sources": [
+        "legacy-m21"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Industry benchmarks differ; conversion may double count; favorable growth/k retained conditionally.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M21; status partially_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Fleet and real-estate capacity; stock intensity diagnostic; industry growth and joint sensitivity",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "industry-growth-pct": {
+          "value": 5,
+          "unit": "%",
+          "basis": "Legacy M21 inputs.industry_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m21"
+          ]
+        },
+        "historical-lower-growth-pct": {
+          "value": 3.9,
+          "unit": "%",
+          "basis": "Legacy M21 inputs.historical_lower_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m21"
+          ]
+        }
+      },
+      "outputs": {
+        "dcf-target-5pct-with-conversion-usd": {
+          "value": 195.15,
+          "unit": "USD/share",
+          "basis": "Legacy M21 outputs.dcf_target_5pct_with_conversion_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m21"
+          ]
+        },
+        "dcf-target-5pct-no-conversion-usd": {
+          "value": 180.39,
+          "unit": "USD/share",
+          "basis": "Legacy M21 outputs.dcf_target_5pct_no_conversion_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m21"
+          ]
+        },
+        "dcf-target-3-9pct-no-conversion-usd": {
+          "value": 149.29,
+          "unit": "USD/share",
+          "basis": "Legacy M21 outputs.dcf_target_3_9pct_no_conversion_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m21"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m22": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Accumulation thesis",
+      "status": "historical",
+      "sources": [
+        "legacy-m22"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m21",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Recovery fraction unestimated; replaced in M23. No conversion retained.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M22; status partially_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Recovery fraction maps historical lost shipments to CAGR; removes incremental truckload conversion",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "recovery-fraction-pct": {
+          "value": 75,
+          "unit": "%",
+          "basis": "Legacy M22 inputs.recovery_fraction_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m22"
+          ]
+        },
+        "conversion-pct": {
+          "value": 0,
+          "unit": "%",
+          "basis": "Legacy M22 inputs.conversion_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m22"
+          ]
+        }
+      },
+      "outputs": {
+        "pe-target-usd": {
+          "value": 199.27,
+          "unit": "USD/share",
+          "basis": "Legacy M22 outputs.pe_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m22"
+          ]
+        },
+        "dcf-target-usd": {
+          "value": 178.03,
+          "unit": "USD/share",
+          "basis": "Legacy M22 outputs.dcf_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m22"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m23": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Cyclical recovery and multiple persistence",
+      "status": "candidate",
+      "sources": [
+        "legacy-m23"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m22",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Small overlapping samples; forward P/E vintages unverified; favorable long-run growth and k.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M23; status principal_operating_candidate. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Median two-year shipment growth after contractions; median 2017–25 ex-fuel yield growth; historical paired P/E; fixed exit multiple",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "shipment-growth-pct": {
+          "value": 5.87,
+          "unit": "%",
+          "basis": "Legacy M23 inputs.shipment_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m23"
+          ]
+        },
+        "yield-growth-pct": {
+          "value": 4.86,
+          "unit": "%",
+          "basis": "Legacy M23 inputs.yield_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m23"
+          ]
+        },
+        "incremental-ebit-pct": {
+          "value": 45,
+          "unit": "%",
+          "basis": "Legacy M23 inputs.incremental_ebit_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m23"
+          ]
+        },
+        "exit-pe": {
+          "value": 25.942477876106192,
+          "unit": "x",
+          "basis": "Legacy M23 inputs.exit_pe; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m23"
+          ]
+        }
+      },
+      "outputs": {
+        "eps-2028-usd": {
+          "value": 7.951778,
+          "unit": "USD/share",
+          "basis": "Legacy M23 outputs.eps_2028_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m23"
+          ]
+        },
+        "pe-target-usd": {
+          "value": 206.29,
+          "unit": "USD/share",
+          "basis": "Legacy M23 outputs.pe_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m23"
+          ]
+        },
+        "dcf-target-usd": {
+          "value": 179.87,
+          "unit": "USD/share",
+          "basis": "Legacy M23 outputs.dcf_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m23"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): recorded_not_reexecuted"
+      }
+    },
+    "m24": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Valuation reconciliation",
+      "status": "candidate",
+      "sources": [
+        "legacy-m24"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "WACC retained; discrepancy economically unresolved; no validated BUY.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M24; status principal_valuation_candidate. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Same cash-flow forecast repriced at alternative WACC; implied P/E; beta regression and peer diagnostics; reverse valuation",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "wacc-pct": {
+          "value": 9.912344631253651,
+          "unit": "%",
+          "basis": "Legacy M24 inputs.wacc_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m24"
+          ]
+        },
+        "terminal-growth-pct": {
+          "value": 3,
+          "unit": "%",
+          "basis": "Legacy M24 inputs.terminal_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m24"
+          ]
+        },
+        "terminal-iroic-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M24 inputs.terminal_iroic_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m24"
+          ]
+        }
+      },
+      "outputs": {
+        "pe-target-usd": {
+          "value": 206.29,
+          "unit": "USD/share",
+          "basis": "Legacy M24 outputs.pe_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m24"
+          ]
+        },
+        "dcf-target-usd": {
+          "value": 179.87,
+          "unit": "USD/share",
+          "basis": "Legacy M24 outputs.dcf_target_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m24"
+          ]
+        },
+        "dcf-implied-pe": {
+          "value": 22.62,
+          "unit": "x",
+          "basis": "Legacy M24 outputs.dcf_implied_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m24"
+          ]
+        },
+        "buy-wacc-pct": {
+          "value": 9.33,
+          "unit": "%",
+          "basis": "Legacy M24 outputs.buy_wacc_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m24"
+          ]
+        },
+        "pe-match-wacc-pct": {
+          "value": 9.24,
+          "unit": "%",
+          "basis": "Legacy M24 outputs.pe_match_wacc_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m24"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): reproduced_by_M25_engine: target DCF 179.874925467362 and PE 206.28882611906084"
+      }
+    },
+    "m25": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Consolidated valuation: regional market-share calibration",
+      "status": "candidate",
+      "sources": [
+        "legacy-m25"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m02",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m04",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m15",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m21",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m24",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "2025 region weights are proxy; database scope differs; no statistically calibrated recovery or share law; 52bn base inferred; 12-year fade, 29.4% long-run margin, normalized k, forward multiples and timing proxies remain provisional. No unconditional BUY.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M25; status principal_valuation_candidate. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Reproduce M24 engine and original five-year DCFs; estimate regional relative share growth with fixed 2025 market weights; replace endpoints; hold 2031 revenue anchor; use 3.9% US growth and normalized k; restore peer EV/EBITDA; correct margin anchor in stressed cases.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone.",
+        "near_term: ex-fuel revenue grows by shipment and ex-fuel yield factors; fuel grows with shipments; EBIT=min(30%*revenue,prior EBIT+45%*delta ex-fuel revenue); FCFF=NOPAT-capex+D&A-delta NWC",
+        "extension: 2032–46 core market CAGR; anchor 2031 share=0.99*2031 revenue/(52bn*(1+industry CAGR)^6); share grows at recent fixed-weight regional relative CAGR for 15 years; during 12-year fade, log-share increments fall linearly (sum 6.5 full years); capex-D&A+delta NWC = k*delta core revenue, k fades to terminal-compatible rate; no additional conversion; margin interpolation begins at actual modeled 2031 EBIT margin.",
+        "terminal: TV=NOPAT_last*(1+g)*(1-g/terminal_iROIC)/(WACC-g)",
+        "equity: Discount annual FCFF and terminal value; roll to target date and adjust projected cash and shares for dividends and repurchases; EPS uses average diluted shares proxy; trading target=FY28 EPS*exit PE",
+        "relative: P/E=FY28 NOPAT / weighted average diluted shares * dated forward multiple; M26 relative EV/EBITDA = mean(peer FY27 EV/EBITDA / peer historical EBIT/EBITDA * ODFL FY28 forecast EBIT/EBITDA), multiplied by peer-multiple retention factor; equity target=(EV+target cash)/target shares. Growth, risk and incremental return differences not independently established. Stable-growth cash-conversion formula is separate diagnostic, not additive."
+      ],
+      "inputs": {
+        "industry-growth-pct": {
+          "value": 3.9,
+          "unit": "%",
+          "basis": "Legacy M25 inputs.industry_growth_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "k": {
+          "value": 0.7520728342366282,
+          "unit": "fraction",
+          "basis": "Legacy M25 inputs.k; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "share-rate-pct": {
+          "value": 1.8261846222950684,
+          "unit": "%",
+          "basis": "Legacy M25 inputs.share_rate_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "peer-premium-pct": {
+          "value": 25,
+          "unit": "%",
+          "basis": "Legacy M25 inputs.peer_premium_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "regional-calibration": {
+          "value": [
+            [
+              "PNW",
+              1.4,
+              6.9,
+              11.1,
+              12.8,
+              14.9
+            ],
+            [
+              "West",
+              6.5,
+              7.3,
+              9.8,
+              11.3,
+              13.4
+            ],
+            [
+              "South Central",
+              5.9,
+              6.2,
+              9.4,
+              10.6,
+              11.4
+            ],
+            [
+              "Midwest",
+              14,
+              5.6,
+              9,
+              11.2,
+              12.1
+            ],
+            [
+              "Northeast",
+              6.1,
+              6.4,
+              9.3,
+              10.7,
+              11.9
+            ],
+            [
+              "South",
+              10.2,
+              7.9,
+              10.8,
+              11.1,
+              11.6
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "region, 2025_size_bn, 2010_share_pct, 2015_share_pct, 2020_share_pct, 2025_share_pct; fixed 2025 weights",
+          "class": "estimate",
+          "sources": [
+            "legacy-m25"
+          ]
+        }
+      },
+      "outputs": {
+        "spot-dcf": {
+          "value": 126.11325814978471,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.spot_dcf; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "dcf-target": {
+          "value": 136.471237564561,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.dcf_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "pe-target": {
+          "value": 206.28882611906084,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.pe_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "peer-target": {
+          "value": 195.99544509806321,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.peer_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "observed-premium-peer-target": {
+          "value": 202.43551261973724,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.observed_premium_peer_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "eps-2028": {
+          "value": 7.951778049276438,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.eps_2028; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "ebitda-2028-m": {
+          "value": 2591.0930969565798,
+          "unit": "USDm",
+          "basis": "Legacy M25 outputs.ebitda_2028_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "dcf-implied-pe": {
+          "value": 17.16235497505857,
+          "unit": "x",
+          "basis": "Legacy M25 outputs.dcf_implied_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "required-share-growth-favorable-pct": {
+          "value": 4.263487869268767,
+          "unit": "%",
+          "basis": "Legacy M25 outputs.required_share_growth_favorable_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "required-share-growth-candidate-pct": {
+          "value": 5.927474193170357,
+          "unit": "%",
+          "basis": "Legacy M25 outputs.required_share_growth_candidate_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "dcf-entry-ceiling": {
+          "value": 118.67064136048783,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.dcf_entry_ceiling; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "all-contraction-exit-count": {
+          "value": 13,
+          "unit": "observations",
+          "basis": "Legacy M25 outputs.all_contraction_exit_count; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "all-contraction-exit-median-pe": {
+          "value": 29.15,
+          "unit": "x",
+          "basis": "Legacy M25 outputs.all_contraction_exit_median_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "all-contraction-exit-p25-pe": {
+          "value": 24.04,
+          "unit": "x",
+          "basis": "Legacy M25 outputs.all_contraction_exit_p25_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "conditional-recovery-count": {
+          "value": 8,
+          "unit": "observations",
+          "basis": "Legacy M25 outputs.conditional_recovery_count; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "conditional-recovery-median-pe": {
+          "value": 28.945,
+          "unit": "x",
+          "basis": "Legacy M25 outputs.conditional_recovery_median_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "joint-stress-dcf": {
+          "value": 123.08373251206254,
+          "unit": "USD/share",
+          "basis": "Legacy M25 outputs.joint_stress_dcf; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "joint-stress-pe": {
+          "value": 166.2562069094958,
+          "unit": "x",
+          "basis": "Legacy M25 outputs.joint_stress_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "weighted-shares": {
+          "value": [
+            6.614739229024943,
+            9.695918367346941,
+            11.09297052154195,
+            12.143537414965987
+          ],
+          "unit": "%",
+          "basis": "Fixed-weight shares 2010,2015,2020,2025",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "relative-share-growth": {
+          "value": [
+            7.948160107005986,
+            2.728697496180832,
+            1.8261846222950684
+          ],
+          "unit": "%",
+          "basis": "Relative annual growth 2010–15,2015–20,2020–25",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        },
+        "dcf-recalibration": {
+          "value": [
+            179.874925467362,
+            156.8510525362514,
+            142.13440710688621,
+            136.471237564561
+          ],
+          "unit": "USD/share",
+          "basis": "Sequential DCF recalibration M24, regional growth, industry growth, capital intensity",
+          "class": "derived",
+          "sources": [
+            "legacy-m25"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): JavaScript reproduced original and M24; independent Python reproduced 7 principal values; browser default/edit/invalid/reset and 32 annual rows passed; economic validation incomplete"
+      }
+    },
+    "m26": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Economic justification of valuation premium",
+      "status": "historical",
+      "sources": [
+        "legacy-m26"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m04",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m24",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Historical peer EBIT/EBITDA proxies for unavailable forward peer EBIT; XPO consolidated European operations; metric/lease comparability and estimate vintage unverified. Common growth/risk/return assumption not established. Narrow relative hurdle buffer; DCF unchanged. No rating adoption.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M26; status relative_valuation_diagnostic. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M25 operating and DCF engine. Reconcile P/E and EV/EBITDA on same target date. Equal-weight peer-specific EV/EBIT proxy times ODFL forward EBIT/EBITDA. Test overlapping 9M/LTM windows, multiple compression, operating stress and stable-growth capital conversion.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "peer-multiple-retention": {
+          "value": 1,
+          "unit": "fraction",
+          "basis": "Legacy M26 inputs.peer_multiple_retention; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "peer-i-roic-diagnostic": {
+          "value": 0.15,
+          "unit": "fraction",
+          "basis": "Legacy M26 inputs.peer_iROIC_diagnostic; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "odfl-terminal-i-roic": {
+          "value": 0.2,
+          "unit": "fraction",
+          "basis": "Legacy M26 inputs.ODFL_terminal_iROIC; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "stable-growth-diagnostic": {
+          "value": 0.03,
+          "unit": "fraction",
+          "basis": "Legacy M26 inputs.stable_growth_diagnostic; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "peer-inputs": {
+          "value": [
+            [
+              "XPO",
+              13.820301556752572,
+              733,
+              398,
+              143,
+              133,
+              0.0854
+            ],
+            [
+              "Saia",
+              10.262525806641893,
+              314.309,
+              190.505,
+              64.023,
+              62.947,
+              0.0972
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "ticker, FY27_EV_EBITDA, 9M26_EBIT_m, 9M26_DA_m, Q425_EBIT_m, Q425_DA_m, FY25_ROIC; XPO and Saia source rows",
+          "class": "estimate",
+          "sources": [
+            "legacy-m26"
+          ]
+        }
+      },
+      "outputs": {
+        "dcf-target": {
+          "value": 136.471237564561,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.dcf_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "pe-target": {
+          "value": 206.28882611906084,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.pe_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "eps-2028": {
+          "value": 7.951778049276438,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.eps_2028; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "ebit-2028-m": {
+          "value": 2149.24504825539,
+          "unit": "USDm",
+          "basis": "Legacy M26 outputs.ebit_2028_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "ebitda-2028-m": {
+          "value": 2591.0930969565798,
+          "unit": "USDm",
+          "basis": "Legacy M26 outputs.ebitda_2028_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "fcff-2028-m": {
+          "value": 1317.2010455460306,
+          "unit": "USDm",
+          "basis": "Legacy M26 outputs.fcff_2028_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "odfl-ebit-ebitda": {
+          "value": 0.8294742673583704,
+          "unit": "fraction",
+          "basis": "Legacy M26 outputs.odfl_ebit_ebitda; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "adjusted-9m-multiple": {
+          "value": 15.680002213448802,
+          "unit": "x",
+          "basis": "Legacy M26 outputs.adjusted_9m_multiple; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "adjusted-9m-premium": {
+          "value": 0.30217287005778815,
+          "unit": "fraction",
+          "basis": "Legacy M26 outputs.adjusted_9m_premium; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "adjusted-9m-target": {
+          "value": 203.98974328697832,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.adjusted_9m_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "adjusted-ltm-multiple": {
+          "value": 16.313796518851284,
+          "unit": "x",
+          "basis": "Legacy M26 outputs.adjusted_ltm_multiple; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "adjusted-ltm-target": {
+          "value": 212.05478227710958,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.adjusted_ltm_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "required-multiple": {
+          "value": 15.545130550298362,
+          "unit": "x",
+          "basis": "Legacy M26 outputs.required_multiple; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "minimum-retention": {
+          "value": 0.9913984920847294,
+          "unit": "fraction",
+          "basis": "Legacy M26 outputs.minimum_retention; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "dcf-implied-ev-ebitda": {
+          "value": 10.374033514659324,
+          "unit": "x",
+          "basis": "Legacy M26 outputs.dcf_implied_ev_ebitda; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "pe-implied-ev-ebitda": {
+          "value": 15.8606765546895,
+          "unit": "x",
+          "basis": "Legacy M26 outputs.pe_implied_ev_ebitda; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "capital-adjusted-diagnostic-target": {
+          "value": 216.46025502663713,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.capital_adjusted_diagnostic_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "stable-growth-diagnostic-multiple": {
+          "value": 7.6703344520498975,
+          "unit": "x",
+          "basis": "Legacy M26 outputs.stable_growth_diagnostic_multiple; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "compression-5pct-target": {
+          "value": 194.0133338952513,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.compression_5pct_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "joint-stress-target": {
+          "value": 169.23510196862156,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.joint_stress_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        },
+        "conditional-entry-ceiling": {
+          "value": 177.38238546693768,
+          "unit": "USD/share",
+          "basis": "Legacy M26 outputs.conditional_entry_ceiling; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m26"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M25 DCF and PE and original five-year benchmarks reproduced in Node; independent Python reproduced 9M and LTM peer arithmetic; browser executable unavailable. Economic validation incomplete."
+      }
+    },
+    "m27": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Comparative intrinsic valuation",
+      "status": "historical",
+      "sources": [
+        "legacy-m27"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m02",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m04",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m10",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Controlled common trajectory and common WACC/terminal ROIC not independent peer forecasts; XPO Europe/acquisitions/leases and provisional FY27 EBITDA definitions complicate comparability. Stock intensity not marginal capital coefficient. Shared miss does not establish sector overvaluation or DCF bias. Margin and capital sensitivities are not forecasts; no rating adopted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M27; status controlled_peer_intrinsic_diagnostic. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Matched multi-stage FCFF model at 2026-11-30; use firm-specific FY27 revenue/EBITDA estimates and 9M26 D&A/revenue EBIT proxy; alternative historical EBIT/EBITDA ratio; FY25 net PP&E/revenue+2.5% stock capital proxy; same M25 proportional growth path after FY27; common WACC/tax/terminal return, k fade, default no 2026 stub; compare EV to recorded market EV; reverse WACC and margin improvement separately.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "common-wacc-pct": {
+          "value": 9.912344631253651,
+          "unit": "%",
+          "basis": "Legacy M27 inputs.common_wacc_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m27"
+          ]
+        },
+        "tax-pct": {
+          "value": 24.8,
+          "unit": "%",
+          "basis": "Legacy M27 inputs.tax_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m27"
+          ]
+        },
+        "termg-pct": {
+          "value": 3,
+          "unit": "%",
+          "basis": "Legacy M27 inputs.termg_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m27"
+          ]
+        },
+        "term-iroic-pct": {
+          "value": 20,
+          "unit": "%",
+          "basis": "Legacy M27 inputs.termIROIC_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m27"
+          ]
+        },
+        "nwc-pct": {
+          "value": 2.5,
+          "unit": "%",
+          "basis": "Legacy M27 inputs.nwc_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m27"
+          ]
+        }
+      },
+      "outputs": {
+        "exact-m25-ev-m": {
+          "value": 25538.135332270213,
+          "unit": "USDm",
+          "basis": "Legacy M27 outputs.exact_M25_EV_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m27"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Node reproduced original DCF benchmarks and M25/M26; independent Python reconstructed M25 growth schedule and matched all 3 EVs; reverse roots asserted; Chromium default/edit/invalid/reset and 96 forecast rows passed. Historical inventory registered; original HTML 01–16 unavailable; economic validation incomplete."
+      }
+    },
+    "m28": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Durability of ODFL's competitive advantage: competitor convergence",
+      "status": "historical",
+      "sources": [
+        "legacy-m28"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m13",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m27",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Historical replay and restoration are diagnostic targets, not estimates of convergence probability. Fixed XPO segment weights/residual, mismatched consolidation scope, shipment mix, future capital returns and terminal assumptions unverified; capital charge may overlap growth capex and is explicitly conditional. No modeled feedback from peers' growth to ODFL share/pricing. Relative parity is same-date conditional market-price diagnostic, not intrinsic value or a 12-month forecast. No rating adopted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M28; status controlled_convergence_diagnostic. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M27 controlled annual revenue paths and valuation framework. Compare reported Q3 unit economics and 2023–26 operating ratios; translate XPO consolidated FY27 margin into LTL implied margin using 9M26 segment weight and residual EBIT contribution; phase only incremental margin improvement from FY27 anchors over four years. Reinvestment includes separate capital charge=fraction*max(0,delta margin)*revenue*(1-tax)/incremental return; test historical-reference targets, delay, and reverse relative parity.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "saia-q3-2025-adjusted-or-pct": {
+          "value": 87.6,
+          "unit": "%",
+          "basis": "Legacy M28 inputs.saia_q3_2025_adjusted_OR_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m28"
+          ]
+        },
+        "xpo-outsourced-miles-pct": {
+          "value": 5.6,
+          "unit": "%",
+          "basis": "Legacy M28 inputs.xpo_outsourced_miles_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m28"
+          ]
+        }
+      },
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m28"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M27 source hash matched register; Node reproduced M27 controlled EVs and M25/M26 targets; independent Python reproduced 27 EVs, 9 discounts and 9 parity prices using inherited annual revenue paths. Chromium default, baseline, edits, invalid input, reset and 96 rows passed via set_content. Economic validation remains incomplete."
+      }
+    },
+    "m29": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Pricing power and customer economics",
+      "status": "historical",
+      "sources": [
+        "legacy-m29"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m13",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m14",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m28",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Aggregate yield not matched-lane base price; claims/revenue not frequency; no causal WTP or elasticity identified. Historical relative yield contraction scales hypothetical shock only; fixed physical investment, phased level shock, post-2031 exfuel share, incremental price/volume EBIT retention and terminal investment remain diagnostic. Upside reverse tests deliberately relax inherited margin ceiling, not forecasts. Inherited timing and repurchase approximations unchanged. No probability or rating adopted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M29; status pricing_power_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M28 engine and M25/M26 baseline. Matched calendar-quarter ex-fuel yield comparison is mix-affected. Customer total-cost mechanism; link WTP level shift s to price multiplier (1+s)^a and volume multiplier (1+s)^(elasticity*(1-a)); phase shock over two years, maintain permanent level shift not extra annual growth. EBIT adjustment=.45*base exfuel revenue*(volume-1)+price retention*base exfuel revenue*volume*(price-1); fuel scales with volume. Explicit physical investment and D&A fixed, NWC adjusted by .025*change in revenue differential; terminal base reinvestment retained with NWC adjustment. Positive WTP shock only price-only, no additional volumes without capital model. No change to principal assumptions.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "odfl-on-time-pct": {
+          "value": 99,
+          "unit": "%",
+          "basis": "Legacy M29 inputs.odfl_on_time_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m29"
+          ]
+        },
+        "odfl-claims-ratio-pct": {
+          "value": 0.1,
+          "unit": "%",
+          "basis": "Legacy M29 inputs.odfl_claims_ratio_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m29"
+          ]
+        },
+        "xpo-claims-ratio-2025-pct": {
+          "value": 0.3,
+          "unit": "%",
+          "basis": "Legacy M29 inputs.xpo_claims_ratio_2025_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m29"
+          ]
+        }
+      },
+      "outputs": {
+        "illustrative-price-gap-usd": {
+          "value": 52.753,
+          "unit": "USD/share",
+          "basis": "Legacy M29 outputs.illustrative_price_gap_usd; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m29"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M28 HTML SHA-256 matched register; embedded engine retained; zero-shock M25/M26 targets exactly reproduced; independent Python matched 45 outputs across 9 cases; Node roots checked; Chromium default/edit/invalid/reset and 32 annual rows passed via set_content. Historical raw modules incomplete. Economic parameters remain unverified."
+      }
+    },
+    "m30": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Cyclical trading valuation and multiple risk",
+      "status": "historical",
+      "sources": [
+        "legacy-m30"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m01",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m06",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m29",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Forward multiple vintages, reporting dates and FY/NTM basis not fully verified; representative known-EPS lag anchor checked. 4Q windows overlap and observations are not independent; historical prices/corporate actions unverified; S&P price benchmark not risk-matched; Q2 2026 reported earnings include disposal gain. Historical exit quartiles are not calibrated forecasts; conditional two-state weight is not a probability estimate. Fixed comparison candidates not optimized, and no uniquely superior exit multiple validated. Market/DCF premium ratio inherits provisional DCF; no rating adopted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M30; status trading_horizon_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M29 engine. Decompose 12m price ratio=(FY28 consensus/FY27 consensus)*(modeled FY28 EPS/FY28 consensus)*(exit PE/entry PE). Classify known EPS growth at entry: negative=contraction; first positive after negative=early recovery; other positive=growth (first series observation predecessor unknown). Use all 38 completed four-quarter PE pairs; no conditioning on future recovery. Expanding evaluation starts after 12 completed past pairs, minimum 4 same-regime pairs or pooled fallback. Compare unchanged, expanding pooled median, conditional median and fixed 50% shrink to pooled median. Match 20 archived quarter-end prices to 16 realized 12m price-return windows and S&P price comparator. Reconcile market/DCF premium and reverse conditional execution thresholds.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "reference-price": {
+          "value": 175.89,
+          "unit": "USD/share",
+          "basis": "Legacy M30 inputs.reference_price; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m30"
+          ]
+        },
+        "hurdle-pct": {
+          "value": 15,
+          "unit": "%",
+          "basis": "Legacy M30 inputs.hurdle_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m30"
+          ]
+        }
+      },
+      "outputs": {
+        "eps-2028": {
+          "value": 7.951778049276438,
+          "unit": "USD/share",
+          "basis": "Legacy M30 outputs.eps_2028; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m30"
+          ]
+        },
+        "variant-eps-pct": {
+          "value": 0.047665092131283116,
+          "unit": "%",
+          "basis": "Legacy M30 outputs.variant_eps_pct; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m30"
+          ]
+        },
+        "required-exit-pe": {
+          "value": 25.437518344517372,
+          "unit": "x",
+          "basis": "Legacy M30 outputs.required_exit_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m30"
+          ]
+        },
+        "required-consensus-exit-pe": {
+          "value": 26.65,
+          "unit": "x",
+          "basis": "Legacy M30 outputs.required_consensus_exit_pe; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m30"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M29 source hash matched register; Node reproduced original five-year DCFs and M25/M26/M29 baseline; independently implemented Python comparison matched 741 numerical values from historical analysis and return bridge. Chromium default, three presets, invalid input, reset and 86 table rows passed via set_content. Historical raw modules incomplete; economic validation incomplete."
+      }
+    },
+    "m31": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Market recognition and earnings revisions",
+      "status": "historical",
+      "sources": [
+        "legacy-m31"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m01",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m02",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Four earnings events, retrospective surprise estimates not authenticated vintage data; provider quote conflict resolved using actual closing prices (July −1.54%). Market-adjusted return not causal or risk-matched. Earlier Barchart archived window inferred from page, exact quote date and capitalization/share consistency unverified; two vendors and analyst panels may differ in adjusted earnings definition. No identified revision lead–lag, no calibrated probability or exit multiple. No after-cutoff estimate admitted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M31; status market_recognition_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M30 engine; compare all four scheduled 2026 earnings releases through cutoff using raw close-to-close and S&P price differences. Compare two fixed-FY27 estimate snapshots (earlier archive price proxy derived from market cap/shares; later dated actual close). P=EPS*PE and log price decomposition. Test FY28 earnings requirement under inherited multiple retention scenarios.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "reference-price": {
+          "value": 175.89,
+          "unit": "USD/share",
+          "basis": "Legacy M31 inputs.reference_price; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "hurdle-pct": {
+          "value": 15,
+          "unit": "%",
+          "basis": "Legacy M31 inputs.hurdle_pct; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m31"
+          ]
+        }
+      },
+      "outputs": {
+        "eps-2028": {
+          "value": 7.951778049276438,
+          "unit": "USD/share",
+          "basis": "Legacy M31 outputs.eps_2028; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "earlier-fy27-pe": {
+          "value": 36.53312594075381,
+          "unit": "x",
+          "basis": "Legacy M31 outputs.earlier_FY27_PE; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "later-fy27-pe": {
+          "value": 24.792035398230087,
+          "unit": "x",
+          "basis": "Legacy M31 outputs.later_FY27_PE; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "reference-fy27-pe": {
+          "value": 25.942477876106192,
+          "unit": "x",
+          "basis": "Legacy M31 outputs.reference_FY27_PE; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "event-count": {
+          "value": 4,
+          "unit": "observations",
+          "basis": "Legacy M31 outputs.event_count; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "beat-count": {
+          "value": 4,
+          "unit": "observations",
+          "basis": "Legacy M31 outputs.beat_count; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        },
+        "negative-return-count": {
+          "value": 3,
+          "unit": "observations",
+          "basis": "Legacy M31 outputs.negative_return_count; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m31"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M30 source SHA-256 matched; embedded calculation engine retained. Node reproduced original five-year benchmarks and M25/M26 targets. Independent Python agreed on 113 numerical checks. Chromium default, edited multiple, invalid EPS, reset and 21 table rows passed via set_content. PDF screenshot retrieval failed; extracted dated factsheet text supports inputs. No economic validation of a revision signal."
+      }
+    },
+    "m32": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Earnings quality and fuel normalization",
+      "status": "historical",
+      "sources": [
+        "legacy-m32"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m03",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m13",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m31",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Gross surcharge contribution is a proxy from rounded billed LTL statistics, not net fuel profit or audited surcharge revenue. Q2 disposal rounded; Q3 derived from 9M less 6M; tax proxy. Full inclusion of disposal gain in FY26 forecast not established. Net fuel retention, return to 2025 surcharge level, temporary fade and fixed physical investment conditional; not forecasts. Inherited cash/valuation timing proxies unchanged. No probability or rating adopted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M32; status earnings_quality_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M31 engine. Sequential revenue bridge using billed LTL shipment statistics: volume=(Q1-Q0)*prior gross yield; ex-fuel yield=Q1*(ex1-ex0); surcharge=Q1*((gross1-ex1)-(gross0-ex0)); residual reconciles consolidated revenue. Normalize EBIT and net income for disposal gains/losses using period tax rates and diluted shares. Normalize FY26E EBIT anchor only conditional on inclusion of known gains; re-evaluate inherited 45% ex-fuel incremental margin and 30% ceiling on baseline revenue. Apply temporary surcharge-per-shipment shock, with conditional net EBIT retention; preserve physical investment, core market/share path and realized stub; NWC adjustment only for temporary revenue delta. Reprice with inherited WACC and share/cash bridge; compare unchanged and growth-regime median P/E.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "archived-benchmark": {
+          "value": null,
+          "unit": "not extracted",
+          "basis": "Legacy output not inlined; retrieve pinned record and original artifact where available.",
+          "class": "unknown",
+          "sources": [
+            "legacy-m32"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M31 SHA-256 matched; Node zero-adjustment baselines and revenue bridge/root assertions passed; 84 independent Python checks using inherited annual schedule passed; Chromium default, invalid input, reset and 32 annual rows passed via set_content. Economic validation remains incomplete."
+      }
+    },
+    "m33": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Rating and execution policy",
+      "status": "adopted",
+      "sources": [
+        "legacy-m33"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m01",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m02",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m32",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "10% floor has industry precedent but is our own hybrid convention, not a universal standard or a verified assignment rule. CAPM is estimated annual opportunity cost, not observed 12-month market-return forecast. $1.16 is annualized dividend, not guaranteed. Earlier model outputs known before this policy revision; prospective freeze and transparent retrospective analysis required. No independently calibrated expected trading return, joint downside probabilities or portfolio sizing. Original historical HTML 01–16 unavailable; DBS PDF extracted text accessible but page screenshot failed. Do not represent a conditional BUY as validated.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M33; status decision_policy_adopted_prospectively_rating_unverified. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M32 calculation engine. Compare independent published rating methodologies and apply a prospective large-cap absolute total-return floor with CAPM opportunity-cost overlay. Reclassify prior conditional outcomes numerically without changing any forecast. Strict BUY boundary = reference price*(1+max(.10,cost of equity))-forecast cash dividend. Preserve prior 15% price screen for stronger execution. Do not adopt a formal rating solely on numerical classification.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone.",
+        "Policy adopted prospectively 2026-12-10, not formal rating. strictly greater than both 10% and estimated cost of equity, plus independently substantiated principal forecast and material risk assessment BUY with gradual accumulation where minimum rating conditions satisfied but opportunity or conviction moderate; stronger execution requires at least legacy 15% price appreciation plus stronger joint validation; position sizing not specified without portfolio constraints"
+      ],
+      "inputs": {
+        "rf": {
+          "value": 0.0493,
+          "unit": "fraction",
+          "basis": "Legacy M33 inputs.rf; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "erp": {
+          "value": 0.0441,
+          "unit": "fraction",
+          "basis": "Legacy M33 inputs.erp; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "beta": {
+          "value": 1.1305456677680292,
+          "unit": "coefficient",
+          "basis": "Legacy M33 inputs.beta; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "reference-price": {
+          "value": 175.89,
+          "unit": "USD/share",
+          "basis": "Legacy M33 inputs.reference_price; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "dividend": {
+          "value": 1.16,
+          "unit": "USD/share",
+          "basis": "Legacy M33 inputs.dividend; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "legacy-price-hurdle": {
+          "value": 0.15,
+          "unit": "fraction",
+          "basis": "Legacy M33 inputs.legacy_price_hurdle; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "price": {
+          "value": 175.89,
+          "unit": "USD/share",
+          "basis": "Nov 30 original reference price",
+          "class": "observed",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "dividends": {
+          "value": 1.16,
+          "unit": "USD/share",
+          "basis": "Annualized dividend assumption",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "buy-floor": {
+          "value": 0.1,
+          "unit": "fraction",
+          "basis": "Prospective ordinary BUY minimum TSR",
+          "class": "assumption",
+          "sources": [
+            "legacy-m33"
+          ]
+        }
+      },
+      "outputs": {
+        "cost-of-equity": {
+          "value": 0.09915706394857009,
+          "unit": "fraction",
+          "basis": "Legacy M33 outputs.cost_of_equity; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "minimum-buy-tsr": {
+          "value": 0.1,
+          "unit": "fraction",
+          "basis": "Legacy M33 outputs.minimum_buy_tsr; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "new-price-boundary": {
+          "value": 192.31900000000002,
+          "unit": "USD/share",
+          "basis": "Legacy M33 outputs.new_price_boundary; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "old-price-boundary": {
+          "value": 202.2735,
+          "unit": "USD/share",
+          "basis": "Legacy M33 outputs.old_price_boundary; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "price-return-boundary": {
+          "value": 0.09340496901472511,
+          "unit": "fraction",
+          "basis": "Legacy M33 outputs.price_return_boundary; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "dividend-yield": {
+          "value": 0.006595030985274888,
+          "unit": "fraction",
+          "basis": "Legacy M33 outputs.dividend_yield; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        },
+        "max-compression": {
+          "value": 0.06771974217836718,
+          "unit": "fraction",
+          "basis": "Legacy M33 outputs.max_compression; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m33"
+          ]
+        }
+      },
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Selected benchmark checks: M33 CAPM; M33 boundary, absolute tolerance 1e-9. Full upstream forecast, economic validity and native workbook/browser not retested. Legacy recorded checks: Exact M32 source SHA-256 matched; embedded engine reproduced original five-year DCFs and M25/M26/M32 targets. Independent Python passed 63 numerical checks; strict boundary tested in Node; Chromium default, editing, invalid input, reset and ten table rows passed via set_content. Independent rating precedents support policy design, not forecast validation. Policy revised after seeing previous model results; no ex ante validation claimed."
+      }
+    },
+    "m34": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Maintenance capital expenditure and physical network utilization",
+      "status": "historical",
+      "sources": [
+        "legacy-m34"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m03",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m12",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m21",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m32",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m33",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Actual maintenance/expansion split and replacement costs not disclosed; composite stock-life proxy uses historical cost, 2025 fleet and fixed equipment mix, not current replacement cost or estimated economic life. 2022 shipments per unit is not engineering capacity; door statistic not measured throughput. Property and technology budgets are conditional; no post-2031 physical capacity model or depreciation/operating expense response. Inherited timing and repurchase approximations unchanged. Unrealistic zero capex/k tests are restricted favorable diagnostics. No rating adopted; prepare provisional report with material contrary evidence.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M34; status capital_utilization_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Retain exact M33 engine and M32 normalized operating rows. Compare actual gross asset-class capex and equipment ages; use 2022 observed shipments/unit × 2025 fleet counts as throughput benchmarks. Conditional first-five-year replacement proxy=prior installed fleet scale × 2025 gross historical revenue equipment stock × cost inflation factor / composite useful life; expansion proxy=same stock cost × positive increase in installed scale required by max(tractor, combined trailer shipment throughput); add 2026 property and technology/other budget anchors. Adjust capex/FCFF only, with unchanged D&A, earnings, WACC, terminal economics and inherited share/cash bridge. Separate catch-up and post-2031 net capital coefficient sensitivity; retain unchanged M33 total-return criterion.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "gross-revenue-equipment-stock-2025-m": {
+          "value": 2678.446,
+          "unit": "USDm",
+          "basis": "Legacy M34 inputs.gross_revenue_equipment_stock_2025_m; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m34"
+          ]
+        }
+      },
+      "outputs": {
+        "median-fleet-capex-2021-25-m": {
+          "value": 322.601,
+          "unit": "USDm",
+          "basis": "Legacy M34 outputs.median_fleet_capex_2021_25_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m34"
+          ]
+        },
+        "conditional-five-year-capex-reduction-m": {
+          "value": 1200.6543832806215,
+          "unit": "USDm",
+          "basis": "Legacy M34 outputs.conditional_five_year_capex_reduction_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m34"
+          ]
+        },
+        "discounted-capex-reduction-m": {
+          "value": 861.8477231756674,
+          "unit": "USDm",
+          "basis": "Legacy M34 outputs.discounted_capex_reduction_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m34"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): Exact M33 SHA-256 verified; Node reproduces original five-year DCF benchmarks and M25/M26 baselines. Python independently reconstructs capex and cash/share valuation for ten pure-capital cases from inherited operating rows, plus partial joint stress; 149 checks passed. Chromium default, life edit, invalid input, reset, baseline selection and 32 annual rows passed via set_content. Economic validation incomplete."
+      }
+    },
+    "m35": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Integrated Excel implementation and report exhibits",
+      "status": "historical",
+      "sources": [
+        "legacy-m35"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m01",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m02",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m03",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m04",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m05",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m06",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m07",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m20",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m26",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m27",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m28",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m29",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m31",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m32",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m33",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m34",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Original HTML 01–16 unavailable; archived secondary diagnostics are snapshots, and original data-provider vintages, economic assumptions, exit multiple, cash/share timing and replacement costs remain provisional. Corrected macro transcription follows uploaded workbook rather than independently verified historical FRED vintage. Rating not adopted; report not edited. Excel workbook delivered separately; repository contains JSON only.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M35; status workbook_implementation_reconciled_economic_validation_incomplete. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Revise original Part C Summary, Inputs, History, Peers, Risks and Review Status. Rebuild historical calibration, 32-year annual operating forecast/FCFF, buyback/dilution, date-aligned DCF, multiple/peer valuations, conditional normalization and physical-capital diagnostics as linked Excel formulas. Preserve original Member B model and historical cases; label legacy scenarios. Import narrative datasets into five subject sheets; create editable charts and exhibit index. Historical peer convergence, pricing-power, controlled-peer DCF and other secondary outputs retained as labelled snapshots, not full dynamic engines.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {},
+      "outputs": {
+        "fy2028-eps": {
+          "value": 7.951778049276438,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.FY2028_EPS; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "spot-dcf": {
+          "value": 126.11325814978474,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.spot_DCF; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "target-dcf": {
+          "value": 136.47123756456105,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.target_DCF; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "unchanged-pe-target": {
+          "value": 206.28882611906084,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.unchanged_PE_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "adjusted-peer-target": {
+          "value": 203.98974328697832,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.adjusted_peer_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "conditional-trading-target": {
+          "value": 197.310302272531,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.conditional_trading_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "conditional-tsr": {
+          "value": 0.12837740788294405,
+          "unit": "fraction",
+          "basis": "Legacy M35 outputs.conditional_TSR; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "buy-boundary": {
+          "value": 192.31900000000002,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.buy_boundary; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "physical-dcf": {
+          "value": 141.12688561831098,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.physical_DCF; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "physical-five-year-capex-m": {
+          "value": 2817.983505358725,
+          "unit": "USDm",
+          "basis": "Legacy M35 outputs.physical_five_year_capex_m; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "joint-normalized-target": {
+          "value": 191.4973541158351,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.joint_normalized_target; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "joint-normalized-dcf": {
+          "value": 135.91206076043702,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.joint_normalized_DCF; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "member-b-spot-dcf": {
+          "value": 91.64405720681425,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.member_B_spot_DCF; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        },
+        "member-b-fy28-eps": {
+          "value": 7.0733,
+          "unit": "USD/share",
+          "basis": "Legacy M35 outputs.member_B_FY28_EPS; original scenario and date retained",
+          "class": "derived",
+          "sources": [
+            "legacy-m35"
+          ]
+        }
+      },
+      "validation": {
+        "status": "unverified",
+        "evidence": "Legacy recorded validation (not independently re-performed in migration): 16 numerical tie-outs pass at 1e-6 absolute tolerance, including original three five-year DCFs and Member B outputs. Scoped formula-error scan passed; exported ZIP/XML integrity and all 18 native chart references verified; eight existing B sheets' formulas unchanged. Summary rendered and inspected. New pitch files and corrected macro data retrieved; 29 exhibits counted. Not an independent economic or predictive validation. Native Excel chart objects inspected, not each chart's final Excel visual rendering."
+      }
+    },
+    "m36": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-11-30",
+      "title": "Part B–C forecast and valuation reconciliation",
+      "status": "historical",
+      "sources": [
+        "legacy-m36"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m33",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m35",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Part C not adopted as group base; shared anchor does not imply shared forecasts. B and C DCF explicit forecast horizons differ; common PE targets remain conditional. No new economic validation or rating. Other members' substantive assumptions preserved.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M36; status workbook_handoff_reconciled_rating_unvalidated. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Add live side-by-side FY2028 operating and common exit-multiple valuation comparison; additive EPS bridge at B margin and shares, then C margin, tax and share count, with B rounding residual. Preserve Part B's numeric inputs and formulas. Label B historical scenario comparison; remove superseded duplicate Summary text and repeated qualifiers. Compare B Case implied ex-fuel yield rather than B Drivers gross-yield residual. DCF comparison identifies different explicit forecast horizons.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone."
+      ],
+      "inputs": {
+        "exit-pe": {
+          "value": 24.81335633990501,
+          "unit": "x",
+          "basis": "Common conditional exit multiple",
+          "class": "assumption",
+          "sources": [
+            "legacy-m36"
+          ]
+        },
+        "reference-price": {
+          "value": 175.89,
+          "unit": "USD/share",
+          "basis": "Legacy M36 inputs.reference_price; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m36"
+          ]
+        },
+        "dividend": {
+          "value": 1.16,
+          "unit": "USD/share",
+          "basis": "Legacy M36 inputs.dividend; exact scenario and period at pinned source",
+          "class": "assumption",
+          "sources": [
+            "legacy-m36"
+          ]
+        }
+      },
+      "outputs": {
+        "comparison": {
+          "value": [
+            [
+              "FY28 revenue_m",
+              6800,
+              7243.410634445735
+            ],
+            [
+              "EBIT margin",
+              0.285,
+              0.29671727266637976
+            ],
+            [
+              "capex_m",
+              544,
+              724.3410634445736
+            ],
+            [
+              "FCFF_m",
+              1318.426,
+              1317.2010455460306
+            ],
+            [
+              "EPS",
+              7.0733,
+              7.951778049276438
+            ],
+            [
+              "common_PE_target",
+              175.5123133990501,
+              197.310302272531
+            ],
+            [
+              "TSR",
+              0.0044477423335613775,
+              0.12837740788294405
+            ],
+            [
+              "spot_DCF",
+              91.64405720681425,
+              126.11325814978474
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "Measure, Part B group base, Part C independent recovery. EBIT margin and TSR fractions; EPS and targets USD/share; *_m USDm.",
+          "class": "derived",
+          "sources": [
+            "legacy-m36"
+          ]
+        },
+        "eps-bridge": {
+          "value": [
+            [
+              "revenue",
+              0.461229954157565
+            ],
+            [
+              "margin",
+              0.3097677364937176
+            ],
+            [
+              "tax",
+              0
+            ],
+            [
+              "share_count",
+              0.10750911831783118
+            ],
+            [
+              "rounding",
+              -0.000028759692673574477
+            ]
+          ],
+          "unit": "USD/share",
+          "basis": "Factor label, additive EPS effect group base to recovery",
+          "class": "derived",
+          "sources": [
+            "legacy-m36"
+          ]
+        }
+      },
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Selected benchmark checks: M36 common target 0; M36 TSR 0; M36 common target 1; M36 TSR 1; M36 EPS bridge, absolute tolerance 1e-9. Full upstream forecast, economic validity and native workbook/browser not retested. Legacy recorded checks: Verified all 16 prior valuation tie-outs, additive EPS residual <1e-10, no cached formula errors, original chart count 18 and original formulas outside Summary and C Reconciliation unchanged. Part B numerical inputs and formulas unchanged; B Comparison terminology updated. Summary rendered."
+      }
+    },
+    "m37": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-09",
+      "title": "Industrial recovery and freight substitution",
+      "status": "historical",
+      "sources": [
+        "legacy-m37"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m29",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m30",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m32",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m33",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m34",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m36",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "Dec 9 price $177.14 supported by several timestamped sources but conflicts with other providers; verify closing print before moving principal valuation date. Original regression data provenance incomplete; full raw historical series not retrieved again. QTD ex-fuel yield is not a monthly figure. Policy and substitution magnitude, competitive capture, weight-specific profitability, consensus disagreement and exit multiple remain unestablished. December releases cannot be backdated into November 30 valuation.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M37; status subsequent_evidence_and_conditional_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Separate industrial policy and manufacturing expansion (potential new demand) from truckload-to-LTL freight substitution (mode shift), company capture and monetization. Recalculate archived annual OLS with holdout; split ex-fuel yield per shipment into weight and yield per unit weight; retain inherited count-based fuel revenue, FY2028 weighted shares, tax, incremental EBIT and ceiling. Reprice at provisional Dec 9 close, without date migration or changing principal forecast. Use fixed M32 EBIT normalization reduction as sensitivity, not a fully recalculated fuel model.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone.",
+        "Ready to reshape causal narrative and add dated evidence; not ready to upgrade rating or replace principal forecast. At provisional Dec 9 price, original $197.31 target implies 12.04% TSR; annual ex-fuel revenue growth must exceed 10.19% under inherited assumptions or 11.51% under fixed EBIT normalization stress."
+      ],
+      "inputs": {
+        "reference-price-usd": {
+          "value": 177.14,
+          "unit": "USD/share",
+          "basis": "M37 sensitivity.reference_price_usd; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "exit-pe": {
+          "value": 24.81335633990501,
+          "unit": "x",
+          "basis": "M37 sensitivity.exit_pe; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "base-revenue-m": {
+          "value": 5982.8164,
+          "unit": "USDm",
+          "basis": "M37 sensitivity.base_revenue_m; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "base-exfuel-revenue-m": {
+          "value": 4819.1586102,
+          "unit": "USDm",
+          "basis": "M37 sensitivity.base_exfuel_revenue_m; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "base-ebit-margin-pct": {
+          "value": 27.5,
+          "unit": "%",
+          "basis": "M37 sensitivity.base_ebit_margin_pct; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "tax-pct": {
+          "value": 24.8,
+          "unit": "%",
+          "basis": "M37 sensitivity.tax_pct; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "ebit-ceiling-pct": {
+          "value": 30,
+          "unit": "%",
+          "basis": "M37 sensitivity.ebit_ceiling_pct; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "tsr-floor-pct": {
+          "value": 10,
+          "unit": "%",
+          "basis": "M37 sensitivity.tsr_floor_pct; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "normalization-ebit-reduction-m": {
+          "value": 63.318792266039964,
+          "unit": "USDm",
+          "basis": "M37 sensitivity.normalization_ebit_reduction_m; provisional Dec 9 reference",
+          "class": "assumption",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "regression-data": {
+          "value": [
+            [
+              2014,
+              14.24,
+              1.21
+            ],
+            [
+              2015,
+              11.64,
+              -0.47
+            ],
+            [
+              2016,
+              0.19,
+              -0.72
+            ],
+            [
+              2017,
+              5.79,
+              0.52
+            ],
+            [
+              2018,
+              9.43,
+              1.46
+            ],
+            [
+              2019,
+              -2.19,
+              -1.98
+            ],
+            [
+              2020,
+              -5.41,
+              -6.48
+            ],
+            [
+              2021,
+              18.5,
+              4.97
+            ],
+            [
+              2022,
+              0.85,
+              0.4
+            ],
+            [
+              2023,
+              -6.26,
+              -0.77
+            ],
+            [
+              2024,
+              -1.36,
+              -0.91
+            ],
+            [
+              2025,
+              -7.82,
+              0.99
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "Year, shipment growth %, manufacturing output growth %; rounded archived data, incomplete vintage provenance",
+          "class": "estimate",
+          "sources": [
+            "legacy-m37"
+          ]
+        }
+      },
+      "outputs": {
+        "ols": {
+          "value": [
+            [
+              "all_2014_25",
+              12,
+              3.447116260468518,
+              2.115390520012471,
+              0.42189372343613907
+            ],
+            [
+              "recent_2017_25",
+              9,
+              1.6775187330153112,
+              1.9820381095209982,
+              0.5034544350737631
+            ],
+            [
+              "excluding_2020_21",
+              10,
+              2.5291160158164425,
+              2.893185770979304,
+              0.18242447860382127
+            ],
+            [
+              "one_year_lag",
+              11,
+              1.852729235549803,
+              -1.0758044797661275,
+              0.12809235647694883
+            ],
+            [
+              "training_through_2022",
+              9,
+              6.161329288674138,
+              2.2128106404286556,
+              0.7015142328841852
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "Sample, n, intercept (growth %), slope, R²",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "holdout": {
+          "value": [
+            [
+              2023,
+              4.457465095544073,
+              -6.26
+            ],
+            [
+              2024,
+              4.147671605884062,
+              -1.36
+            ],
+            [
+              2025,
+              8.352011822698508,
+              -7.82
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "Year, predicted %, actual %",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "original-forecast-repriced-target": {
+          "value": 197.310302272531,
+          "unit": "USD/share",
+          "basis": "M37 original_forecast_repriced conditional target",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "original-forecast-repriced-tsr": {
+          "value": 12.041493887620526,
+          "unit": "%",
+          "basis": "M37 original_forecast_repriced conditional TSR at provisional Dec 9 price",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "illustrative-three-driver-scenario-target": {
+          "value": 194.26995570312096,
+          "unit": "USD/share",
+          "basis": "M37 illustrative_three_driver_scenario conditional target",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "illustrative-three-driver-scenario-tsr": {
+          "value": 10.325141528238092,
+          "unit": "%",
+          "basis": "M37 illustrative_three_driver_scenario conditional TSR at provisional Dec 9 price",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "scenario-normalized-target": {
+          "value": 188.45700754642505,
+          "unit": "USD/share",
+          "basis": "M37 scenario_normalized conditional target",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "scenario-normalized-tsr": {
+          "value": 7.043585608233638,
+          "unit": "%",
+          "basis": "M37 scenario_normalized conditional TSR at provisional Dec 9 price",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "normalized-threshold-target": {
+          "value": 193.6940000000001,
+          "unit": "USD/share",
+          "basis": "M37 normalized_threshold conditional target",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "normalized-threshold-tsr": {
+          "value": 10.000000000000053,
+          "unit": "%",
+          "basis": "M37 normalized_threshold conditional TSR at provisional Dec 9 price",
+          "class": "derived",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "threshold-exfuel": {
+          "value": 10.192009323049799,
+          "unit": "%",
+          "basis": "Annual ex-fuel growth at 10% TSR, no normalization",
+          "class": "reverse-solved",
+          "sources": [
+            "legacy-m37"
+          ]
+        },
+        "normalized-threshold-exfuel": {
+          "value": 11.508995531561016,
+          "unit": "%",
+          "basis": "Annual ex-fuel growth at 10% TSR with fixed normalization",
+          "class": "reverse-solved",
+          "sources": [
+            "legacy-m37"
+          ]
+        }
+      },
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Selected benchmark checks: M37 OLS slope; M37 OLS intercept, absolute tolerance 1e-9. Full upstream forecast, economic validity and native workbook/browser not retested. Legacy recorded checks: Three-driver scenario recalculated from register inputs, reproducing inherited FY2028 EPS and $197.31 conditional target; OLS estimates and 2023–25 holdout recomputed from rounded archived rows. Three pitch JSON files fetched at recorded commit. No full date refresh, source-vintage authentication, independent validation of weight-specific cost, or economic forecast adoption."
+      }
+    },
+    "m38": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-09",
+      "title": "Competitive capture and weight-specific economics",
+      "status": "historical",
+      "sources": [
+        "legacy-m38"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m29",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m32",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m33",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m37",
+          "rev": 1
+        }
+      ],
+      "limits": [
+        "No industrial-segment shipment series or lane/customer cost data. Weight can reflect demand, mode shift or mix; revenue per hundredweight is not matched-lane base pricing. No estimate of causal weight/yield elasticity or incremental weight margin. Provisional December price retained; no full revaluation or rating adopted.",
+        "Archived calculations and source records not fully re-executed or independently reverified during migration."
+      ],
+      "change": "Initial compact encoding of legacy M38; status competitive_and_unit_economics_diagnostic_not_adopted. Original revision and artifact lineage retained in pinned record.",
+      "method": [
+        "Reported carrier KPIs; two-carrier shares use only ODFL and XPO NA LTL and are not national or industrial share. Sequential FY2028 ex-fuel revenue bridge: count, then weight, then realized yield; interaction terms assigned to later drivers. Separate incremental EBIT fractions are scenario inputs, not estimated margins. Inherited 30% margin ceiling applied before fixed normalization reduction.",
+        "Retrieve pinned legacy record for exact definitions, variable names, source tables, all numerical parameters, non-inlined outputs and artifact locators. Where implementation is unavailable, do not infer reproducibility from method summary alone.",
+        "ODFL can benefit from industrial freight expansion without beating XPO's shipment growth. Observed two-carrier share fell and XPO growth was stronger; no relative capture advantage established. Heavier shipments can improve trailer load efficiency but may dilute yield and add weight-dependent costs. Do not equate shipment, weight and yield conversion or treat the weight scenario as validated. Keep principal forecast and November valuation intact."
+      ],
+      "inputs": {
+        "shipment-growth-pct": {
+          "value": 4,
+          "unit": "%",
+          "basis": "Illustrative M38 driver assumptions",
+          "class": "assumption",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "weight-growth-pct": {
+          "value": 2,
+          "unit": "%",
+          "basis": "Illustrative M38 driver assumptions",
+          "class": "assumption",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "realized-yield-growth-pct": {
+          "value": 4,
+          "unit": "%",
+          "basis": "Illustrative M38 driver assumptions",
+          "class": "assumption",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "shipment-incremental-ebit-pct": {
+          "value": 45,
+          "unit": "%",
+          "basis": "Illustrative M38 driver assumptions",
+          "class": "assumption",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "yield-incremental-ebit-pct": {
+          "value": 45,
+          "unit": "%",
+          "basis": "Illustrative M38 driver assumptions",
+          "class": "assumption",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "weight-incremental-ebit-pct": {
+          "value": 45,
+          "unit": "%",
+          "basis": "Illustrative M38 driver assumptions",
+          "class": "assumption",
+          "sources": [
+            "legacy-m38"
+          ]
+        }
+      },
+      "outputs": {
+        "two-carrier-shares": {
+          "value": [
+            [
+              "q3_2025",
+              46.87523198472878,
+              49.70161451988466
+            ],
+            [
+              "q3_2026",
+              44.987541528239205,
+              48.45502024352433
+            ]
+          ],
+          "unit": "%",
+          "basis": "Period, count share %, weight share %; ODFL + XPO NA LTL only",
+          "class": "derived",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "weight-conversion-grid": {
+          "value": [
+            [
+              20,
+              189.43688554314423,
+              7.596751463895357,
+              183.62393738644835,
+              4.315195543890904
+            ],
+            [
+              30,
+              191.37011360713495,
+              8.688107489632468,
+              185.55716545043904,
+              5.406551569628015
+            ],
+            [
+              35,
+              192.33672763913032,
+              9.233785502501025,
+              186.52377948243443,
+              5.952229582496593
+            ],
+            [
+              40,
+              193.30334167112565,
+              9.77946351536958,
+              187.49039351442977,
+              6.497907595365127
+            ],
+            [
+              45,
+              194.26995570312104,
+              10.325141528238158,
+              188.45700754642516,
+              7.0435856082337045
+            ],
+            [
+              60,
+              196.20756098257172,
+              11.418968602558287,
+              190.39461282587584,
+              8.137412682553835
+            ],
+            [
+              100,
+              196.20756098257172,
+              11.418968602558287,
+              190.39461282587584,
+              8.137412682553835
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "Weight EBIT conversion %, base target USD/share, base TSR %, normalized target USD/share, normalized TSR %",
+          "class": "derived",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "required-ebit-m": {
+          "value": 2109.8536953320313,
+          "unit": "USDm",
+          "basis": "M38 threshold required_ebit_m",
+          "class": "reverse-solved",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "minimum-realized-yield-growth-pct": {
+          "value": 3.876328547369712,
+          "unit": "%",
+          "basis": "M38 threshold minimum_realized_yield_growth_pct",
+          "class": "reverse-solved",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "normalized-minimum-realized-yield-growth-pct": {
+          "value": 5.11783138344738,
+          "unit": "%",
+          "basis": "M38 threshold normalized_minimum_realized_yield_growth_pct",
+          "class": "reverse-solved",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "max-normalized-tsr-at-fixed-revenue-and-margin-ceiling-pct": {
+          "value": 8.137412682553835,
+          "unit": "%",
+          "basis": "M38 threshold max_normalized_tsr_at_fixed_revenue_and_margin_ceiling_pct",
+          "class": "reverse-solved",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "illustrative-target": {
+          "value": 194.26995570312104,
+          "unit": "USD/share",
+          "basis": "4% count/2% weight/4% yield, 45% conversion",
+          "class": "derived",
+          "sources": [
+            "legacy-m38"
+          ]
+        },
+        "illustrative-tsr": {
+          "value": 10.325141528238158,
+          "unit": "%",
+          "basis": "Scenario TSR at provisional Dec 9 price",
+          "class": "derived",
+          "sources": [
+            "legacy-m38"
+          ]
+        }
+      },
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Selected benchmark checks: M38 shipment share q3_2025; M38 weight share q3_2025; M38 shipment share q3_2026; M38 weight share q3_2026, absolute tolerance 1e-9. Full upstream forecast, economic validity and native workbook/browser not retested. Legacy recorded checks: Reconstructed M37 baseline EPS within 1e-10; recomputed two-carrier shares using matched daily shipment and pounds denominators; separate sequential revenue bridge and bisection thresholds; pitch JSON retrieved at pinned commit."
+      }
+    },
+    "migration-scope": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-12-11",
+      "title": "ODFL archive mapping and adoption state",
+      "status": "historical",
+      "text": "M01–M38 mapped to stable m01–m38 IDs. M37–38 December diagnostics, not date migration. M23 operating/M25 valuation candidates, M33 policy adopted prospectively, no formal rating. M36 keeps group B and independent C forecasts separate. All 54 exhibits retained at pinned commit. Original HTML M01–M16 and workbook bytes not established as available. Selected scalar benchmarks inlined, full original data and artifact locators in pinned source. Full-ticker recoverability unverified.",
+      "sources": [
+        "legacy-register"
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "m23",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m25",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m33",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m36",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m37",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "m38",
+          "rev": 1
+        }
+      ]
+    }
+  },
+  "sources": {
+    "legacy-register": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "principal; inputs; principal_mechanisms; unresolved; historical_consolidations; provenance; report_synthesis; all modules"
+    },
+    "legacy-m01": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=01]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m02": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=02]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m03": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=03]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m04": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=04]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m05": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=05]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m06": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=06]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m07": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=07]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m08": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=08]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m09": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=09]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m10": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=10]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m11": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=11]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m12": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=12]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m13": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=13]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m14": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=14]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m15": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=15]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m16": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=16]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m17": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=17]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m18": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=18]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m19": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=19]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m20": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=20]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m21": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=21]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m22": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=22]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m23": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=23]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m24": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=24]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m25": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=25]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m26": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=26]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m27": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=27]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m28": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=28]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m29": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=29]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m30": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=30]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m31": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=31]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m32": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=32]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m33": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=33]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m34": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=34]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m35": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=35]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m36": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL.json",
+      "locator": "modules[id=36]; method, inputs, outputs or recorded_outputs, validation, limitation, original artifact locators, sources"
+    },
+    "legacy-m37": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL_M37.json",
+      "locator": "method; inputs; outputs; sources; decision; validation; limitations; parent_register"
+    },
+    "legacy-m38": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "ODFL_M38.json",
+      "locator": "method; inputs; outputs; sources; decision; validation; limitations; parent_register"
+    }
+  }
+}
