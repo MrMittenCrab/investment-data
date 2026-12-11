@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "ticker": "3382.T",
   "kind": "pitch",
   "principal": null,
   "records": {
     "completion-probability-frontier": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Relative completion thresholds",
       "status": "historical",
@@ -15,19 +15,89 @@
         {
           "kind": "model",
           "id": "completion-probability",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-completion-probability-frontier"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+            "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+          },
+          {
+            "title": "FINA5220 Financial Data Analysis Assignment Five",
+            "locator": "Q2",
+            "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+          },
+          {
+            "title": "3382.T model register",
+            "locator": "M01, M03, M04 and M05",
+            "role": "Prior valuation and financing calculations; internal provenance only"
+          }
+        ],
+        "limitations": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates.",
+        "model_module": "06",
+        "definition": "Relative break-even probabilities, actual Table B and separate hypothetical 40% price premium; common fallback, no delay.",
+        "data": {
+          "ACT_offer": 2809,
+          "Ito_offer": 3405,
+          "hypothetical_Ito_offer": 3932.6,
+          "fallback": 2412.10002175366,
+          "relative_threshold": 0.39973812764841116,
+          "relative_threshold_40pct": 0.2610325445082232,
+          "grid": [
+            {
+              "ACT_probability": 0.25,
+              "ACT_expected_value_jpy_per_share": 2511.3250163152447,
+              "Ito_threshold": 0.09993453191210279,
+              "Ito_threshold_40pct": 0.0652581361270558
+            },
+            {
+              "ACT_probability": 0.5,
+              "ACT_expected_value_jpy_per_share": 2610.55001087683,
+              "Ito_threshold": 0.19986906382420558,
+              "Ito_threshold_40pct": 0.1305162722541116
+            },
+            {
+              "ACT_probability": 0.75,
+              "ACT_expected_value_jpy_per_share": 2709.775005438415,
+              "Ito_threshold": 0.2998035957363084,
+              "Ito_threshold_40pct": 0.19577440838116741
+            },
+            {
+              "ACT_probability": 0.8,
+              "ACT_expected_value_jpy_per_share": 2729.620004350732,
+              "Ito_threshold": 0.31979050211872895,
+              "Ito_threshold_40pct": 0.20882603560657859
+            },
+            {
+              "ACT_probability": 1,
+              "ACT_expected_value_jpy_per_share": 2809,
+              "Ito_threshold": 0.39973812764841116,
+              "Ito_threshold_40pct": 0.2610325445082232
+            }
+          ]
+        },
+        "finding": "At ACT 80% closing probability, Ito needs 32.0% under actual offers or 20.9% under the assignment's hypothetical 40% price gap."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "completion-threshold-delay-and-optionality": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Delay and negotiation optionality",
       "status": "historical",
@@ -36,19 +106,121 @@
         {
           "kind": "model",
           "id": "completion-probability",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-completion-threshold-delay-and-optionality"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+            "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+          },
+          {
+            "title": "FINA5220 Financial Data Analysis Assignment Five",
+            "locator": "Q2",
+            "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+          },
+          {
+            "title": "3382.T model register",
+            "locator": "M01, M03, M04 and M05",
+            "role": "Prior valuation and financing calculations; internal provenance only"
+          }
+        ],
+        "limitations": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates.",
+        "model_module": "06",
+        "definition": "Separate illustrative sensitivities: discount successful cash offers at 5% with fixed present fallback, or retain an ACT rescue opportunity conditional on Ito failure with no delay/cost.",
+        "data": {
+          "timing": [
+            {
+              "ACT_years": 0.5,
+              "Ito_years": 0.5,
+              "discount_rate_pct": 5,
+              "ACT_offer_PV": 2741.3033049124297,
+              "Ito_offer_PV": 3322.939748389755,
+              "relative_threshold": 0.36142833204539765,
+              "ito_threshold_if_ACT_80pct": 0.28914266563631813
+            },
+            {
+              "ACT_years": 0.5,
+              "Ito_years": 1,
+              "discount_rate_pct": 5,
+              "ACT_offer_PV": 2741.3033049124297,
+              "Ito_offer_PV": 3242.8571428571427,
+              "relative_threshold": 0.3962689874045182,
+              "ito_threshold_if_ACT_80pct": 0.3170151899236146
+            },
+            {
+              "ACT_years": 0.5,
+              "Ito_years": 1.5,
+              "discount_rate_pct": 5,
+              "ACT_offer_PV": 2741.3033049124297,
+              "Ito_offer_PV": 3164.7045222759575,
+              "relative_threshold": 0.4374187012306026,
+              "ito_threshold_if_ACT_80pct": 0.3499349609844821
+            },
+            {
+              "ACT_years": 0.5,
+              "Ito_years": 2,
+              "discount_rate_pct": 5,
+              "ACT_offer_PV": 2741.3033049124297,
+              "Ito_offer_PV": 3088.4353741496598,
+              "relative_threshold": 0.48674563882033867,
+              "ito_threshold_if_ACT_80pct": 0.38939651105627093
+            }
+          ],
+          "sequential": [
+            {
+              "conditional_ACT_close_after_Ito_failure": 0,
+              "ACT_first_expected_value": 2729.620004350732,
+              "Ito_failure_expected_value": 2412.10002175366,
+              "ito_min_probability": 0.31979050211872895
+            },
+            {
+              "conditional_ACT_close_after_Ito_failure": 0.2,
+              "ACT_first_expected_value": 2729.620004350732,
+              "Ito_failure_expected_value": 2491.480017402928,
+              "ito_min_probability": 0.2606839384846176
+            },
+            {
+              "conditional_ACT_close_after_Ito_failure": 0.4,
+              "ACT_first_expected_value": 2729.620004350732,
+              "Ito_failure_expected_value": 2570.860013052196,
+              "ito_min_probability": 0.190327755272174
+            },
+            {
+              "conditional_ACT_close_after_Ito_failure": 0.6,
+              "ACT_first_expected_value": 2729.620004350732,
+              "Ito_failure_expected_value": 2650.240008701464,
+              "ito_min_probability": 0.10517250061532508
+            },
+            {
+              "conditional_ACT_close_after_Ito_failure": 0.8,
+              "ACT_first_expected_value": 2729.620004350732,
+              "Ito_failure_expected_value": 2729.620004350732,
+              "ito_min_probability": 0
+            }
+          ]
+        },
+        "finding": "With ACT closing probability 80%, a 40% conditional ACT rescue probability reduces the Ito threshold from 32.0% to 19.0%, absent timing and cost effects."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "completion-threshold-fallback-sensitivity": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Fallback sensitivity",
       "status": "historical",
@@ -57,19 +229,216 @@
         {
           "kind": "model",
           "id": "completion-probability",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-completion-threshold-fallback-sensitivity"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "Table B p.10; pp.8–9 financing and regulatory context; p.12 closing feasibility; Exhibits 10–11 pp.22–23",
+            "role": "Reported offers, unaffected price, standalone valuation benchmarks, decision perspective"
+          },
+          {
+            "title": "FINA5220 Financial Data Analysis Assignment Five",
+            "locator": "Q2",
+            "role": "Stated 40% higher price; hypothetical scenario only, not a reconciled case fact"
+          },
+          {
+            "title": "3382.T model register",
+            "locator": "M01, M03, M04 and M05",
+            "role": "Prior valuation and financing calculations; internal provenance only"
+          }
+        ],
+        "limitations": "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates.",
+        "model_module": "06",
+        "definition": "Break-even Ito closing probabilities for distinct common fallback values and ACT closing-probability scenarios; actual and hypothetical offers.",
+        "data": [
+          {
+            "label": "Unaffected share price",
+            "value": 1801,
+            "relative_threshold": 0.628428927680798,
+            "relative_threshold_40pct": 0.47288421842747236,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.1571072319201995,
+                "ito_min_probability_40pct": 0.11822105460686809
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.314214463840399,
+                "ito_min_probability_40pct": 0.23644210921373618
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.47132169576059857,
+                "ito_min_probability_40pct": 0.35466316382060425
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.5027431421446384,
+                "ito_min_probability_40pct": 0.3783073747419779
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.628428927680798,
+                "ito_min_probability_40pct": 0.47288421842747236
+              }
+            ]
+          },
+          {
+            "label": "Illustrative weaker standalone outcome",
+            "value": 2000,
+            "relative_threshold": 0.5758007117437722,
+            "relative_threshold_40pct": 0.4186070578495292,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.14395017793594306,
+                "ito_min_probability_40pct": 0.1046517644623823
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.2879003558718861,
+                "ito_min_probability_40pct": 0.2093035289247646
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.4318505338078292,
+                "ito_min_probability_40pct": 0.3139552933871469
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.4606405693950178,
+                "ito_min_probability_40pct": 0.33488564627962336
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.5758007117437722,
+                "ito_min_probability_40pct": 0.4186070578495292
+              }
+            ]
+          },
+          {
+            "label": "Case SOTP",
+            "value": 2399.21677032942,
+            "relative_threshold": 0.4074269858374897,
+            "relative_threshold_40pct": 0.26724123607287315,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.10185674645937243,
+                "ito_min_probability_40pct": 0.06681030901821829
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.20371349291874485,
+                "ito_min_probability_40pct": 0.13362061803643657
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.3055702393781173,
+                "ito_min_probability_40pct": 0.20043092705465487
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.3259415886699918,
+                "ito_min_probability_40pct": 0.21379298885829853
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.4074269858374897,
+                "ito_min_probability_40pct": 0.26724123607287315
+              }
+            ]
+          },
+          {
+            "label": "Case DCF (base)",
+            "value": 2412.10002175366,
+            "relative_threshold": 0.39973812764841116,
+            "relative_threshold_40pct": 0.2610325445082232,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.09993453191210279,
+                "ito_min_probability_40pct": 0.0652581361270558
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.19986906382420558,
+                "ito_min_probability_40pct": 0.1305162722541116
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.2998035957363084,
+                "ito_min_probability_40pct": 0.19577440838116741
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.31979050211872895,
+                "ito_min_probability_40pct": 0.20882603560657859
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.39973812764841116,
+                "ito_min_probability_40pct": 0.2610325445082232
+              }
+            ]
+          },
+          {
+            "label": "Illustrative stronger standalone outcome",
+            "value": 2600,
+            "relative_threshold": 0.2596273291925466,
+            "relative_threshold_40pct": 0.15683625994296865,
+            "thresholds": [
+              {
+                "act_probability": 0.25,
+                "ito_min_probability": 0.06490683229813665,
+                "ito_min_probability_40pct": 0.03920906498574216
+              },
+              {
+                "act_probability": 0.5,
+                "ito_min_probability": 0.1298136645962733,
+                "ito_min_probability_40pct": 0.07841812997148433
+              },
+              {
+                "act_probability": 0.75,
+                "ito_min_probability": 0.19472049689440996,
+                "ito_min_probability_40pct": 0.11762719495722648
+              },
+              {
+                "act_probability": 0.8,
+                "ito_min_probability": 0.20770186335403729,
+                "ito_min_probability_40pct": 0.12546900795437493
+              },
+              {
+                "act_probability": 1,
+                "ito_min_probability": 0.2596273291925466,
+                "ito_min_probability_40pct": 0.15683625994296865
+              }
+            ]
+          }
+        ],
+        "finding": "At ACT 80%, required Ito probability rises from 32.0% with DCF fallback to 50.3% with the unaffected share price."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "mbo-debt-capacity-and-funding-gap": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Funding capacity",
       "status": "historical",
@@ -78,19 +447,415 @@
         {
           "kind": "model",
           "id": "mbo-debt-capacity",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-mbo-debt-capacity-and-funding-gap"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "pp.8–9 bidder funding and regulation; p.3 Table A debt/EBITDA target; Exhibit 4 p.16 balance sheet; Exhibit 7 p.19 ACT rating; Exhibit 9 p.21 forecast EBITDA; Exhibit 11 p.23 EBIT and annual FCFF",
+            "role": "Case-reported transaction facts and operating forecasts"
+          }
+        ],
+        "limitations": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations.",
+        "model_module": "05",
+        "definition": "Debt capacity based on first forecast year FCFF and level annual repayment, no interest shield, illustrative legacy service/liquidity reserves. Not a lender commitment.",
+        "data": {
+          "first_year_fcff_jpy_bn": 358.5,
+          "reported_consideration_jpy_bn": 9000,
+          "amortization_matrix": [
+            {
+              "years": 10,
+              "scenarios": [
+                {
+                  "rate_pct": 0,
+                  "annual_service_jpy_bn": 600,
+                  "first_year_fcff_less_service_jpy_bn": -241.5,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3585
+                },
+                {
+                  "rate_pct": 1,
+                  "annual_service_jpy_bn": 633.492459307028,
+                  "first_year_fcff_less_service_jpy_bn": -274.99245930702796,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3395.46267425655
+                },
+                {
+                  "rate_pct": 2,
+                  "annual_service_jpy_bn": 667.9591671918981,
+                  "first_year_fcff_less_service_jpy_bn": -309.45916719189813,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3220.2567247378443
+                },
+                {
+                  "rate_pct": 3,
+                  "annual_service_jpy_bn": 703.3830396309571,
+                  "first_year_fcff_less_service_jpy_bn": -344.8830396309571,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3058.077716984137
+                },
+                {
+                  "rate_pct": 4,
+                  "annual_service_jpy_bn": 739.7456659808186,
+                  "first_year_fcff_less_service_jpy_bn": -381.24566598081856,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 2907.75613689878
+                },
+                {
+                  "rate_pct": 5,
+                  "annual_service_jpy_bn": 777.0274497927396,
+                  "first_year_fcff_less_service_jpy_bn": -418.5274497927396,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 2768.241972112757
+                },
+                {
+                  "rate_pct": 6,
+                  "annual_service_jpy_bn": 815.2077493223023,
+                  "first_year_fcff_less_service_jpy_bn": -456.70774932230233,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 2638.5912079321706
+                }
+              ]
+            },
+            {
+              "years": 15,
+              "scenarios": [
+                {
+                  "rate_pct": 0,
+                  "annual_service_jpy_bn": 400,
+                  "first_year_fcff_less_service_jpy_bn": -41.5,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 5377.5
+                },
+                {
+                  "rate_pct": 1,
+                  "annual_service_jpy_bn": 432.7426811094456,
+                  "first_year_fcff_less_service_jpy_bn": -74.24268110944558,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4970.621327402617
+                },
+                {
+                  "rate_pct": 2,
+                  "annual_service_jpy_bn": 466.9528335014644,
+                  "first_year_fcff_less_service_jpy_bn": -108.4528335014644,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4606.460964955799
+                },
+                {
+                  "rate_pct": 3,
+                  "annual_service_jpy_bn": 502.59948277372797,
+                  "first_year_fcff_less_service_jpy_bn": -144.09948277372797,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4279.749728609227
+                },
+                {
+                  "rate_pct": 4,
+                  "annual_service_jpy_bn": 539.6466022258389,
+                  "first_year_fcff_less_service_jpy_bn": -181.14660222583893,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3985.941894432274
+                },
+                {
+                  "rate_pct": 5,
+                  "annual_service_jpy_bn": 578.053725655466,
+                  "first_year_fcff_less_service_jpy_bn": -219.553725655466,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3721.1074066877445
+                },
+                {
+                  "rate_pct": 6,
+                  "annual_service_jpy_bn": 617.7765837318759,
+                  "first_year_fcff_less_service_jpy_bn": -259.2765837318759,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 3481.8412621051457
+                }
+              ]
+            },
+            {
+              "years": 20,
+              "scenarios": [
+                {
+                  "rate_pct": 0,
+                  "annual_service_jpy_bn": 300,
+                  "first_year_fcff_less_service_jpy_bn": 58.5,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 7170
+                },
+                {
+                  "rate_pct": 1,
+                  "annual_service_jpy_bn": 332.4918893433079,
+                  "first_year_fcff_less_service_jpy_bn": 26.00811065669211,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 6469.33073840796
+                },
+                {
+                  "rate_pct": 2,
+                  "annual_service_jpy_bn": 366.94030875174207,
+                  "first_year_fcff_less_service_jpy_bn": -8.440308751742066,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 5861.98885403807
+                },
+                {
+                  "rate_pct": 3,
+                  "annual_service_jpy_bn": 403.29424558115454,
+                  "first_year_fcff_less_service_jpy_bn": -44.79424558115454,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 5333.574737473303
+                },
+                {
+                  "rate_pct": 4,
+                  "annual_service_jpy_bn": 441.4905019717731,
+                  "first_year_fcff_less_service_jpy_bn": -82.99050197177309,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4872.131994670919
+                },
+                {
+                  "rate_pct": 5,
+                  "annual_service_jpy_bn": 481.4555231441477,
+                  "first_year_fcff_less_service_jpy_bn": -122.95552314414772,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4467.702407800587
+                },
+                {
+                  "rate_pct": 6,
+                  "annual_service_jpy_bn": 523.1073418611085,
+                  "first_year_fcff_less_service_jpy_bn": -164.60734186110847,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4111.966756855647
+                }
+              ]
+            },
+            {
+              "years": 25,
+              "scenarios": [
+                {
+                  "rate_pct": 0,
+                  "annual_service_jpy_bn": 240,
+                  "first_year_fcff_less_service_jpy_bn": 118.5,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 8962.5
+                },
+                {
+                  "rate_pct": 1,
+                  "annual_service_jpy_bn": 272.4405204032879,
+                  "first_year_fcff_less_service_jpy_bn": 86.0594795967121,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 7895.301318672863
+                },
+                {
+                  "rate_pct": 2,
+                  "annual_service_jpy_bn": 307.3226305043681,
+                  "first_year_fcff_less_service_jpy_bn": 51.17736949563192,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 6999.1591457806
+                },
+                {
+                  "rate_pct": 3,
+                  "annual_service_jpy_bn": 344.5672262347666,
+                  "first_year_fcff_less_service_jpy_bn": 13.932773765233378,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 6242.613447323173
+                },
+                {
+                  "rate_pct": 4,
+                  "annual_service_jpy_bn": 384.0717767187275,
+                  "first_year_fcff_less_service_jpy_bn": -25.571776718727506,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 5600.515659798848
+                },
+                {
+                  "rate_pct": 5,
+                  "annual_service_jpy_bn": 425.71474379537756,
+                  "first_year_fcff_less_service_jpy_bn": -67.21474379537756,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 5052.679126927047
+                },
+                {
+                  "rate_pct": 6,
+                  "annual_service_jpy_bn": 469.3603092736437,
+                  "first_year_fcff_less_service_jpy_bn": -110.86030927364368,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4582.833182739226
+                }
+              ]
+            },
+            {
+              "years": 30,
+              "scenarios": [
+                {
+                  "rate_pct": 0,
+                  "annual_service_jpy_bn": 200,
+                  "first_year_fcff_less_service_jpy_bn": 158.5,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 10755
+                },
+                {
+                  "rate_pct": 1,
+                  "annual_service_jpy_bn": 232.48867929508268,
+                  "first_year_fcff_less_service_jpy_bn": 126.01132070491732,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 9252.063397331603
+                },
+                {
+                  "rate_pct": 2,
+                  "annual_service_jpy_bn": 267.89953376041757,
+                  "first_year_fcff_less_service_jpy_bn": 90.60046623958243,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 8029.129315035085
+                },
+                {
+                  "rate_pct": 3,
+                  "annual_service_jpy_bn": 306.1155559215153,
+                  "first_year_fcff_less_service_jpy_bn": 52.384444078484705,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 7026.758223784919
+                },
+                {
+                  "rate_pct": 4,
+                  "annual_service_jpy_bn": 346.98059480196787,
+                  "first_year_fcff_less_service_jpy_bn": 11.519405198032132,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 6199.193938288219
+                },
+                {
+                  "rate_pct": 5,
+                  "annual_service_jpy_bn": 390.30861048165934,
+                  "first_year_fcff_less_service_jpy_bn": -31.808610481659343,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 5511.023693137498
+                },
+                {
+                  "rate_pct": 6,
+                  "annual_service_jpy_bn": 435.89346894028324,
+                  "first_year_fcff_less_service_jpy_bn": -77.39346894028324,
+                  "max_new_debt_at_first_year_fcff_jpy_bn": 4934.69196780896
+                }
+              ]
+            }
+          ],
+          "twenty_year_reserve_sensitivity": [
+            {
+              "rate_pct": 0,
+              "max_new_debt_jpy_bn": 7170,
+              "other_funding_residual_jpy_bn": 1830,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 7170
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 6170
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 5170
+                }
+              ]
+            },
+            {
+              "rate_pct": 1,
+              "max_new_debt_jpy_bn": 6469.33073840796,
+              "other_funding_residual_jpy_bn": 2530.66926159204,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 6469.330738407961
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 5567.053090094438
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 4664.775441780915
+                }
+              ]
+            },
+            {
+              "rate_pct": 2,
+              "max_new_debt_jpy_bn": 5861.98885403807,
+              "other_funding_residual_jpy_bn": 3138.01114596193,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 5861.98885403807
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 5044.417186808213
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 4226.845519578357
+                }
+              ]
+            },
+            {
+              "rate_pct": 3,
+              "max_new_debt_jpy_bn": 5333.574737473303,
+              "other_funding_residual_jpy_bn": 3666.425262526697,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 5333.574737473303
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 4589.700994450527
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 3845.827251427751
+                }
+              ]
+            },
+            {
+              "rate_pct": 4,
+              "max_new_debt_jpy_bn": 4872.131994670919,
+              "other_funding_residual_jpy_bn": 4127.868005329081,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 4872.131994670919
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 4192.615677422534
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 3513.0993601741493
+                }
+              ]
+            },
+            {
+              "rate_pct": 5,
+              "max_new_debt_jpy_bn": 4467.702407800587,
+              "other_funding_residual_jpy_bn": 4532.297592199413,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 4467.702407800587
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 3844.5918906735874
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 3221.4813735465877
+                }
+              ]
+            },
+            {
+              "rate_pct": 6,
+              "max_new_debt_jpy_bn": 4111.966756855647,
+              "other_funding_residual_jpy_bn": 4888.033243144353,
+              "reserves": [
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 0,
+                  "max_new_debt_jpy_bn": 4111.966756855646
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 50,
+                  "max_new_debt_jpy_bn": 3538.470695927383
+                },
+                {
+                  "legacy_service_and_liquidity_reserve_jpy_bn": 100,
+                  "max_new_debt_jpy_bn": 2964.97463499912
+                }
+              ]
+            }
+          ]
+        },
+        "finding": "At 3%, 20 years, and zero reserve, capacity is ¥5.33tn, leaving ¥3.67tn to fund otherwise; a ¥100bn reserve reduces debt capacity to ¥3.85tn."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "mbo-debt-service-versus-fcff": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Debt service versus FCFF",
       "status": "historical",
@@ -99,19 +864,129 @@
         {
           "kind": "model",
           "id": "mbo-debt-capacity",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-mbo-debt-service-versus-fcff"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "pp.8–9 bidder funding and regulation; p.3 Table A debt/EBITDA target; Exhibit 4 p.16 balance sheet; Exhibit 7 p.19 ACT rating; Exhibit 9 p.21 forecast EBITDA; Exhibit 11 p.23 EBIT and annual FCFF",
+            "role": "Case-reported transaction facts and operating forecasts"
+          }
+        ],
+        "limitations": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations.",
+        "model_module": "05",
+        "definition": "Case Exhibit 11 annual FCFF vs level annual debt service on ¥6tn at illustrative coupons and maturities. Full tax-shield sensitivity first year only; no shield in base.",
+        "data": {
+          "years": [
+            "FY2024 ending Feb 2025",
+            "FY2025 ending Feb 2026",
+            "FY2026 ending Feb 2027",
+            "FY2027 ending Feb 2028",
+            "FY2028 ending Feb 2029"
+          ],
+          "fcff_jpy_bn": [
+            358.5,
+            368.6,
+            388.5,
+            376.1,
+            371.5
+          ],
+          "scenarios": [
+            {
+              "rate_pct": 0,
+              "initial_new_interest_jpy_bn": 0,
+              "EBIT_to_new_interest_x": null,
+              "level_debt_service_10y_jpy_bn": 600,
+              "level_debt_service_15y_jpy_bn": 400,
+              "level_debt_service_20y_jpy_bn": 300,
+              "remaining_fcff_20y_before_legacy_jpy_bn": 58.5,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 58.5
+            },
+            {
+              "rate_pct": 1,
+              "initial_new_interest_jpy_bn": 60,
+              "EBIT_to_new_interest_x": 9.69,
+              "level_debt_service_10y_jpy_bn": 633.492459307028,
+              "level_debt_service_15y_jpy_bn": 432.7426811094456,
+              "level_debt_service_20y_jpy_bn": 332.4918893433079,
+              "remaining_fcff_20y_before_legacy_jpy_bn": 26.00811065669211,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 45.80811065669212
+            },
+            {
+              "rate_pct": 2,
+              "initial_new_interest_jpy_bn": 120,
+              "EBIT_to_new_interest_x": 4.845,
+              "level_debt_service_10y_jpy_bn": 667.9591671918981,
+              "level_debt_service_15y_jpy_bn": 466.9528335014644,
+              "level_debt_service_20y_jpy_bn": 366.94030875174207,
+              "remaining_fcff_20y_before_legacy_jpy_bn": -8.440308751742066,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 31.159691248257957
+            },
+            {
+              "rate_pct": 3,
+              "initial_new_interest_jpy_bn": 180,
+              "EBIT_to_new_interest_x": 3.23,
+              "level_debt_service_10y_jpy_bn": 703.3830396309571,
+              "level_debt_service_15y_jpy_bn": 502.59948277372797,
+              "level_debt_service_20y_jpy_bn": 403.29424558115454,
+              "remaining_fcff_20y_before_legacy_jpy_bn": -44.79424558115454,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": 14.605754418845436
+            },
+            {
+              "rate_pct": 4,
+              "initial_new_interest_jpy_bn": 240,
+              "EBIT_to_new_interest_x": 2.4225,
+              "level_debt_service_10y_jpy_bn": 739.7456659808186,
+              "level_debt_service_15y_jpy_bn": 539.6466022258389,
+              "level_debt_service_20y_jpy_bn": 441.4905019717731,
+              "remaining_fcff_20y_before_legacy_jpy_bn": -82.99050197177309,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -3.7905019717730966
+            },
+            {
+              "rate_pct": 5,
+              "initial_new_interest_jpy_bn": 300,
+              "EBIT_to_new_interest_x": 1.938,
+              "level_debt_service_10y_jpy_bn": 777.0274497927396,
+              "level_debt_service_15y_jpy_bn": 578.053725655466,
+              "level_debt_service_20y_jpy_bn": 481.4555231441477,
+              "remaining_fcff_20y_before_legacy_jpy_bn": -122.95552314414772,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -23.95552314414772
+            },
+            {
+              "rate_pct": 6,
+              "initial_new_interest_jpy_bn": 360,
+              "EBIT_to_new_interest_x": 1.615,
+              "level_debt_service_10y_jpy_bn": 815.2077493223023,
+              "level_debt_service_15y_jpy_bn": 617.7765837318759,
+              "level_debt_service_20y_jpy_bn": 523.1073418611085,
+              "remaining_fcff_20y_before_legacy_jpy_bn": -164.60734186110847,
+              "remaining_fcff_after_20y_service_full_first_year_shield_jpy_bn": -45.807341861108455
+            }
+          ],
+          "principal_only_years_at_mean_fcff": 16.10133104336625,
+          "level_20y_max_rate_pct_before_legacy": 1.7600925014752162
+        },
+        "finding": "At 3%, 20-year debt service is ¥403.3bn versus annual forecast FCFF ¥358.5–388.5bn. Full first-year interest tax shield would leave only ¥14.6bn before legacy service."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "mbo-funding-and-pro-forma-leverage": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "MBO leverage",
       "status": "historical",
@@ -120,19 +995,66 @@
         {
           "kind": "model",
           "id": "mbo-debt-capacity",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-mbo-funding-and-pro-forma-leverage"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "pp.8–9 bidder funding and regulation; p.3 Table A debt/EBITDA target; Exhibit 4 p.16 balance sheet; Exhibit 7 p.19 ACT rating; Exhibit 9 p.21 forecast EBITDA; Exhibit 11 p.23 EBIT and annual FCFF",
+            "role": "Case-reported transaction facts and operating forecasts"
+          }
+        ],
+        "limitations": "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations.",
+        "model_module": "05",
+        "definition": "Reported rounded consideration and exploratory debt in JPY bn; gross debt includes leases; cash held constant, incremental borrowing, Exhibit 9 forecast EBITDA denominator.",
+        "data": {
+          "funding": {
+            "reported_consideration_jpy_bn": 9000,
+            "exploratory_new_debt_jpy_bn": 6000,
+            "other_funding_residual_jpy_bn": 3000,
+            "debt_fraction_pct": 66.66666666666667,
+            "new_debt_to_EBITDA": 5.44464609800363
+          },
+          "leverage": [
+            {
+              "scenario": "Standalone",
+              "gross_debt_jpy_bn": 4370,
+              "net_debt_jpy_bn": 2900,
+              "gross_debt_ebitda": 3.9655172413793105,
+              "net_debt_ebitda": 2.6315789473684212
+            },
+            {
+              "scenario": "MBO, new borrowing incremental",
+              "gross_debt_jpy_bn": 10370,
+              "net_debt_jpy_bn": 8900,
+              "gross_debt_ebitda": 9.41016333938294,
+              "net_debt_ebitda": 8.07622504537205
+            }
+          ],
+          "alternative_dcf_ebitda_jpy_bn": 1000.2,
+          "pro_forma_gross_to_dcf_ebitda": 10.367926414717056
+        },
+        "finding": "¥6tn prospective borrowing funds two-thirds of the reported ¥9tn consideration. With legacy debt unchanged gross debt/EBITDA rises from 3.97x to 9.41x."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "offer-and-valuation-benchmarks": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Offer normalization and case benchmarks",
       "status": "historical",
@@ -141,19 +1063,111 @@
         {
           "kind": "model",
           "id": "offer-normalization",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-offer-and-valuation-benchmarks"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "definition": "Reported live offer prices normalized to the November 18 case reference exchange rate, plus case valuation benchmark outputs in JPY/share; standalone and transaction benchmarks are identified separately. Initial bid retained only for chronology.",
+        "data": {
+          "offers": [
+            {
+              "date": "2024-07-19",
+              "event": "Unaffected stock price",
+              "jpy_per_share": 1801,
+              "usd_per_share": 11.5,
+              "jpy_per_usd": 156.649,
+              "common_date_jpy_per_share": null
+            },
+            {
+              "date": "2024-08-19",
+              "event": "ACT initial offer revealed",
+              "jpy_per_share": 2194,
+              "usd_per_share": 14.86,
+              "jpy_per_usd": 147.666,
+              "common_date_jpy_per_share": 2295
+            },
+            {
+              "date": "2024-10-09",
+              "event": "ACT revised offer revealed",
+              "jpy_per_share": 2693,
+              "usd_per_share": 18.19,
+              "jpy_per_usd": 148.046,
+              "common_date_jpy_per_share": 2809
+            },
+            {
+              "date": "2024-11-13",
+              "event": "J. Ito MBO offer revealed",
+              "jpy_per_share": 3400,
+              "usd_per_share": 22.05,
+              "jpy_per_usd": 154.186,
+              "common_date_jpy_per_share": 3405
+            },
+            {
+              "date": "2024-11-18",
+              "event": "Reference market price",
+              "jpy_per_share": 2556,
+              "usd_per_share": 16.55,
+              "jpy_per_usd": 154.415,
+              "common_date_jpy_per_share": null
+            }
+          ],
+          "valuation_benchmarks": [
+            {
+              "method": "Acquisition premium",
+              "base_jpy_per_share": 2413.34,
+              "source": "Ex 8 Price Premia!F9; case p.10, Exhibit 8"
+            },
+            {
+              "method": "Precedent transactions",
+              "base_jpy_per_share": 2482.91484297013,
+              "source": "Ex 9 Multiples!F15; case p.11, Exhibit 9"
+            },
+            {
+              "method": "Sum-of-the-parts",
+              "base_jpy_per_share": 2399.21677032942,
+              "source": "Ex 10 SoTP Valuation!G19; case p.11, Exhibit 10"
+            },
+            {
+              "method": "DCF",
+              "base_jpy_per_share": 2412.10002175366,
+              "source": "Ex 11 DCF Valuation!D32; case Exhibit 11, p.23"
+            }
+          ]
+        },
+        "finding": null,
+        "sources": [
+          {
+            "title": "Assessing the Offers for Seven & i Holdings",
+            "publisher": "Harvard Business School",
+            "case": "225-108",
+            "revision": "2026-01-26",
+            "scope": "Course case, decision date 2024-11-18; user-supplied licensed materials. Selective quantitative inputs and original analytical plan only.",
+            "locator": "Table B p.10; Exhibits 8–11 pp.20–23"
+          },
+          {
+            "title": "FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 8 F9; Ex 9 F15; Ex 10 G19; Ex 11 D32"
+          }
+        ],
+        "limitations": "Source values only; no new football-field range or recommendation yet. Q3 uses August FX; Table B uses November FX. Q2 stated 40% differential unresolved. Case DCF is dated August 31."
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "offer-implied-acquisition-multiples": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Offer-implied multiples",
       "status": "historical",
@@ -162,19 +1176,69 @@
         {
           "kind": "model",
           "id": "valuation-triangulation-original",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-offer-implied-acquisition-multiples"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "definition": "Implied EV/forecast FY24 EBITDA and premiums to the unaffected July 19 price; same November offer comparison basis.",
+        "data": {
+          "bids": [
+            {
+              "bidder": "ACT",
+              "offer_jpy_per_share": 2809,
+              "unaffected_premium_pct": 55.968906163242636,
+              "implied_ev_ebitda": 9.270709074410163
+            },
+            {
+              "bidder": "J. Ito",
+              "offer_jpy_per_share": 3405,
+              "unaffected_premium_pct": 89.06163242642977,
+              "implied_ev_ebitda": 10.679367513611616
+            }
+          ],
+          "benchmarks": {
+            "premium_median_pct": 34,
+            "premium_upper_quartile_pct": 50,
+            "ACT_four_deal_median": 8.3,
+            "broader_retail_median_range": [
+              6,
+              10
+            ]
+          }
+        },
+        "finding": "ACT 9.27x lies within broader 6–10x range; J. Ito 10.68x exceeds it.",
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "Table B p.10; acquisition premium range p.10 and Exhibit 8 p.20; transaction and analyst multiple ranges p.11 and Exhibits 9–10 pp.21–22; DCF Exhibit 11 p.23",
+            "role": "Reported historical deal and analyst benchmarks, source financials and sensitivity grid"
+          },
+          {
+            "title": "Course workbook FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 8 Price Premia, Ex 9 Multiples, Ex 10 SoTP Valuation, Ex 11 DCF Valuation",
+            "role": "Cross-check base-case values; original group workbook unchanged"
+          }
+        ],
+        "limitations": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation.",
+        "model_module": "04"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "offer-implied-transaction-assumptions": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Implied transaction assumptions",
       "status": "historical",
@@ -183,19 +1247,104 @@
         {
           "kind": "model",
           "id": "valuation-triangulation-original",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-offer-implied-transaction-assumptions"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "definition": "Acquisition premium over ¥1,801 unaffected price; implied EV/forecast FY24 EBITDA and required overseas segment multiple at fixed domestic multiples, other segments and net debt.",
+        "data": {
+          "offers": [
+            {
+              "bidder": "ACT",
+              "offer_jpy_per_share": 2809,
+              "premium_to_unaffected_pct": 55.968906163242636,
+              "implied_EV_jpy_bn": 10216.3214,
+              "implied_EV_EBITDA": 9.270709074410163,
+              "required_overseas_multiple_by_domestic_multiple": [
+                {
+                  "domestic_multiple": 6,
+                  "overseas_multiple": 11.671483053435116
+                },
+                {
+                  "domestic_multiple": 7,
+                  "overseas_multiple": 11.129498320610688
+                },
+                {
+                  "domestic_multiple": 8,
+                  "overseas_multiple": 10.58751358778626
+                }
+              ]
+            },
+            {
+              "bidder": "J. Ito",
+              "offer_jpy_per_share": 3405,
+              "premium_to_unaffected_pct": 89.06163242642977,
+              "implied_EV_jpy_bn": 11768.663,
+              "implied_EV_EBITDA": 10.679367513611616,
+              "required_overseas_multiple_by_domestic_multiple": [
+                {
+                  "domestic_multiple": 6,
+                  "overseas_multiple": 14.041470229007635
+                },
+                {
+                  "domestic_multiple": 7,
+                  "overseas_multiple": 13.499485496183206
+                },
+                {
+                  "domestic_multiple": 8,
+                  "overseas_multiple": 12.95750076335878
+                }
+              ]
+            }
+          ],
+          "benchmarks": {
+            "acquisition_premium_median_pct": 34,
+            "acquisition_premium_upper_quartile_pct": 50,
+            "ACT_precedent_median": 8.3,
+            "broader_transaction_multiple_range": [
+              6,
+              10
+            ],
+            "analyst_overseas_multiple_range": [
+              6.6,
+              10.2
+            ],
+            "sotp_full_grid_max_jpy_per_share": 3164.2094755432695
+          }
+        },
+        "finding": "ACT implies 9.27x transaction EV/EBITDA and J. Ito 10.68x. At domestic 7x, required overseas multiples are 11.13x and 13.50x, compared with analysts' 10.2x upper bound.",
+        "sources": [
+          {
+            "title": "HBS case 225-108, Assessing the Offers for Seven & i Holdings",
+            "locator": "Table B p.10; pp.10–11 benchmark ranges; Exhibits 8–11 pp.20–23; revision 2026-01-26",
+            "role": "Historical offers, comparable transaction metrics, analyst segment multiples, DCF stress scenarios"
+          },
+          {
+            "title": "FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 8 Price Premia F7:F9; Ex 9 Multiples F8:F15; Ex 10 SoTP Valuation E9:G19; Ex 11 DCF Valuation D32",
+            "role": "Stored source inputs and valuation output reconciliation"
+          }
+        ],
+        "limitations": "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here.",
+        "model_module": "04"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "sotp-required-overseas-multiples": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Reverse SOTP",
       "status": "historical",
@@ -204,19 +1353,87 @@
         {
           "kind": "model",
           "id": "valuation-triangulation-original",
-          "rev": 1
+          "rev": 2
         }
       ],
-      "sources": [
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations.",
+        "Original chart data and definitions retained; original case evidence not inspected."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
         "exhibit-sotp-required-overseas-multiples"
       ],
-      "limits": [
-        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      "payload": {
+        "definition": "Reverse-solved overseas multiple at domestic 6x, 7x, 8x; 8x is a stress rather than analyst-range value. Fixed other segments.",
+        "data": {
+          "bids": [
+            {
+              "bidder": "ACT",
+              "required_overseas_multiple_by_domestic": [
+                {
+                  "domestic_multiple": 6,
+                  "overseas_multiple": 11.671483053435116
+                },
+                {
+                  "domestic_multiple": 7,
+                  "overseas_multiple": 11.129498320610688
+                },
+                {
+                  "domestic_multiple": 8,
+                  "overseas_multiple": 10.58751358778626
+                }
+              ]
+            },
+            {
+              "bidder": "J. Ito",
+              "required_overseas_multiple_by_domestic": [
+                {
+                  "domestic_multiple": 6,
+                  "overseas_multiple": 14.041470229007635
+                },
+                {
+                  "domestic_multiple": 7,
+                  "overseas_multiple": 13.499485496183206
+                },
+                {
+                  "domestic_multiple": 8,
+                  "overseas_multiple": 12.95750076335878
+                }
+              ]
+            }
+          ],
+          "analyst_overseas_range": [
+            6.6,
+            10.2
+          ],
+          "full_sotp_grid_max_jpy_per_share": 3164.2094755432695
+        },
+        "finding": "At domestic 7x, ACT requires overseas 11.13x and Ito 13.50x, exceeding the analyst high of 10.2x. Ito exceeds even the case's full SOTP grid maximum of ¥3,164.",
+        "sources": [
+          {
+            "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings, HBS case 225-108, revised 2026-01-26",
+            "locator": "Table B p.10; acquisition premium range p.10 and Exhibit 8 p.20; transaction and analyst multiple ranges p.11 and Exhibits 9–10 pp.21–22; DCF Exhibit 11 p.23",
+            "role": "Reported historical deal and analyst benchmarks, source financials and sensitivity grid"
+          },
+          {
+            "title": "Course workbook FINA5220_Assignment_5_Q3.xlsx",
+            "locator": "Ex 8 Price Premia, Ex 9 Multiples, Ex 10 SoTP Valuation, Ex 11 DCF Valuation",
+            "role": "Cross-check base-case values; original group workbook unchanged"
+          }
+        ],
+        "limitations": "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation.",
+        "model_module": "04"
+      },
+      "sources": [
+        "hbs-case"
       ]
     },
     "standalone-ebit-margin-thresholds": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Reverse DCF margin",
       "status": "historical",
@@ -225,19 +1442,22 @@
         {
           "kind": "model",
           "id": "standalone-dcf-thresholds",
-          "rev": 1
+          "rev": 2
         }
-      ],
-      "sources": [
-        "exhibit-standalone-ebit-margin-thresholds"
       ],
       "limits": [
         "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
+        "exhibit-standalone-ebit-margin-thresholds"
       ]
     },
     "standalone-threshold-revenue-growth": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Reverse DCF revenue growth",
       "status": "historical",
@@ -246,19 +1466,22 @@
         {
           "kind": "model",
           "id": "standalone-dcf-thresholds",
-          "rev": 1
+          "rev": 2
         }
-      ],
-      "sources": [
-        "exhibit-standalone-threshold-revenue-growth"
       ],
       "limits": [
         "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
+        "exhibit-standalone-threshold-revenue-growth"
       ]
     },
     "standalone-threshold-wacc": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Reverse DCF WACC",
       "status": "historical",
@@ -267,19 +1490,22 @@
         {
           "kind": "model",
           "id": "standalone-dcf-thresholds",
-          "rev": 1
+          "rev": 2
         }
-      ],
-      "sources": [
-        "exhibit-standalone-threshold-wacc"
       ],
       "limits": [
         "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
+        "exhibit-standalone-threshold-wacc"
       ]
     },
     "valuation-football-field": {
       "type": "evidence",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Valuation triangulation",
       "status": "historical",
@@ -288,19 +1514,22 @@
         {
           "kind": "model",
           "id": "valuation-triangulation-original",
-          "rev": 1
+          "rev": 2
         }
-      ],
-      "sources": [
-        "exhibit-valuation-football-field"
       ],
       "limits": [
         "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
+        "exhibit-valuation-football-field"
       ]
     },
     "assignment-decision": {
       "type": "pitch",
-      "rev": 1,
+      "rev": 2,
       "as_of": "2024-11-18",
       "title": "Conditional Q1–Q2 transaction decision",
       "status": "historical",
@@ -309,29 +1538,78 @@
         {
           "kind": "model",
           "id": "valuation-triangulation",
-          "rev": 1
+          "rev": 2
         },
         {
           "kind": "model",
           "id": "standalone-dcf-thresholds",
-          "rev": 1
+          "rev": 2
         },
         {
           "kind": "model",
           "id": "mbo-debt-capacity",
-          "rev": 1
+          "rev": 2
         },
         {
           "kind": "model",
           "id": "completion-probability",
-          "rev": 1
+          "rev": 2
         }
-      ],
-      "sources": [
-        "legacy-decision"
       ],
       "limits": [
         "Case analysis as of 18 Nov 2024; no calibrated closing probabilities or unconditional investment preference."
+      ],
+      "previous": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+      "change": "Second migration: retain self-contained original analytical data and distinguish originating evidence from lineage.",
+      "evidence_status": "unverified",
+      "lineage": [
+        "legacy-decision"
+      ],
+      "payload": {
+        "decision": {
+          "status": "conditional_assignment_Q1_Q2_complete",
+          "reference_price": 2556,
+          "rating": null,
+          "decision_note": "M07 integrates Q1–Q2 findings: J. Ito conditional valuation preference; require credible committed financing and preserve ACT as alternative. No precise closing probabilities or unconditional transaction preference asserted.",
+          "decision_policy": {
+            "Q1": "Compare normalized live offers against case benchmarks, conditional on closing; explicitly distinguish transaction and standalone valuation measures.",
+            "Q2": "Compare completion-weighted present shareholder proceeds; derive thresholds without inventing closing probabilities. Consider alternative offers, failure values and timing if supported."
+          },
+          "valuation": "04",
+          "financing": "05",
+          "execution_risk": "06",
+          "assignment_synthesis": "07"
+        },
+        "assignment_outputs": {
+          "Q1": {
+            "conditional_preference": "J. Ito",
+            "offer_ACT_jpy_per_share": 2809,
+            "offer_Ito_jpy_per_share": 3405,
+            "incremental_premium_pct": 21.21751512993948,
+            "base_valuation_range_jpy_per_share": [
+              2399.216770329417,
+              2482.91484297013
+            ],
+            "required_ebit_margin_ACT_pct": 5.517933514730914,
+            "required_ebit_margin_Ito_pct": 6.295682045087435,
+            "synthesis": "J. Ito monetizes a degree of operating improvement not yet demonstrated; rejecting it for standalone operation requires substantially stronger evidence of sustainable profitability."
+          },
+          "Q2": {
+            "recommended_process": "Pursue Ito conditionally with binding financing and credible deleveraging by a defined deadline; preserve ACT negotiations and prefer ACT if sufficient relative execution certainty cannot be substantiated.",
+            "relative_actual_threshold": 0.39973812764841116,
+            "relative_hypothetical_40pct_threshold": 0.2610325445082232,
+            "ACT_scenario_probability": 0.8,
+            "Ito_actual_threshold": 0.31979050211872895,
+            "Ito_hypothetical_threshold": 0.20882603560657859,
+            "pro_forma_gross_debt_ebitda": 9.41016333938294,
+            "debt_service_3pct_20y_jpy_bn": 403.29424558115454,
+            "mean_FCFF_jpy_bn": 372.64,
+            "synthesis": "Preserve both alternatives to capture Ito's premium without unnecessarily losing ACT's offer; actual completion probabilities remain unestablished."
+          }
+        }
+      },
+      "sources": [
+        "hbs-case"
       ]
     }
   },
@@ -340,91 +1618,158 @@
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/completion-probability-frontier.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-completion-threshold-delay-and-optionality": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/completion-threshold-delay-and-optionality.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-completion-threshold-fallback-sensitivity": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/completion-threshold-fallback-sensitivity.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-mbo-debt-capacity-and-funding-gap": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/mbo-debt-capacity-and-funding-gap.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-mbo-debt-service-versus-fcff": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/mbo-debt-service-versus-fcff.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-mbo-funding-and-pro-forma-leverage": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/mbo-funding-and-pro-forma-leverage.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-offer-and-valuation-benchmarks": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/offer-and-valuation-benchmarks.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-offer-implied-acquisition-multiples": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/offer-implied-acquisition-multiples.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-offer-implied-transaction-assumptions": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/offer-implied-transaction-assumptions.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-sotp-required-overseas-multiples": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/sotp-required-overseas-multiples.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-standalone-ebit-margin-thresholds": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/standalone-ebit-margin-thresholds.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-standalone-threshold-revenue-growth": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/standalone-threshold-revenue-growth.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-standalone-threshold-wacc": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/standalone-threshold-wacc.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "exhibit-valuation-football-field": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
       "path": "3382.T/valuation-football-field.json",
-      "locator": "title; definition; data; finding; sources; limitations"
+      "locator": "title; definition; data; finding; sources; limitations",
+      "role": "lineage",
+      "verification": "not_applicable"
     },
     "legacy-decision": {
       "repo": "MrMittenCrab/investment-data",
       "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
       "path": "3382.T.json",
-      "locator": "principal; modules[id=07].outputs.Q1; outputs.Q2; limitation"
+      "locator": "principal; modules[id=07].outputs.Q1; outputs.Q2; limitation",
+      "role": "lineage",
+      "verification": "not_applicable"
+    },
+    "hbs-case": {
+      "role": "unclassified",
+      "verification": "unverified",
+      "institution": "Harvard Business School",
+      "title": "Esty, Sato and Kanno, Assessing the Offers for Seven & i Holdings",
+      "version": "Case 225-108; revision dated 2026-01-26 per archived exhibit",
+      "period": "Historical case perspective 2024-11-18",
+      "locator": "Table B p.10; pp.8–9, 12; Exhibits 8–11, including pp.22–23",
+      "note": "Originating educational case for assignment inputs, not an independently inspected primary corporate filing."
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "99a124bf42777c615d76db1b6cc21d5d694e2729",
+    "scope": "3382.T historical case migration; preserve the original November 2024 decision perspective.",
+    "tolerances": "Absolute 1e-8 JPY/share for reconstructed DCF; 1e-10 for relative probability thresholds.",
+    "rules": {
+      "completeness": {
+        "status": "fail",
+        "evidence": "10 of 14 full exhibit datasets embedded in this intermediate commit; remaining four pending."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "Original academic case and assignment citations retained as case premises; not freshly inspected, corporate facts not independently checked."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Independent no-context reviewer unavailable."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Completeness and separation tests outstanding; no compression acceptance asserted."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "JSON retrieval and record references checked; static and interactive export not yet tested."
+      }
     }
   }
 }
