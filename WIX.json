@@ -5204,14 +5204,618 @@
       "source_line_count": 40
     },
     "readme_text": "# Wix research data repository — v0.1\n\nResearch cut-off: 19 November 2026. Latest financial quarter: Q3 2026. This is a historical operating-KPI foundation for the short pitch, not a forecast or complete three-statement model.\n\n## Canonical storage\n\nExtract this archive into a permanent local folder, e.g. `~/Documents/Research/WIX/`. Keep `data/` next to future model and pitch files. Back up the folder to a cloud drive or Git repository if desired. No external cloud folder has been created. CSVs are interoperable with Excel, Python and JavaScript; the SQLite database is a convenience copy for SQL queries. The future standalone HTML should embed a snapshot of the validated data instead of relying on browser access to local files.\n\n| File | Purpose |\n|---|---|\n| `data/quarterly.csv` | 31 consecutive quarterly observations; primary historical inputs |\n| `data/observations.csv` | Selected additional KPIs: user/subscription counts, Partners revenue, Q1 cohort bookings by cohort age, Base44 milestones |\n| `data/derived.csv` | Reproducible historical ratios and year-over-year growth calculations |\n| `data/sources.csv` | Exact source URLs, source IDs, table locators and retrieval limitations |\n| `data/quality_checks.csv` | Component and annual/YTD reconciliations |\n| `wix.sqlite` | Indexed local database containing the same five CSV tables |\n| `build_dataset.py` | Source transcription and standard-library normalization/build script; not an automated web scraper |\n\nTo regenerate the CSVs and database after editing the source transcription: `python3 build_dataset.py`. For example: `sqlite3 -header -column wix.sqlite 'SELECT period, revenue_yoy_pct, bookings_yoy_pct FROM derived ORDER BY period;'`\n\n## Definitions and handling\n\n- The quarterly financial fields use USD thousands, exactly as shown in the release tables. No inflation or constant-currency adjustment is applied. `period` means fiscal calendar quarter.\n- `creative_revenue` and `business_revenue`: Wix's disclosed Creative Subscriptions and Business Solutions revenue categories. They reconcile to consolidated revenue; they are not interchangeable with Core Wix and Base44.\n- `*_bookings`: issuer-defined non-GAAP bookings from 2021 onward. Generally revenue plus the change in deferred revenue and unbilled contractual obligations. `*_collections`: separately retained older company-defined metric (2019–2020). Do not calculate bookings growth using collections as the denominator.\n- `reported_fcf`: the unadjusted line labeled Free Cash Flow in the company KPI disclosure, rather than the management-adjusted version. Not net income, FCFF or SBC-adjusted cash flow. Underlying historical reporting conventions and adjustments can differ; reconstruct cash flow from CFO and capex before valuation.\n- `creative_arr`: quarter-end annualized recurring revenue for Creative Subscriptions. `consolidated_arr` additionally includes Business Solutions ARR. They are kept separate. The original 2024Q4 Creative ARR is $1,343,070k; later release gives $1,343,071k. Keep original until further reconciliation.\n- Base44 is included in consolidated reporting after its June 2025 acquisition. Q3 2025 release explicitly includes it in Creative Subscriptions ARR. Do not use these series as legacy Wix-only metrics. Do not deduct May/August/November Base44 ARR milestones from unmatched quarter-end consolidated ARR.\n- 2019–2020 data use original 2020 earnings-release basis. FY2020 revenue was later recast from $988.760m to $984.367m; this is flagged rather than spliced. YoY comparisons crossing that boundary are provisional. Registered users and subscription counts are in thousands as printed in 2020 releases; earlier counts exclude DeviantArt.\n- `observations.csv` uses its own explicit units and scope. Q1 cohort bookings are cumulative cash-linked bookings of users joining in Q1, compared at identical observation ages; not new subscription ARR. In 2026 they include Base44. Reported rounded values are not exact underlying data.\n- Growth = 100 × (current / prior-year same quarter − 1); FCF margin = 100 × reported FCF / revenue; bookings/revenue ratio = 100 × bookings / revenue; bookings-minus-revenue growth in percentage points. Blank means unavailable, not zero. Q3 2026 Creative bookings = total bookings − Business Solutions bookings; derived, not independently transcribed.\n- Source URLs point to original company disclosures where possible, including SEC 6-K exhibits and annual 20-Fs. Earlier quarters frequently use later filings' comparative columns; exact with original or later basis as noted. Q3 2026 SEC page fetch failed, but indexed company-release tables and issuer-published republications supported extracted fields; proxy milestones are indexed/mirror-supported. The 2025 year-end Base44 ARR is a lower-confidence search-indexed shareholder-update observation. Original PDFs have not been archived or reviewed. Sources registry identifies these limits.\n\n## Coverage and quality\n\nRevenue, segment revenues and reported FCF: 31/31. Bookings: 23/23 quarters from 2021 Q1; collections: 8/8 quarters from 2019 Q1–2020 Q4. Creative ARR: 28/31; consolidated ARR: 8/31 (2024Q4 onward). Additional observations are intentionally sparse. All 86 arithmetic checks passed, including quarterly component sums, FY2019–FY2025 revenue/bookings-or-collections/FCF tie-outs, and 2026 nine-month totals. These checks establish internal consistency, not an independent audit of every transcription; the derived Q3 2026 Creative bookings check is tautological. Full statement-level data, SBC, debt, detailed R&D and S&M, constant currency, and actual standalone core metrics remain to be expanded.\n\n## Implications for Proposition I\n\nThe data distinguish bookings growth from revenue growth and support testing a leading-indicator hypothesis. Consolidated bookings slowed relative to revenue in Q2 and Q3 2026. However, Base44 affects both metrics, and Q1-cohort bookings grew strongly at matching ages in 2026. Wix reported lower gross subscription additions in 2025 in connection with targeting higher-value customers; causation by AI has not been established. The next modelling step is to obtain date-aligned Base44 revenue/ARR and legacy cohort disclosures, then estimate ranges for new customer ARR and net retention; total bookings do not directly identify either variable.",
-    "availability": "README recovered; underlying datasets and original build scripts not recovered"
+    "availability": "Recovered original v0.15 ZIP and indexed 76 CSVs, 15 Python scripts, SQLite, logs and source notes; see original_python_recovery.",
+    "archive": {
+      "repository": "MrMittenCrab/model-data",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "commit": "4ac1a7c24c4360cf9ed25e24068cb04766f483a7",
+      "sha256": "f5ff4620f808c760b534f5a734d87cba265e4d22ef8f9586efc93c83ecc9fb3a",
+      "git_blob_sha": "4b12d08451f71d1e0f735754f20540670797e229",
+      "bytes": 668257
+    }
   },
   "unresolved_limitations": [
     "Only source workpapers retrieved; three user-identified chat titles not independently indexed and full transcripts unavailable.",
-    "Original v0.7 snapshot recovered from line 10 (embedded JSON) with 20 original modules; earlier v0.1–v0.6 variants, standalone pitch MD/HTML and historical CSV/SQLite archives not recovered.",
+    "Original v0.1–v0.6 HTML versions located and compared during prior audit but their source snapshots were not committed. Original November Python build pipeline, CSV and SQLite data now recovered and fully reproduced from v0.15 ZIP.",
     "Original source links preserved as recorded, not re-fetched; historical price and consensus snapshots not refreshed.",
-    "Source scripts preserved as text, not executed; no full browser model replay, independent primary-source validation, or complete dataset recovery. Selected arithmetic checks are not full Neo16 validation.",
+    "Original November v0.15 Python package reproduced; December HTML model execution and full source verification remain outstanding.",
     "Historical research only. The original stress threshold and target remain unvalidated; no new rating or executed trade inferred."
   ],
-  "pitch_register": "MrMittenCrab/pitch-data/WIX/research-archive.json"
+  "pitch_register": "MrMittenCrab/pitch-data/WIX/research-archive.json",
+  "original_python_recovery": {
+    "as_of": "2026-11-20",
+    "recovered_at": "2026-12-11",
+    "status": "original_python_pipeline_reproduced_not_empirically_validated",
+    "archive": {
+      "repository": "MrMittenCrab/model-data",
+      "path": "WIX/archive/wix_analysis_v0.15.zip",
+      "commit": "4ac1a7c24c4360cf9ed25e24068cb04766f483a7",
+      "sha256": "f5ff4620f808c760b534f5a734d87cba265e4d22ef8f9586efc93c83ecc9fb3a",
+      "git_blob_sha": "4b12d08451f71d1e0f735754f20540670797e229",
+      "bytes": 668257
+    },
+    "index_path": "WIX/archive/v0.15-index.json",
+    "index_commit": "926029912b2f735602fea903d03c72353fabf0ac",
+    "pitch_evidence": "MrMittenCrab/pitch-data/WIX/v0.15-pitch-evidence.json",
+    "pitch_evidence_commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+    "validation": {
+      "zip_crc": "all entries passed",
+      "original_sqlite_integrity": "ok",
+      "original_csv_sqlite_row_count_mismatches": 0,
+      "replay_scripts_passed": 15,
+      "replay_csv_byte_identical": 76,
+      "replay_sqlite_integrity": "ok",
+      "scope": "reproducibility only; no independent external-source audit, empirical validation, full browser replay, or live trade validation"
+    },
+    "build_order": [
+      {
+        "script": "WIX/build_dataset.py",
+        "stage": "dataset",
+        "tables": [
+          "derived",
+          "observations",
+          "quality_checks",
+          "quarterly",
+          "sources"
+        ]
+      },
+      {
+        "script": "WIX/build_core.py",
+        "stage": "core",
+        "tables": [
+          "base44_anchors",
+          "core_annual",
+          "core_evidence",
+          "core_quality_checks",
+          "core_quarterly",
+          "gross_profit_inputs"
+        ]
+      },
+      {
+        "script": "WIX/build_acquisition.py",
+        "stage": "acquisition",
+        "tables": [
+          "acquisition_arr_bridge",
+          "acquisition_cohort_curves",
+          "acquisition_evidence",
+          "acquisition_inputs",
+          "acquisition_partner_sensitivity"
+        ]
+      },
+      {
+        "script": "WIX/build_exposure.py",
+        "stage": "exposure",
+        "tables": [
+          "exposure_assumptions",
+          "exposure_bounds",
+          "exposure_cross_tab",
+          "exposure_evidence",
+          "exposure_inputs",
+          "exposure_product_mix",
+          "exposure_scenarios"
+        ]
+      },
+      {
+        "script": "WIX/build_base44_units.py",
+        "stage": "base44_units",
+        "tables": [
+          "base44_acquisition_sensitivity",
+          "base44_cohort_unit_sensitivity",
+          "base44_sm_sensitivity",
+          "base44_unit_inputs"
+        ]
+      },
+      {
+        "script": "WIX/build_base44_competition.py",
+        "stage": "base44_competition",
+        "tables": [
+          "base44_competition_budgets",
+          "base44_competition_inputs",
+          "base44_competition_scenarios"
+        ]
+      },
+      {
+        "script": "WIX/build_base44_capability.py",
+        "stage": "base44_capability",
+        "tables": [
+          "base44_capability_benchmarks",
+          "base44_capability_boundaries",
+          "base44_capability_evidence"
+        ]
+      },
+      {
+        "script": "WIX/build_funding.py",
+        "stage": "funding",
+        "tables": [
+          "funding_assumptions",
+          "funding_historical",
+          "funding_inputs",
+          "funding_scenarios",
+          "funding_sensitivity"
+        ]
+      },
+      {
+        "script": "WIX/build_forecast.py",
+        "stage": "forecast",
+        "tables": [
+          "forecast_2026_bridge",
+          "forecast_annual",
+          "forecast_assumptions",
+          "forecast_inputs",
+          "forecast_terminal_sensitivity",
+          "forecast_valuation",
+          "forecast_valuation_sensitivity"
+        ]
+      },
+      {
+        "script": "WIX/build_sotp.py",
+        "stage": "sotp",
+        "tables": [
+          "sotp_inputs",
+          "sotp_reverse",
+          "sotp_segment_cashflows",
+          "sotp_sensitivity",
+          "sotp_tieout",
+          "sotp_valuation"
+        ]
+      },
+      {
+        "script": "WIX/build_comps.py",
+        "stage": "comps",
+        "tables": [
+          "comps_private",
+          "comps_public",
+          "comps_sotp_sensitivity"
+        ]
+      },
+      {
+        "script": "WIX/build_risk_reward.py",
+        "stage": "risk_reward",
+        "tables": [
+          "risk_exit_marks",
+          "risk_inputs",
+          "risk_probability_scenarios",
+          "risk_probability_thresholds"
+        ]
+      },
+      {
+        "script": "WIX/build_guidance_stress.py",
+        "stage": "guidance_stress",
+        "tables": [
+          "guidance_entry_thresholds",
+          "guidance_event_evidence",
+          "guidance_pacing",
+          "guidance_stress_inputs",
+          "guidance_stress_scenarios",
+          "guidance_stress_thresholds"
+        ]
+      },
+      {
+        "script": "WIX/build_trade_options.py",
+        "stage": "trade_options",
+        "tables": [
+          "options_april_theoretical",
+          "options_expected_returns",
+          "options_payoffs",
+          "options_quotes",
+          "options_term_structure"
+        ]
+      },
+      {
+        "script": "WIX/build_product_revaluation.py",
+        "stage": "product_revaluation",
+        "tables": [
+          "product_revaluation_annual",
+          "product_revaluation_assumptions",
+          "product_revaluation_guidance",
+          "product_revaluation_legacy",
+          "product_revaluation_risk",
+          "product_revaluation_sensitivity",
+          "product_revaluation_valuation"
+        ]
+      }
+    ],
+    "table_count": 76,
+    "row_count": 7785,
+    "historical_revision_comparison": {
+      "legacy_v0_14": [
+        {
+          "case": "short thesis",
+          "exposure_factor": "0.3522712417522951",
+          "dcf26": "0.0",
+          "sotp26": "0.0",
+          "dcf27": "0.0",
+          "sotp27": "0.0",
+          "sotp27_unfloored": "-21.657316125808464",
+          "comparable27": "25.885386223012343",
+          "constant27": "50.485710756702055",
+          "core28_fcff": "92.78241729234779",
+          "base44_arr27": "412.5",
+          "exit_claims": "1001.7432058313495",
+          "core_ev26": "55.67976736855749",
+          "base44_ev26": "62.55703165765567"
+        },
+        {
+          "case": "reference",
+          "exposure_factor": "0.3522712417522951",
+          "dcf26": "42.394756436713706",
+          "sotp26": "30.693113224462422",
+          "dcf27": "49.44174614806999",
+          "sotp27": "37.286211908251005",
+          "sotp27_unfloored": "37.286211908251005",
+          "comparable27": "79.71238088267158",
+          "constant27": "79.71238088267158",
+          "core28_fcff": "229.47705303429828",
+          "base44_arr27": "412.5",
+          "exit_claims": "771.2254093732618",
+          "core_ev26": "1260.8240307774718",
+          "base44_ev26": "1020.7505953213736"
+        },
+        {
+          "case": "favorable",
+          "exposure_factor": "0.3522712417522951",
+          "dcf26": "140.47408033688157",
+          "sotp26": "104.83395924728559",
+          "dcf27": "159.290588916258",
+          "sotp27": "120.97376003224107",
+          "sotp27_unfloored": "120.97376003224107",
+          "comparable27": "175.5722793731606",
+          "constant27": "120.25595933563865",
+          "core28_fcff": "422.669064107382",
+          "base44_arr27": "440.0",
+          "exit_claims": "643.2055356987746",
+          "core_ev26": "3789.1420552493337",
+          "base44_ev26": "1718.7196884973196"
+        }
+      ],
+      "product_led_v0_15": [
+        {
+          "case": "short thesis",
+          "exposure_factor": "0.5466457300310081",
+          "dcf26": "0.0",
+          "sotp26": "0.0",
+          "dcf27": "0.0",
+          "sotp27": "0.0",
+          "sotp27_unfloored": "-63.46075557983285",
+          "comparable27": "13.481944971111023",
+          "constant27": "32.68356444267966",
+          "core28_fcff": "-43.48875086056188",
+          "base44_arr27": "412.5",
+          "exit_claims": "1070.7465355911486",
+          "core_ev26": "-1480.0106467773405",
+          "base44_ev26": "-3.0608817321056705"
+        },
+        {
+          "case": "reference",
+          "exposure_factor": "0.38652876076959986",
+          "dcf26": "36.62097879247858",
+          "sotp26": "25.985965704131726",
+          "dcf27": "42.975115186526644",
+          "sotp27": "32.00747418897938",
+          "sotp27_unfloored": "32.00747418897938",
+          "comparable27": "77.0265887270178",
+          "constant27": "77.0265887270178",
+          "core28_fcff": "215.06391890577038",
+          "base44_arr27": "412.5",
+          "exit_claims": "778.5223017867788",
+          "core_ev26": "1065.8124084776337",
+          "base44_ev26": "1013.5190313096158"
+        },
+        {
+          "case": "favorable",
+          "exposure_factor": "0.23012354201681884",
+          "dcf26": "148.56255937673237",
+          "sotp26": "111.39860157160507",
+          "dcf27": "168.34968544089094",
+          "sotp27": "128.33399220264744",
+          "sotp27_unfloored": "128.33399220264744",
+          "comparable27": "179.6076150801005",
+          "constant27": "123.3338849519756",
+          "core28_fcff": "439.1231621779522",
+          "base44_arr27": "440.0",
+          "exit_claims": "634.3678093035057",
+          "core_ev26": "4062.7793441505028",
+          "base44_ev26": "1727.133084205469"
+        }
+      ],
+      "product_led_expected_returns": [
+        {
+          "entry_price": "63.54",
+          "method": "comparable27",
+          "expected_exit": "75.30216868306697",
+          "net_short_return": "-0.19623768306101824",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "63.54",
+          "method": "constant27",
+          "expected_exit": "70.76798947249101",
+          "net_short_return": "-0.12487823687631644",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "63.54",
+          "method": "hybrid",
+          "expected_exit": "44.78884256545907",
+          "net_short_return": "0.28398463544083713",
+          "spread_expected_payoff": "10.0",
+          "spread_max_debit_20pct": "8.333333333333334"
+        },
+        {
+          "entry_price": "59.25",
+          "method": "comparable27",
+          "expected_exit": "75.30216868306697",
+          "net_short_return": "-0.28204596586645586",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "59.25",
+          "method": "constant27",
+          "expected_exit": "70.76798947249101",
+          "net_short_return": "-0.20551973446433008",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "59.25",
+          "method": "hybrid",
+          "expected_exit": "44.78884256545907",
+          "net_short_return": "0.23294688000034397",
+          "spread_expected_payoff": "10.0",
+          "spread_max_debit_20pct": "8.333333333333334"
+        }
+      ],
+      "product_led_conditional_guidance": [
+        {
+          "guide": "450",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "47.904468051502946",
+          "downside_63_54": "0.24607384243778807",
+          "downside_59_25": "0.19148577128265076"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "67.10608752307158",
+          "downside_63_54": "-0.05612350524191978",
+          "downside_59_25": "-0.13259219448222082"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "53.28049473015695",
+          "downside_63_54": "0.1614653016972466",
+          "downside_59_25": "0.10075114379481931"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "72.4821142017256",
+          "downside_63_54": "-0.14073204598246125",
+          "downside_59_25": "-0.22332682197005216"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "61.34453474813795",
+          "downside_63_54": "0.0345524905864345",
+          "downside_59_25": "-0.03535079743692737"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "80.5461542197066",
+          "downside_63_54": "-0.26764485709327346",
+          "downside_59_25": "-0.35942876320179895"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "43.83139725450353",
+          "downside_63_54": "0.3101763101274232",
+          "downside_59_25": "0.26022958220247205"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "63.03301672607218",
+          "downside_63_54": "0.007978962447715232",
+          "downside_59_25": "-0.06384838356239952"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "48.62555667644334",
+          "downside_63_54": "0.23472526477111522",
+          "downside_59_25": "0.17931549913175804"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "67.82717614801199",
+          "downside_63_54": "-0.06747208290859286",
+          "downside_59_25": "-0.14476246663311376"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "55.816795809353046",
+          "downside_63_54": "0.12154869673665336",
+          "downside_59_25": "0.057944374525687015"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "75.01841528092169",
+          "downside_63_54": "-0.1806486509430545",
+          "downside_59_25": "-0.2661335912391847"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "39.75832645750412",
+          "downside_63_54": "0.3742787778170582",
+          "downside_59_25": "0.32897339312229334"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "58.95994592907277",
+          "downside_63_54": "0.07208143013735024",
+          "downside_59_25": "0.004895427357421656"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "43.970618622729724",
+          "downside_63_54": "0.30798522784498383",
+          "downside_59_25": "0.25787985446869666"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "63.17223809429837",
+          "downside_63_54": "0.005787880165275872",
+          "downside_59_25": "-0.06619811129617514"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "50.28905687056813",
+          "downside_63_54": "0.20854490288687233",
+          "downside_59_25": "0.15123954648830162"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "69.49067634213677",
+          "downside_63_54": "-0.09365244479283552",
+          "downside_59_25": "-0.17283841927656995"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "35.68525566050471",
+          "downside_63_54": "0.43838124550669333",
+          "downside_59_25": "0.39771720404211464"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "54.88687513207336",
+          "downside_63_54": "0.13618389782698526",
+          "downside_59_25": "0.07363923827724295"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "39.315680569016116",
+          "downside_63_54": "0.38124519091885245",
+          "downside_59_25": "0.33644420980563516"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "58.517300040584765",
+          "downside_63_54": "0.07904784323914438",
+          "downside_59_25": "0.012366244040763474"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "44.761317931783225",
+          "downside_63_54": "0.2955411090370912",
+          "downside_59_25": "0.244534718450916"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "63.96293740335186",
+          "downside_63_54": "-0.006656238642616552",
+          "downside_59_25": "-0.07954324731395546"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "31.612184863505302",
+          "downside_63_54": "0.5024837131963282",
+          "downside_59_25": "0.4664610149619358"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "50.81380433507395",
+          "downside_63_54": "0.20028636551662027",
+          "downside_59_25": "0.14238304919706424"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "34.66074251530251",
+          "downside_63_54": "0.45450515399272096",
+          "downside_59_25": "0.41500856514257367"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "53.86236198687115",
+          "downside_63_54": "0.1523078063130131",
+          "downside_59_25": "0.09093059937770209"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "39.23357899299831",
+          "downside_63_54": "0.38253731518731016",
+          "downside_59_25": "0.3378298904135306"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "58.435198464566945",
+          "downside_63_54": "0.08033996750760242",
+          "downside_59_25": "0.013751924648659153"
+        }
+      ]
+    },
+    "notes": [
+      "v0.15 product_revaluation_* supersedes v0.14 decision outputs for the original pitch. Legacy forecast_*, sotp_*, risk_*, guidance_* and options_* remain frozen comparison outputs; do not silently treat legacy option expected returns as product-led results.",
+      "Retain v0.15 scenario assumptions as historical; no new adopted model or investment decision. December workpapers remain distinct diagnostics, not integrated into this November forecast.",
+      "The package contains no HTML. Earlier HTML revisions and additional research presentations remain separate recovery items.",
+      "The 15 scripts recreate all 76 original CSVs, including 7,785 rows. All scripts and data are in the verified ZIP; selected rows below are serialized as original CSV strings to preserve precision."
+    ]
+  }
 }
