@@ -1,0 +1,1245 @@
+{
+  "schema_version": 1,
+  "ticker": "3382.T",
+  "kind": "model",
+  "principal": null,
+  "records": {
+    "offer-normalization": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Case offer normalization and valuation input extraction",
+      "status": "historical",
+      "text": "Record case Table B and Exhibits 8–11, reconcile source vintages; retain event-date FX and common-date bids separately.",
+      "sources": [
+        "source-offer-normalization"
+      ],
+      "limits": [
+        "Exchange-rate and offer-quote discrepancy; sensitivity ranges not selected."
+      ],
+      "outputs": {
+        "offers": {
+          "value": [
+            2809,
+            3405
+          ],
+          "unit": "JPY/share",
+          "basis": "ACT and J. Ito normalized November 18 case bids",
+          "class": "reported",
+          "sources": [
+            "source-offer-normalization"
+          ]
+        },
+        "unaffected": {
+          "value": 1801,
+          "unit": "JPY/share",
+          "basis": "July 19 2024 unaffected price",
+          "class": "reported",
+          "sources": [
+            "source-offer-normalization"
+          ]
+        },
+        "reference": {
+          "value": 2556,
+          "unit": "JPY/share",
+          "basis": "Nov 18 2024 market price",
+          "class": "reported",
+          "sources": [
+            "source-offer-normalization"
+          ]
+        }
+      }
+    },
+    "financing-inputs": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Financing feasibility and closing-risk inputs",
+      "status": "historical",
+      "text": "Source facts for future funding and completion threshold analysis; planned inputs only, no probability model.",
+      "sources": [
+        "source-financing-inputs"
+      ],
+      "limits": [
+        "Funding structure incomplete."
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "id": "offer-normalization",
+          "rev": 1
+        }
+      ]
+    },
+    "standalone-dcf-thresholds": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Standalone operating-performance thresholds",
+      "status": "adopted",
+      "method": [
+        "Reproduce Exhibit 11 exactly; FCFF_i=Revenue_0*(1+r)^i*m*(1-tax)+DA_i-deltaNWC_i-capex_i; TV=FCFF_4*(1+g)/(WACC-g); discount periods i+0.5. Equity/share=(PV FCFF+PV TV-net debt)*1000/shares_m. DCF affine in margin at fixed growth/WACC; reverse-solve required margin=(offer-DCF(0))/(DCF(1)-DCF(0)). Growth reverse-solved by bisection. Implied EV/EBITDA uses case net debt and forecast EBITDA.",
+        "Resolve the pinned legacy record for exact source input definitions, original variable names, additional conditions, sensitivity grids and original evidence; do not invent a missing workbook."
+      ],
+      "inputs": {
+        "revenue0": {
+          "value": 11628.9,
+          "unit": "JPYbn",
+          "basis": "Case base revenue",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "da": {
+          "value": [
+            418.8,
+            424.2,
+            420,
+            415,
+            410
+          ],
+          "unit": "JPYbn",
+          "basis": "FY2025–29 D&A",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "nwc-outflow": {
+          "value": [
+            42.9,
+            53.2,
+            38.9,
+            45.3,
+            43.9
+          ],
+          "unit": "JPYbn",
+          "basis": "FY2025–29 working capital outflow",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "capex": {
+          "value": [
+            407,
+            395.9,
+            390,
+            395,
+            400
+          ],
+          "unit": "JPYbn",
+          "basis": "FY2025–29 capex",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "tax": {
+          "value": 33,
+          "unit": "%",
+          "basis": "Case tax",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "terminal-growth": {
+          "value": 1,
+          "unit": "%",
+          "basis": "Terminal growth",
+          "class": "assumption",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "wacc": {
+          "value": 5,
+          "unit": "%",
+          "basis": "Case WACC",
+          "class": "assumption",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "net-debt": {
+          "value": 2900,
+          "unit": "JPYbn",
+          "basis": "Case net debt",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "shares": {
+          "value": 2604.6,
+          "unit": "million shares",
+          "basis": "Case shares",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "forecast-ebitda": {
+          "value": 1102,
+          "unit": "JPYbn",
+          "basis": "Exhibit 9 EBITDA",
+          "class": "reported",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "growth": {
+          "value": 1,
+          "unit": "%",
+          "basis": "Base annual growth, case",
+          "class": "assumption",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "margin": {
+          "value": 5,
+          "unit": "%",
+          "basis": "Base case EBIT margin",
+          "class": "assumption",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "offers": {
+          "ref": {
+            "kind": "model",
+            "id": "offer-normalization",
+            "rev": 1,
+            "output": "offers"
+          }
+        }
+      },
+      "outputs": {
+        "base-dcf": {
+          "value": 2412.100021753662,
+          "unit": "JPY/share",
+          "basis": "Exhibit 11 DCF",
+          "class": "derived",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "required-margin": {
+          "value": [
+            5.517933514730912,
+            6.295682045087434
+          ],
+          "unit": "%",
+          "basis": "ACT then Ito margin thresholds",
+          "class": "derived",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "required-growth": {
+          "value": [
+            3.767498556023041,
+            7.55867623314982
+          ],
+          "unit": "%",
+          "basis": "ACT then Ito required growth at 5% EBIT margin",
+          "class": "derived",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        },
+        "actual-margins": {
+          "value": [
+            4.657082487741848,
+            3.0982676926349852
+          ],
+          "unit": "%",
+          "basis": "FY23 and H1 FY24 actual EBIT margins",
+          "class": "derived",
+          "sources": [
+            "source-standalone-dcf-thresholds"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "offer-normalization",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "source-standalone-dcf-thresholds"
+      ],
+      "limits": [
+        "Illustrative threshold, not a forecast. Case August 31 DCF compared with November 18 offers without roll-forward. Case discounts full FY2025 FCFF for 0.5 year, retained for replication. Non-EBIT cash flows fixed when growth/margin vary; WACC scenarios illustrative, not calibrated. Reported J. Ito quote remains approximate; Q2 40% discrepancy unresolved. Financing/regulatory feasibility not assessed here."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Not independently recalculated in migration. Legacy recorded checks: Independent Python and JavaScript DCF match original case base value; Excel formula outputs checked against numerical reconstruction. Original DCF sensitivity table export failed preservation check, so standalone worksheet delivered; no changes to original group workbook."
+      },
+      "change": "Initial encoding of legacy M03"
+    },
+    "valuation-triangulation-original": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Valuation triangulation and implied transaction assumptions",
+      "status": "superseded",
+      "method": [
+        "Premium valuation=P0*(1+premium); transaction value=(EBITDA*multiple-net debt)*1000/shares_m; SOTP value=(sum of segment EBITDA*multiple-net debt)*1000/shares_m. Reverse-solve offer-implied transaction multiple=(offer*shares_m/1000+net debt)/EBITDA; required overseas multiple=(offer-implied EV minus other segments' EV)/overseas EBITDA. Use case analyst ranges rather than full arbitrary grids for market-based comparison. DCF range sourced separately from full illustrative grid.",
+        "Resolve the pinned legacy record for exact source input definitions, original variable names, additional conditions, sensitivity grids and original evidence; do not invent a missing workbook."
+      ],
+      "inputs": {
+        "unaffected": {
+          "value": 1801,
+          "unit": "JPY/share",
+          "basis": "Unaffected share price",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "shares": {
+          "value": 2604.6,
+          "unit": "million shares",
+          "basis": "Case shares",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "net-debt": {
+          "value": 2900,
+          "unit": "JPYbn",
+          "basis": "Case net debt",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "ebitda": {
+          "value": 1102,
+          "unit": "JPYbn",
+          "basis": "Exhibit 9 EBITDA",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "segment-ebitda": {
+          "value": [
+            355,
+            655,
+            55,
+            37
+          ],
+          "unit": "JPYbn",
+          "basis": "Four segment values in original source order; retrieve segment labels",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "base-multiples": {
+          "value": [
+            7,
+            9.5,
+            5,
+            4.5
+          ],
+          "unit": "x",
+          "basis": "Segment multiples in same order",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "premium-range": {
+          "value": [
+            15,
+            50
+          ],
+          "unit": "%",
+          "basis": "Case acquisition premium range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "transaction-range": {
+          "value": [
+            6,
+            10
+          ],
+          "unit": "x",
+          "basis": "Case transaction multiple range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "domestic-range": {
+          "value": [
+            6,
+            7
+          ],
+          "unit": "x",
+          "basis": "Domestic analyst range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "overseas-range": {
+          "value": [
+            6.6,
+            10.2
+          ],
+          "unit": "x",
+          "basis": "Overseas analyst range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "offers": {
+          "ref": {
+            "kind": "model",
+            "id": "offer-normalization",
+            "rev": 1,
+            "output": "offers"
+          }
+        }
+      },
+      "outputs": {
+        "valuation-ranges": {
+          "value": [
+            [
+              "Acquisition premium",
+              2071.1499999999996,
+              2413.34,
+              2701.5
+            ],
+            [
+              "Precedent transactions",
+              1425.1708515702987,
+              2482.91484297013,
+              3117.5612378100286
+            ],
+            [
+              "SOTP",
+              1533.6328035014974,
+              2399.216770329417,
+              2575.2514781540353
+            ],
+            [
+              "DCF",
+              1168,
+              2412.100021753662,
+              4123
+            ]
+          ],
+          "unit": "JPY/share",
+          "basis": "Columns method, low, base, high; distinct benchmark types",
+          "class": "derived",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        },
+        "offer-premium": {
+          "value": 21.21751512993948,
+          "unit": "%",
+          "basis": "Ito premium to ACT, actual normalized bids",
+          "class": "derived",
+          "sources": [
+            "source-valuation-triangulation-original"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "offer-normalization",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "source-valuation-triangulation-original"
+      ],
+      "limits": [
+        "No market-based range is a confidence interval. Acquisition premium and precedent transactions are control/transaction benchmarks, not standalone intrinsic values; transaction multiples may incorporate synergies. SOTP assumes other segment multiples and net debt unchanged; DCF illustrative full grid is not probability weighted. Common November Table B rounded quotes retained from M01; case standalone valuation dated August, not rolled forward. Q2 stated 40% differential is not reconciled; both offers assumed to close for Q1. Actual funding and regulatory feasibility not assessed here."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Not independently recalculated in migration. Legacy recorded checks: Independent Python and JavaScript calculations agree; formula-driven Excel reproduces original premium, precedent and SOTP base values and M03 DCF; scoped formula error scan found no matches, rendered summary inspected. DCF scenario endpoints are source-rounded, not independently recomputed in M04. Original group workbook not modified."
+      },
+      "change": "Initial encoding of legacy M04"
+    },
+    "valuation-triangulation": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Valuation triangulation and reverse market benchmarks",
+      "status": "adopted",
+      "method": [
+        "Premium valuation=P0*(1+premium). Transaction equity/share=(EBITDA*multiple-net debt)*1000/shares_m. SOTP equity/share=(sum(segment EBITDA*multiple)-net debt)*1000/shares_m. Reverse implied transaction multiple=(offer*shares_m/1000+net debt)/EBITDA. Required overseas multiple=(offer-implied EV minus other segment EV)/overseas EBITDA. Use case-reported DCF grid endpoints, not estimated confidence bounds.",
+        "Resolve the pinned legacy record for exact source input definitions, original variable names, additional conditions, sensitivity grids and original evidence; do not invent a missing workbook."
+      ],
+      "inputs": {
+        "unaffected": {
+          "value": 1801,
+          "unit": "JPY/share",
+          "basis": "Unaffected share price",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "shares": {
+          "value": 2604.6,
+          "unit": "million shares",
+          "basis": "Case shares",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "net-debt": {
+          "value": 2900,
+          "unit": "JPYbn",
+          "basis": "Case net debt",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "ebitda": {
+          "value": 1102,
+          "unit": "JPYbn",
+          "basis": "Exhibit 9 EBITDA",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "segment-ebitda": {
+          "value": [
+            355,
+            655,
+            55,
+            37
+          ],
+          "unit": "JPYbn",
+          "basis": "Four segment values in original source order; retrieve segment labels",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "base-multiples": {
+          "value": [
+            7,
+            9.5,
+            5,
+            4.5
+          ],
+          "unit": "x",
+          "basis": "Segment multiples in same order",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "premium-range": {
+          "value": [
+            15,
+            34,
+            50
+          ],
+          "unit": "%",
+          "basis": "Case acquisition premium range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "transaction-range": {
+          "value": [
+            6,
+            8.5,
+            10
+          ],
+          "unit": "x",
+          "basis": "Case transaction multiple range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "domestic-range": {
+          "value": [
+            6,
+            7
+          ],
+          "unit": "x",
+          "basis": "Domestic analyst range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "overseas-range": {
+          "value": [
+            6.6,
+            10.2
+          ],
+          "unit": "x",
+          "basis": "Overseas analyst range",
+          "class": "assumption",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "offers": {
+          "ref": {
+            "kind": "model",
+            "id": "offer-normalization",
+            "rev": 1,
+            "output": "offers"
+          }
+        }
+      },
+      "outputs": {
+        "valuation-ranges": {
+          "value": [
+            [
+              "Acquisition premium",
+              2071.1499999999996,
+              2413.34,
+              2701.5
+            ],
+            [
+              "Precedent transactions",
+              1425.1708515702987,
+              2482.91484297013,
+              3117.5612378100286
+            ],
+            [
+              "SOTP",
+              1533.6328035014974,
+              2399.216770329417,
+              2575.2514781540353
+            ],
+            [
+              "DCF",
+              1168,
+              2412.10002175366,
+              4123
+            ]
+          ],
+          "unit": "JPY/share",
+          "basis": "Columns method, low, base, high; distinct benchmark types",
+          "class": "derived",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        },
+        "offer-premium": {
+          "value": 21.21751512993948,
+          "unit": "%",
+          "basis": "Ito premium to ACT, actual normalized bids",
+          "class": "derived",
+          "sources": [
+            "source-valuation-triangulation"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "offer-normalization",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "source-valuation-triangulation"
+      ],
+      "limits": [
+        "Conditional on closing; no execution probability or synergy incorporated. Different benchmark types are not independent statistical estimates or probability ranges. SOTP other-segment multiples and EBITDA fixed at case levels; simultaneous endpoints are stress combinations. Broad industry range describes medians, not transaction distribution. DCF extremes are case grid scenarios, not defensible probability bounds. Case valuation data as of Aug 31 vs common November 18 price date, without roll-forward. Q2 40% gap differs from Table B 21.22%; J. Ito quote approximate. No final Q2 recommendation."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Not independently recalculated in migration. Legacy recorded checks: Independent formula calculations reproduce workbook cached outputs and rounded case base benchmarks; source ranges reconciled to narrative p.10–11 rather than arbitrary grid endpoints. Standalone workbook formula outputs and rendered preview inspected; no modification to Member B workbook. Source notes included in cells, not comments."
+      },
+      "change": "Initial encoding of legacy M04-R1; original M04 retained as a separately addressable historical state, not a fabricated revision chain. Existing duplicate M04 identifier corrected during M07; content preserved. M04 remains the canonical dependency; 04-R1 is the parallel corroborating analysis."
+    },
+    "mbo-debt-capacity": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Acquisition financing feasibility and incremental debt service capacity",
+      "status": "adopted",
+      "method": [
+        "Other funding=reported consideration-new debt. Gross debt=existing lease-inclusive debt+incremental borrowing. Net debt=gross debt-case cash. Leverage divides by Exhibit 9 forecast EBITDA; separately use Exhibit 11 implied EBITDA. Interest=new debt*coupon. EBIT/new interest is incremental-only coverage. Cash remaining=case full-year FCFF-new interest or level debt service; optional interest-only full tax shield. Annual payment=D*r/(1-(1+r)^(-n)), D/n if r=0. Maximum borrowing=first-year FCFF/payment per unit of debt. Reverse-solve rate for 20-year debt service equal to first-year FCFF by bisection. All outputs JPY billions unless identified. First-year full-shield amortization sensitivity subtracts D*r*tax from cash debt service, not principal; illustrative reserve reduces first-year FCFF available to new lenders.",
+        "Resolve the pinned legacy record for exact source input definitions, original variable names, additional conditions, sensitivity grids and original evidence; do not invent a missing workbook."
+      ],
+      "inputs": {
+        "consideration": {
+          "value": 9000,
+          "unit": "JPYbn",
+          "basis": "Reported consideration",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "new-debt": {
+          "value": 6000,
+          "unit": "JPYbn",
+          "basis": "Exploratory borrowing",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "legacy-debt": {
+          "value": 4370,
+          "unit": "JPYbn",
+          "basis": "Legacy debt incl leases",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "cash": {
+          "value": 1470,
+          "unit": "JPYbn",
+          "basis": "Case cash",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "ebitda": {
+          "value": 1102,
+          "unit": "JPYbn",
+          "basis": "Exhibit 9 EBITDA",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "ebit": {
+          "value": 581.4,
+          "unit": "JPYbn",
+          "basis": "Exhibit 11 EBIT",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "da": {
+          "value": 418.8,
+          "unit": "JPYbn",
+          "basis": "Exhibit 11 D&A",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "fcff": {
+          "value": [
+            358.5,
+            368.6,
+            388.5,
+            376.1,
+            371.5
+          ],
+          "unit": "JPYbn",
+          "basis": "Five forecast years FCFF",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "tax": {
+          "value": 33,
+          "unit": "%",
+          "basis": "Case tax rate",
+          "class": "reported",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "coupons": {
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "unit": "%",
+          "basis": "Illustrative annual coupons",
+          "class": "assumption",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "tenors": {
+          "value": [
+            10,
+            15,
+            20,
+            25,
+            30
+          ],
+          "unit": "years",
+          "basis": "Illustrative tenors",
+          "class": "assumption",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        }
+      },
+      "outputs": {
+        "other-funding": {
+          "value": 3000,
+          "unit": "JPYbn",
+          "basis": "Residual funding",
+          "class": "derived",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "gross-leverage": {
+          "value": 9.41016333938294,
+          "unit": "x",
+          "basis": "Incremental borrowing, Exhibit 9 EBITDA",
+          "class": "derived",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "mean-fcff": {
+          "value": 372.64,
+          "unit": "JPYbn",
+          "basis": "Mean five year FCFF",
+          "class": "derived",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        },
+        "20y-max-rate": {
+          "value": 1.7600925014752162,
+          "unit": "%",
+          "basis": "20y debt service equals first year FCFF before legacy",
+          "class": "derived",
+          "sources": [
+            "source-mbo-debt-capacity"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "financing-inputs",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "source-mbo-debt-capacity"
+      ],
+      "limits": [
+        "Illustrative post-MBO debt service, not actual loan underwriting. ¥6tn new debt assumed incremental to existing debt, no refinancing, asset sales, target cash sweep, fees, or sponsor equity injection beyond residual funding. Debt includes leases; management's 1.8x leverage target may use different definition. Exhibit 9 EBITDA and DCF EBIT+D&A are distinct case forecasts; both leverage bases shown. Exhibit 11 FCFF is after operating taxes, before financing flows; treating all FCFF as available to new lenders ignores existing interest/principal, lease-payment classification, minimum cash, contingencies and any tax-shield limitations; capacity is a generous screening ceiling, not a bankable commitment. Debt service assumes constant illustrative coupons, full annual amortization with level payments and no fees, or separately interest-only first-year screen. Full 33% interest shield only a sensitivity for interest-only cash. 20-year projection extends beyond explicit five-year cash flows; first-year FCFF used as a constant screening benchmark, not a forecast of 20-year FCFF. No completion probabilities inferred. ACT letter reported for initial bid, not proof of binding financing for revised offer. No post-November outcomes used. Full first-year amortization interest tax shield shown as a favorable sensitivity, not established deductibility; later shields decline as principal is repaid. Legacy-service/liquidity reserves of ¥50bn/¥100bn are illustrative, not estimates of actual existing obligations."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Not independently recalculated in migration. Legacy recorded checks: Arithmetic and reverse annuity checks: zero-coupon payment equals D/n; payment increases with rate and falls with tenor; 20-year reverse-rate payment equals first-year FCFF to floating point precision. Original group workbook unchanged. No actual financing documentation validated. Standalone workbook exported; calculated funding/leverage, 20-year repayment, tax-shield and maturity/reserve grids inspected against independent JS results. No formula error strings detected; sensitivity-sheet rendering inspected. Source references in cells and notes rather than individual comments. Workbook does not model actual financing commitments or a closing probability."
+      },
+      "change": "Initial encoding of legacy M05"
+    },
+    "completion-probability": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Break-even completion probability and negotiation optionality",
+      "status": "adopted",
+      "method": [
+        "Exclusive-choice expected shareholder value V=F+p(P-F). At common F<A<I, choose Ito iff pI>pA*(A-F)/(I-F); equality is indifference. Repeat using I=1.4*A for stated assignment assumption. Timing diagnostic substitutes PV cash consideration P/(1+k)^t with F held fixed as present value. Sequential diagnostic V_A=F+pA*(A-F), V_fail=F+q*(A-F), Ito-first threshold=(V_A-V_fail)/(I-V_fail), with q conditional successful ACT completion after Ito failure; equality only, not estimated q.",
+        "Resolve the pinned legacy record for exact source input definitions, original variable names, additional conditions, sensitivity grids and original evidence; do not invent a missing workbook."
+      ],
+      "inputs": {
+        "offers": {
+          "ref": {
+            "kind": "model",
+            "id": "offer-normalization",
+            "rev": 1,
+            "output": "offers"
+          }
+        },
+        "fallback": {
+          "ref": {
+            "kind": "model",
+            "id": "standalone-dcf-thresholds",
+            "rev": 1,
+            "output": "base-dcf"
+          }
+        },
+        "hypothetical-offer": {
+          "value": 3932.6,
+          "unit": "JPY/share",
+          "basis": "Assignment 40% hypothetical price gap",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "act-grid": {
+          "value": [
+            0.25,
+            0.5,
+            0.75,
+            0.8,
+            1
+          ],
+          "unit": "fraction",
+          "basis": "Illustrative ACT probabilities",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "fallback-grid": {
+          "value": [
+            [
+              "Unaffected share price",
+              1801
+            ],
+            [
+              "Illustrative weaker standalone outcome",
+              2000
+            ],
+            [
+              "Case SOTP",
+              2399.21677032942
+            ],
+            [
+              "Case DCF (base)",
+              2412.10002175366
+            ],
+            [
+              "Illustrative stronger standalone outcome",
+              2600
+            ]
+          ],
+          "unit": "JPY/share",
+          "basis": "Fallback scenario label and value",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "discount": {
+          "value": 5,
+          "unit": "%",
+          "basis": "Illustrative timing discount",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "act-years": {
+          "value": 0.5,
+          "unit": "years",
+          "basis": "Illustrative ACT close time",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "ito-years": {
+          "value": [
+            0.5,
+            1,
+            1.5,
+            2
+          ],
+          "unit": "years",
+          "basis": "Illustrative Ito close times",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "rescue-grid": {
+          "value": [
+            0,
+            0.2,
+            0.4,
+            0.6,
+            0.8
+          ],
+          "unit": "fraction",
+          "basis": "Conditional ACT completion after Ito failure",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "act-first": {
+          "value": 0.8,
+          "unit": "fraction",
+          "basis": "ACT-first probability",
+          "class": "assumption",
+          "sources": [
+            "source-completion-probability"
+          ]
+        }
+      },
+      "outputs": {
+        "relative-threshold": {
+          "value": 0.39973812764841116,
+          "unit": "fraction",
+          "basis": "Ito probability relative to ACT probability",
+          "class": "derived",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "relative-hypothetical": {
+          "value": 0.2610325445082232,
+          "unit": "fraction",
+          "basis": "Relative threshold hypothetical 40% gap",
+          "class": "derived",
+          "sources": [
+            "source-completion-probability"
+          ]
+        },
+        "ito-at-act-80": {
+          "value": 0.31979050211872895,
+          "unit": "fraction",
+          "basis": "Ito threshold when ACT 80%",
+          "class": "derived",
+          "sources": [
+            "source-completion-probability"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "mbo-debt-capacity",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "source-completion-probability"
+      ],
+      "limits": [
+        "No observed/calibrated closing probabilities. Common fallback F assumed same after exclusive choice of bidder; values compared on common approximate basis using August case DCF and November offers without roll-forward. Risk-neutral expected-value screening, not risk-adjusted market valuation; no separate failure costs, competing offers or FX uncertainty in baseline. All hypothetical ACT and Ito probabilities, fallback 2000/2600, 5% discount rate, durations and conditional ACT rescue probabilities are scenarios only. Timing diagnostic treats F as present value and discounts only successful offer proceeds; failure value assumed unchanged in PV terms. Sequential diagnostic assumes ACT price unchanged after Ito failure, no delay/extra cost, q is conditional probability of successful ACT completion on Ito failure and may differ from ACT-first probability; no guarantee ACT remains available. Relative ratio valid for F below both offers; if F at/above ACT, standalone should be considered explicitly and simple positive hurdle interpretation fails. 40% scenario increases Ito offer to 1.4*ACT, not case quote; does not establish financing feasibility at that higher amount. M05 financing analysis constrains diligence, not p estimates."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "Actual and hypothetical relative thresholds recalculated within 1e-10. Legacy recorded checks: Independent algebraic indifference checks for all probability/fallback scenarios, stated 40% scenario, sequential option and timing monotonicity passed. {\"base_indifference\":true,\"scenario_indifference\":true,\"all_fallbacks\":true,\"sequential\":true,\"delay_monotonic\":true} Standalone workbook exported; base and sequential indifference calculations checked against independent JS results, formula error scan found no matches, and upper worksheet rendered and inspected. Source references in cells rather than comments; original group workbook unchanged."
+      },
+      "change": "Initial encoding of legacy M06"
+    },
+    "workbook-integration": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Integrated workbook and affirmative Q1–Q2 synthesis",
+      "status": "historical",
+      "method": [
+        "Consolidate prior analytical worksheets, link common case inputs, reconstruct native two-variable DCF sensitivity table as 35 explicit formulas, compare all original numeric cells and preserve Q3 formulas; compose each answer within 200 words.",
+        "Resolve the pinned legacy record for exact source input definitions, original variable names, additional conditions, sensitivity grids and original evidence; do not invent a missing workbook."
+      ],
+      "inputs": {},
+      "outputs": {
+        "numeric-cells": {
+          "value": 666,
+          "unit": "cells",
+          "basis": "Original numeric cells verified in archived integration",
+          "class": "observed",
+          "sources": [
+            "source-workbook-integration"
+          ]
+        },
+        "mismatches": {
+          "value": 0,
+          "unit": "cells",
+          "basis": "Original numeric mismatches",
+          "class": "observed",
+          "sources": [
+            "source-workbook-integration"
+          ]
+        },
+        "sensitivity-cells": {
+          "value": 35,
+          "unit": "cells",
+          "basis": "DCF sensitivity formulas rebuilt",
+          "class": "observed",
+          "sources": [
+            "source-workbook-integration"
+          ]
+        },
+        "q3-formulas": {
+          "value": 25,
+          "unit": "formulas",
+          "basis": "Q3 formulas preserved",
+          "class": "observed",
+          "sources": [
+            "source-workbook-integration"
+          ]
+        }
+      },
+      "links": [
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "valuation-triangulation",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "mbo-debt-capacity",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "completion-probability",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "source-workbook-integration"
+      ],
+      "limits": [
+        "Course case perspective 2024-11-18; Q1 conditional on closing and Q2 decision threshold, not calibrated probabilities. Original workbook reconstructed via sheet copies; original numeric cells and Q3 formulas reconciled, native Exhibit 11 what-if object replaced by equivalent explicit formulas; spreadsheet metadata and all visual/conditional formatting not exhaustively audited. Original workbook left untouched. Source references in cells rather than individual cell comments. Q3 August FX intentionally not altered; group must agree normalization. DCF August valuation not rolled forward. Q4/Q5 outside scope."
+      ],
+      "validation": {
+        "status": "unverified",
+        "evidence": "Not independently recalculated in migration. Legacy recorded checks: Exported workbook compared with all 666 original numeric cached values, zero mismatches; all 35 sensitivity cells reproduce original values and 25 Q3 formulas preserved; no formula error strings detected in workbook scan; summary rendered and inspected. Q1 and Q2 drafts under 200 words. No actual financing or probability validation."
+      },
+      "change": "Initial encoding of legacy M07"
+    },
+    "migration-scope": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Migration coverage",
+      "status": "historical",
+      "text": "All eight original modules mapped, including original M04 and revised M04-R1, and all 14 pitch exhibits mapped in pitch file. Original workbook and case document bytes not established as available; legacy exact data grids remain accessible. Historical conditional adoptions preserved, no single principal selected. Full recoverability unverified.",
+      "sources": [
+        "legacy-register"
+      ]
+    }
+  },
+  "sources": {
+    "legacy-register": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "principal; principal_mechanisms; missing; modules; original inputs and output grids"
+    },
+    "source-offer-normalization": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=01]; method, inputs, outputs, validation, limitation"
+    },
+    "source-financing-inputs": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=02]; method, inputs, outputs, validation, limitation"
+    },
+    "source-standalone-dcf-thresholds": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=03]; method, inputs, outputs, validation, limitation"
+    },
+    "source-valuation-triangulation-original": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=04]; method, inputs, outputs, validation, limitation"
+    },
+    "source-valuation-triangulation": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=04-R1]; method, inputs, outputs, validation, limitation"
+    },
+    "source-mbo-debt-capacity": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=05]; method, inputs, outputs, validation, limitation"
+    },
+    "source-completion-probability": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=06]; method, inputs, outputs, validation, limitation"
+    },
+    "source-workbook-integration": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "modules[id=07]; method, inputs, outputs, validation, limitation"
+    }
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "ticker": "3382.T",
+  "kind": "pitch",
+  "principal": null,
+  "records": {
+    "completion-probability-frontier": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Relative completion thresholds",
+      "status": "historical",
+      "text": "At ACT 80%, Ito threshold 32.0% under actual offers or 20.9% under hypothetical 40% price gap.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "completion-probability",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-completion-probability-frontier"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "completion-threshold-delay-and-optionality": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Delay and negotiation optionality",
+      "status": "historical",
+      "text": "At ACT 80%, conditional ACT rescue probability 40% lowers Ito threshold from 32.0% to 19.0%, absent delay and costs.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "completion-probability",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-completion-threshold-delay-and-optionality"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "completion-threshold-fallback-sensitivity": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Fallback sensitivity",
+      "status": "historical",
+      "text": "At ACT 80%, Ito threshold rises from 32.0% using DCF fallback to 50.3% with unaffected price.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "completion-probability",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-completion-threshold-fallback-sensitivity"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "mbo-debt-capacity-and-funding-gap": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Funding capacity",
+      "status": "historical",
+      "text": "At 3%, 20 years and zero reserve, debt capacity ¥5.33tn, leaving ¥3.67tn otherwise funded; ¥100bn reserve reduces capacity to ¥3.85tn.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "mbo-debt-capacity",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-mbo-debt-capacity-and-funding-gap"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "mbo-debt-service-versus-fcff": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Debt service versus FCFF",
+      "status": "historical",
+      "text": "At 3%, 20-year debt service ¥403.3bn versus annual forecast FCFF ¥358.5–388.5bn; full first-year tax shield leaves ¥14.6bn before legacy service.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "mbo-debt-capacity",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-mbo-debt-service-versus-fcff"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "mbo-funding-and-pro-forma-leverage": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "MBO leverage",
+      "status": "historical",
+      "text": "Prospective ¥6tn borrowing funds two-thirds of ¥9tn consideration; gross leverage rises 3.97x to 9.41x.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "mbo-debt-capacity",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-mbo-funding-and-pro-forma-leverage"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "offer-and-valuation-benchmarks": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Offer normalization and case benchmarks",
+      "status": "historical",
+      "text": "Common-date normalized offers; transaction and standalone benchmarks distinct; initial bid only chronology.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "offer-normalization",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-offer-and-valuation-benchmarks"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "offer-implied-acquisition-multiples": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Offer-implied multiples",
+      "status": "historical",
+      "text": "ACT 9.27x within 6–10x range; Ito 10.68x above it.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-offer-implied-acquisition-multiples"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "offer-implied-transaction-assumptions": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Implied transaction assumptions",
+      "status": "historical",
+      "text": "At domestic 7x, required overseas multiples ACT 11.13x, Ito 13.50x vs analyst high 10.2x.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-offer-implied-transaction-assumptions"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "sotp-required-overseas-multiples": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Reverse SOTP",
+      "status": "historical",
+      "text": "Ito exceeds full SOTP grid max ¥3,164; overseas required multiple exceeds analyst range.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-sotp-required-overseas-multiples"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "standalone-ebit-margin-thresholds": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Reverse DCF margin",
+      "status": "historical",
+      "text": "ACT requires 5.52%, Ito 6.30%, versus FY2023 4.66%.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-standalone-ebit-margin-thresholds"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "standalone-threshold-revenue-growth": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Reverse DCF revenue growth",
+      "status": "historical",
+      "text": "At 4% growth ACT requires 4.96% margin, Ito 5.66%.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-standalone-threshold-revenue-growth"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "standalone-threshold-wacc": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Reverse DCF WACC",
+      "status": "historical",
+      "text": "At 4.5% WACC case margin suffices for ACT but not Ito; higher WACC raises both thresholds.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-standalone-threshold-wacc"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "valuation-football-field": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Valuation triangulation",
+      "status": "historical",
+      "text": "Ito exceeds central and market-based upper valuations; ACT within precedent range; DCF high scenarios may exceed Ito. Conditional on closing.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "valuation-triangulation-original",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "exhibit-valuation-football-field"
+      ],
+      "limits": [
+        "Historical case exhibit; see pinned source for exact scenario definitions and limitations."
+      ]
+    },
+    "assignment-decision": {
+      "type": "pitch",
+      "rev": 1,
+      "as_of": "2024-11-18",
+      "title": "Conditional Q1–Q2 transaction decision",
+      "status": "historical",
+      "text": "M07 integrates Q1–Q2 findings: J. Ito conditional valuation preference; require credible committed financing and preserve ACT as alternative. No precise closing probabilities or unconditional transaction preference asserted. Pursue Ito conditionally with binding financing and credible deleveraging by a defined deadline; preserve ACT negotiations and prefer ACT if sufficient relative execution certainty cannot be substantiated.",
+      "links": [
+        {
+          "kind": "model",
+          "id": "valuation-triangulation",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "standalone-dcf-thresholds",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "mbo-debt-capacity",
+          "rev": 1
+        },
+        {
+          "kind": "model",
+          "id": "completion-probability",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "legacy-decision"
+      ],
+      "limits": [
+        "Case analysis as of 18 Nov 2024; no calibrated closing probabilities or unconditional investment preference."
+      ]
+    }
+  },
+  "sources": {
+    "exhibit-completion-probability-frontier": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/completion-probability-frontier.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-completion-threshold-delay-and-optionality": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/completion-threshold-delay-and-optionality.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-completion-threshold-fallback-sensitivity": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/completion-threshold-fallback-sensitivity.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-mbo-debt-capacity-and-funding-gap": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/mbo-debt-capacity-and-funding-gap.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-mbo-debt-service-versus-fcff": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/mbo-debt-service-versus-fcff.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-mbo-funding-and-pro-forma-leverage": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/mbo-funding-and-pro-forma-leverage.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-offer-and-valuation-benchmarks": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/offer-and-valuation-benchmarks.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-offer-implied-acquisition-multiples": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/offer-implied-acquisition-multiples.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-offer-implied-transaction-assumptions": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/offer-implied-transaction-assumptions.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-sotp-required-overseas-multiples": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/sotp-required-overseas-multiples.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-standalone-ebit-margin-thresholds": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/standalone-ebit-margin-thresholds.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-standalone-threshold-revenue-growth": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/standalone-threshold-revenue-growth.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-standalone-threshold-wacc": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/standalone-threshold-wacc.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "exhibit-valuation-football-field": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "b82c67e2e8f17fe01f3f44bd6df56cdc35435049",
+      "path": "3382.T/valuation-football-field.json",
+      "locator": "title; definition; data; finding; sources; limitations"
+    },
+    "legacy-decision": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "4d0bdfbe1b936f155a3368d3c792a74e0b7598d4",
+      "path": "3382.T.json",
+      "locator": "principal; modules[id=07].outputs.Q1; outputs.Q2; limitation"
+    }
+  }
+}
