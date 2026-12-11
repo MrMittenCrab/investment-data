@@ -1,0 +1,1022 @@
+{
+  "ticker": "WIX",
+  "title": "November 20 source-backed pitch evidence: recovered v0.15 outputs",
+  "as_of": "2026-11-20",
+  "model_archive": {
+    "repository": "MrMittenCrab/model-data",
+    "path": "WIX/archive/wix_analysis_v0.15.zip",
+    "commit": "4ac1a7c24c4360cf9ed25e24068cb04766f483a7",
+    "sha256": "f5ff4620f808c760b534f5a734d87cba265e4d22ef8f9586efc93c83ecc9fb3a",
+    "git_blob_sha": "4b12d08451f71d1e0f735754f20540670797e229",
+    "bytes": 668257
+  },
+  "model_index": "MrMittenCrab/model-data/WIX/archive/v0.15-index.json",
+  "validation": {
+    "zip_crc": "all entries passed",
+    "original_sqlite_integrity": "ok",
+    "original_csv_sqlite_row_count_mismatches": 0,
+    "replay_scripts_passed": 15,
+    "replay_csv_byte_identical": 76,
+    "replay_sqlite_integrity": "ok",
+    "scope": "reproducibility only; no independent external-source audit, empirical validation, full browser replay, or live trade validation"
+  },
+  "tables": {
+    "product_revaluation_valuation": {
+      "source": "WIX/data/product_revaluation_valuation.csv",
+      "rows": [
+        {
+          "case": "short thesis",
+          "exposure_factor": "0.5466457300310081",
+          "dcf26": "0.0",
+          "sotp26": "0.0",
+          "dcf27": "0.0",
+          "sotp27": "0.0",
+          "sotp27_unfloored": "-63.46075557983285",
+          "comparable27": "13.481944971111023",
+          "constant27": "32.68356444267966",
+          "core28_fcff": "-43.48875086056188",
+          "base44_arr27": "412.5",
+          "exit_claims": "1070.7465355911486",
+          "core_ev26": "-1480.0106467773405",
+          "base44_ev26": "-3.0608817321056705"
+        },
+        {
+          "case": "reference",
+          "exposure_factor": "0.38652876076959986",
+          "dcf26": "36.62097879247858",
+          "sotp26": "25.985965704131726",
+          "dcf27": "42.975115186526644",
+          "sotp27": "32.00747418897938",
+          "sotp27_unfloored": "32.00747418897938",
+          "comparable27": "77.0265887270178",
+          "constant27": "77.0265887270178",
+          "core28_fcff": "215.06391890577038",
+          "base44_arr27": "412.5",
+          "exit_claims": "778.5223017867788",
+          "core_ev26": "1065.8124084776337",
+          "base44_ev26": "1013.5190313096158"
+        },
+        {
+          "case": "favorable",
+          "exposure_factor": "0.23012354201681884",
+          "dcf26": "148.56255937673237",
+          "sotp26": "111.39860157160507",
+          "dcf27": "168.34968544089094",
+          "sotp27": "128.33399220264744",
+          "sotp27_unfloored": "128.33399220264744",
+          "comparable27": "179.6076150801005",
+          "constant27": "123.3338849519756",
+          "core28_fcff": "439.1231621779522",
+          "base44_arr27": "440.0",
+          "exit_claims": "634.3678093035057",
+          "core_ev26": "4062.7793441505028",
+          "base44_ev26": "1727.133084205469"
+        }
+      ]
+    },
+    "product_revaluation_legacy": {
+      "source": "WIX/data/product_revaluation_legacy.csv",
+      "rows": [
+        {
+          "case": "short thesis",
+          "exposure_factor": "0.3522712417522951",
+          "dcf26": "0.0",
+          "sotp26": "0.0",
+          "dcf27": "0.0",
+          "sotp27": "0.0",
+          "sotp27_unfloored": "-21.657316125808464",
+          "comparable27": "25.885386223012343",
+          "constant27": "50.485710756702055",
+          "core28_fcff": "92.78241729234779",
+          "base44_arr27": "412.5",
+          "exit_claims": "1001.7432058313495",
+          "core_ev26": "55.67976736855749",
+          "base44_ev26": "62.55703165765567"
+        },
+        {
+          "case": "reference",
+          "exposure_factor": "0.3522712417522951",
+          "dcf26": "42.394756436713706",
+          "sotp26": "30.693113224462422",
+          "dcf27": "49.44174614806999",
+          "sotp27": "37.286211908251005",
+          "sotp27_unfloored": "37.286211908251005",
+          "comparable27": "79.71238088267158",
+          "constant27": "79.71238088267158",
+          "core28_fcff": "229.47705303429828",
+          "base44_arr27": "412.5",
+          "exit_claims": "771.2254093732618",
+          "core_ev26": "1260.8240307774718",
+          "base44_ev26": "1020.7505953213736"
+        },
+        {
+          "case": "favorable",
+          "exposure_factor": "0.3522712417522951",
+          "dcf26": "140.47408033688157",
+          "sotp26": "104.83395924728559",
+          "dcf27": "159.290588916258",
+          "sotp27": "120.97376003224107",
+          "sotp27_unfloored": "120.97376003224107",
+          "comparable27": "175.5722793731606",
+          "constant27": "120.25595933563865",
+          "core28_fcff": "422.669064107382",
+          "base44_arr27": "440.0",
+          "exit_claims": "643.2055356987746",
+          "core_ev26": "3789.1420552493337",
+          "base44_ev26": "1718.7196884973196"
+        }
+      ]
+    },
+    "product_revaluation_risk": {
+      "source": "WIX/data/product_revaluation_risk.csv",
+      "rows": [
+        {
+          "entry_price": "63.54",
+          "method": "comparable27",
+          "expected_exit": "75.30216868306697",
+          "net_short_return": "-0.19623768306101824",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "63.54",
+          "method": "constant27",
+          "expected_exit": "70.76798947249101",
+          "net_short_return": "-0.12487823687631644",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "63.54",
+          "method": "hybrid",
+          "expected_exit": "44.78884256545907",
+          "net_short_return": "0.28398463544083713",
+          "spread_expected_payoff": "10.0",
+          "spread_max_debit_20pct": "8.333333333333334"
+        },
+        {
+          "entry_price": "59.25",
+          "method": "comparable27",
+          "expected_exit": "75.30216868306697",
+          "net_short_return": "-0.28204596586645586",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "59.25",
+          "method": "constant27",
+          "expected_exit": "70.76798947249101",
+          "net_short_return": "-0.20551973446433008",
+          "spread_expected_payoff": "4.375",
+          "spread_max_debit_20pct": "3.6458333333333335"
+        },
+        {
+          "entry_price": "59.25",
+          "method": "hybrid",
+          "expected_exit": "44.78884256545907",
+          "net_short_return": "0.23294688000034397",
+          "spread_expected_payoff": "10.0",
+          "spread_max_debit_20pct": "8.333333333333334"
+        }
+      ]
+    },
+    "product_revaluation_guidance": {
+      "source": "WIX/data/product_revaluation_guidance.csv",
+      "rows": [
+        {
+          "guide": "450",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "47.904468051502946",
+          "downside_63_54": "0.24607384243778807",
+          "downside_59_25": "0.19148577128265076"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "67.10608752307158",
+          "downside_63_54": "-0.05612350524191978",
+          "downside_59_25": "-0.13259219448222082"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "53.28049473015695",
+          "downside_63_54": "0.1614653016972466",
+          "downside_59_25": "0.10075114379481931"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "72.4821142017256",
+          "downside_63_54": "-0.14073204598246125",
+          "downside_59_25": "-0.22332682197005216"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "61.34453474813795",
+          "downside_63_54": "0.0345524905864345",
+          "downside_59_25": "-0.03535079743692737"
+        },
+        {
+          "guide": "450",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "80.5461542197066",
+          "downside_63_54": "-0.26764485709327346",
+          "downside_59_25": "-0.35942876320179895"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "43.83139725450353",
+          "downside_63_54": "0.3101763101274232",
+          "downside_59_25": "0.26022958220247205"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "63.03301672607218",
+          "downside_63_54": "0.007978962447715232",
+          "downside_59_25": "-0.06384838356239952"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "48.62555667644334",
+          "downside_63_54": "0.23472526477111522",
+          "downside_59_25": "0.17931549913175804"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "67.82717614801199",
+          "downside_63_54": "-0.06747208290859286",
+          "downside_59_25": "-0.14476246663311376"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "55.816795809353046",
+          "downside_63_54": "0.12154869673665336",
+          "downside_59_25": "0.057944374525687015"
+        },
+        {
+          "guide": "400",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "75.01841528092169",
+          "downside_63_54": "-0.1806486509430545",
+          "downside_59_25": "-0.2661335912391847"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "39.75832645750412",
+          "downside_63_54": "0.3742787778170582",
+          "downside_59_25": "0.32897339312229334"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "58.95994592907277",
+          "downside_63_54": "0.07208143013735024",
+          "downside_59_25": "0.004895427357421656"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "43.970618622729724",
+          "downside_63_54": "0.30798522784498383",
+          "downside_59_25": "0.25787985446869666"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "63.17223809429837",
+          "downside_63_54": "0.005787880165275872",
+          "downside_59_25": "-0.06619811129617514"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "50.28905687056813",
+          "downside_63_54": "0.20854490288687233",
+          "downside_59_25": "0.15123954648830162"
+        },
+        {
+          "guide": "350",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "69.49067634213677",
+          "downside_63_54": "-0.09365244479283552",
+          "downside_59_25": "-0.17283841927656995"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "35.68525566050471",
+          "downside_63_54": "0.43838124550669333",
+          "downside_59_25": "0.39771720404211464"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "54.88687513207336",
+          "downside_63_54": "0.13618389782698526",
+          "downside_59_25": "0.07363923827724295"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "39.315680569016116",
+          "downside_63_54": "0.38124519091885245",
+          "downside_59_25": "0.33644420980563516"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "58.517300040584765",
+          "downside_63_54": "0.07904784323914438",
+          "downside_59_25": "0.012366244040763474"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "44.761317931783225",
+          "downside_63_54": "0.2955411090370912",
+          "downside_59_25": "0.244534718450916"
+        },
+        {
+          "guide": "300",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "63.96293740335186",
+          "downside_63_54": "-0.006656238642616552",
+          "downside_59_25": "-0.07954324731395546"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "5",
+          "base44_multiple": "4",
+          "price": "31.612184863505302",
+          "downside_63_54": "0.5024837131963282",
+          "downside_59_25": "0.4664610149619358"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "5",
+          "base44_multiple": "6",
+          "price": "50.81380433507395",
+          "downside_63_54": "0.20028636551662027",
+          "downside_59_25": "0.14238304919706424"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "6",
+          "base44_multiple": "4",
+          "price": "34.66074251530251",
+          "downside_63_54": "0.45450515399272096",
+          "downside_59_25": "0.41500856514257367"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "6",
+          "base44_multiple": "6",
+          "price": "53.86236198687115",
+          "downside_63_54": "0.1523078063130131",
+          "downside_59_25": "0.09093059937770209"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "7.5",
+          "base44_multiple": "4",
+          "price": "39.23357899299831",
+          "downside_63_54": "0.38253731518731016",
+          "downside_59_25": "0.3378298904135306"
+        },
+        {
+          "guide": "250",
+          "core_multiple": "7.5",
+          "base44_multiple": "6",
+          "price": "58.435198464566945",
+          "downside_63_54": "0.08033996750760242",
+          "downside_59_25": "0.013751924648659153"
+        }
+      ]
+    },
+    "forecast_2026_bridge": {
+      "source": "WIX/data/forecast_2026_bridge.csv",
+      "rows": [
+        {
+          "year": "2026",
+          "group_revenue": "2261.57528",
+          "core_revenue": "2090.045143",
+          "base44_revenue": "171.530137",
+          "base44_end_arr": "275",
+          "adjusted_fcf": "361.8520448",
+          "conventional_fcf": "275.8730448",
+          "sbc": "215.065",
+          "economic_fcf": "60.808044800000005",
+          "q4_cash_fcf": "73.78704479999999",
+          "opening_2027_broad_liquid_assets": "1094.2060447999997",
+          "opening_2027_debt": "1650.0",
+          "opening_2027_net_debt": "555.7939552000003"
+        }
+      ]
+    },
+    "risk_exit_marks": {
+      "source": "WIX/data/risk_exit_marks.csv",
+      "rows": [
+        {
+          "case": "short thesis",
+          "exit_date": "2027-12-31",
+          "core_2028_fcff": "92.78241729234782",
+          "base44_2027_end_arr": "412.5",
+          "core_multiple": "5.0",
+          "base44_multiple": "4.0",
+          "core_ev": "463.9120864617391",
+          "base44_ev": "1650.0",
+          "closing_cash_dilution_neutral": "505.39965131150757",
+          "remaining_debt": "1150.0",
+          "reserve": "250.0",
+          "pv_future_separate_costs": "107.14285714285714",
+          "claims": "1001.7432058313495",
+          "shares_m": "42.965126",
+          "comparable_exit_price": "25.885386223012343",
+          "common_multiple_exit_price": "50.485710756702055",
+          "sotp_dcf_unfloored_price": "-21.657316125808478",
+          "sotp_dcf_exit_price": "0"
+        },
+        {
+          "case": "reference",
+          "exit_date": "2027-12-31",
+          "core_2028_fcff": "229.47705303429828",
+          "base44_2027_end_arr": "412.5",
+          "core_multiple": "7.5",
+          "base44_multiple": "6.0",
+          "core_ev": "1721.077897757237",
+          "base44_ev": "2475.0",
+          "closing_cash_dilution_neutral": "704.6674477695954",
+          "remaining_debt": "1150.0",
+          "reserve": "250.0",
+          "pv_future_separate_costs": "75.89285714285714",
+          "claims": "771.2254093732618",
+          "shares_m": "42.965126",
+          "comparable_exit_price": "79.71238088267158",
+          "common_multiple_exit_price": "79.71238088267158",
+          "sotp_dcf_unfloored_price": "37.28621190825098",
+          "sotp_dcf_exit_price": "37.28621190825098"
+        },
+        {
+          "case": "favorable",
+          "exit_date": "2027-12-31",
+          "core_2028_fcff": "422.669064107382",
+          "base44_2027_end_arr": "440.0",
+          "core_multiple": "10.0",
+          "base44_multiple": "9.0",
+          "core_ev": "4226.69064107382",
+          "base44_ev": "3960.0",
+          "closing_cash_dilution_neutral": "868.4016071583683",
+          "remaining_debt": "1150.0",
+          "reserve": "250.0",
+          "pv_future_separate_costs": "111.60714285714285",
+          "claims": "643.2055356987746",
+          "shares_m": "42.965126",
+          "comparable_exit_price": "175.5722793731606",
+          "common_multiple_exit_price": "120.25595933563865",
+          "sotp_dcf_unfloored_price": "120.97376003224107",
+          "sotp_dcf_exit_price": "120.97376003224107"
+        }
+      ]
+    },
+    "options_quotes": {
+      "source": "WIX/data/options_quotes.csv",
+      "rows": [
+        {
+          "snapshot": "2026-11-19 12:46 ET (page timestamp; quote latency unverified)",
+          "expiry": "2028-01-21",
+          "spot": "61.8",
+          "strike": "62.5",
+          "bid": "14.6",
+          "ask": "18.9",
+          "displayed_strike_iv": "0.732",
+          "open_interest": "0",
+          "displayed_volume": "0",
+          "source": "https://www.stocknear.com/stocks/WIX/options/contract-lookup?contract=WIX280121P00170000",
+          "mid": "16.75"
+        },
+        {
+          "snapshot": "2026-11-19 12:46 ET (page timestamp; quote latency unverified)",
+          "expiry": "2028-01-21",
+          "spot": "61.8",
+          "strike": "50",
+          "bid": "8.2",
+          "ask": "12.2",
+          "displayed_strike_iv": "0.74",
+          "open_interest": "32",
+          "displayed_volume": "5",
+          "source": "https://www.stocknear.com/stocks/WIX/options/contract-lookup?contract=WIX280121P00170000",
+          "mid": "10.2"
+        }
+      ]
+    },
+    "options_expected_returns": {
+      "source": "WIX/data/options_expected_returns.csv",
+      "rows": [
+        {
+          "method": "scenario multiples",
+          "strategy": "short stock",
+          "execution": "closing spot + modeled carry",
+          "premium_per_share": "0",
+          "expected_pnl_per_share": "-21.489679573176325",
+          "expected_pnl_per_100_shares": "-2148.9679573176327",
+          "expected_return_on_stock_notional": "-0.3626950138932713",
+          "expected_return_on_paid_premium": "",
+          "break_even_premium": "",
+          "max_premium_for_20pct_return_on_premium": ""
+        },
+        {
+          "method": "scenario multiples",
+          "strategy": "long 62.5 put",
+          "execution": "ask",
+          "premium_per_share": "18.9",
+          "expected_pnl_per_share": "-6.08488517805432",
+          "expected_pnl_per_100_shares": "-608.4885178054319",
+          "expected_return_on_stock_notional": "-0.10269848401779443",
+          "expected_return_on_paid_premium": "-0.3219515967224508",
+          "break_even_premium": "12.815114821945677",
+          "max_premium_for_20pct_return_on_premium": "10.679262351621398"
+        },
+        {
+          "method": "scenario multiples",
+          "strategy": "long 62.5 put",
+          "execution": "midpoint",
+          "premium_per_share": "16.75",
+          "expected_pnl_per_share": "-3.9348851780543224",
+          "expected_pnl_per_100_shares": "-393.48851780543225",
+          "expected_return_on_stock_notional": "-0.06641156418657085",
+          "expected_return_on_paid_premium": "-0.23491851809279538",
+          "break_even_premium": "12.815114821945677",
+          "max_premium_for_20pct_return_on_premium": "10.679262351621398"
+        },
+        {
+          "method": "scenario multiples",
+          "strategy": "62.5/50 put spread",
+          "execution": "ask-minus-bid",
+          "premium_per_share": "10.7",
+          "expected_pnl_per_share": "-6.325000000000001",
+          "expected_pnl_per_100_shares": "-632.5000000000001",
+          "expected_return_on_stock_notional": "-0.1067510548523207",
+          "expected_return_on_paid_premium": "-0.5911214953271029",
+          "break_even_premium": "4.374999999999998",
+          "max_premium_for_20pct_return_on_premium": "3.645833333333332"
+        },
+        {
+          "method": "scenario multiples",
+          "strategy": "62.5/50 put spread",
+          "execution": "midpoint difference",
+          "premium_per_share": "6.55",
+          "expected_pnl_per_share": "-2.175000000000001",
+          "expected_pnl_per_100_shares": "-217.5000000000001",
+          "expected_return_on_stock_notional": "-0.03670886075949369",
+          "expected_return_on_paid_premium": "-0.33206106870229024",
+          "break_even_premium": "4.374999999999998",
+          "max_premium_for_20pct_return_on_premium": "3.645833333333332"
+        },
+        {
+          "method": "constant multiples",
+          "strategy": "short stock",
+          "execution": "closing spot + modeled carry",
+          "premium_per_share": "0",
+          "expected_pnl_per_share": "-19.036529152463334",
+          "expected_pnl_per_100_shares": "-1903.6529152463334",
+          "expected_return_on_stock_notional": "-0.32129163126520394",
+          "expected_return_on_paid_premium": "",
+          "break_even_premium": "",
+          "max_premium_for_20pct_return_on_premium": ""
+        },
+        {
+          "method": "constant multiples",
+          "strategy": "long 62.5 put",
+          "execution": "ask",
+          "premium_per_share": "18.9",
+          "expected_pnl_per_share": "-14.694998764845717",
+          "expected_pnl_per_100_shares": "-1469.4998764845718",
+          "expected_return_on_stock_notional": "-0.24801685679064503",
+          "expected_return_on_paid_premium": "-0.7775131621611491",
+          "break_even_premium": "4.20500123515428",
+          "max_premium_for_20pct_return_on_premium": "3.5041676959619004"
+        },
+        {
+          "method": "constant multiples",
+          "strategy": "long 62.5 put",
+          "execution": "midpoint",
+          "premium_per_share": "16.75",
+          "expected_pnl_per_share": "-12.544998764845719",
+          "expected_pnl_per_100_shares": "-1254.4998764845718",
+          "expected_return_on_stock_notional": "-0.2117299369594214",
+          "expected_return_on_paid_premium": "-0.7489551501400429",
+          "break_even_premium": "4.20500123515428",
+          "max_premium_for_20pct_return_on_premium": "3.5041676959619004"
+        },
+        {
+          "method": "constant multiples",
+          "strategy": "62.5/50 put spread",
+          "execution": "ask-minus-bid",
+          "premium_per_share": "10.7",
+          "expected_pnl_per_share": "-6.494998764845719",
+          "expected_pnl_per_100_shares": "-649.4998764845719",
+          "expected_return_on_stock_notional": "-0.1096202323180712",
+          "expected_return_on_paid_premium": "-0.607009230359413",
+          "break_even_premium": "4.20500123515428",
+          "max_premium_for_20pct_return_on_premium": "3.5041676959619004"
+        },
+        {
+          "method": "constant multiples",
+          "strategy": "62.5/50 put spread",
+          "execution": "midpoint difference",
+          "premium_per_share": "6.55",
+          "expected_pnl_per_share": "-2.344998764845719",
+          "expected_pnl_per_100_shares": "-234.4998764845719",
+          "expected_return_on_stock_notional": "-0.0395780382252442",
+          "expected_return_on_paid_premium": "-0.3580150786023999",
+          "break_even_premium": "4.20500123515428",
+          "max_premium_for_20pct_return_on_premium": "3.5041676959619004"
+        },
+        {
+          "method": "DCF + recovery proxy",
+          "strategy": "short stock",
+          "execution": "closing spot + modeled carry",
+          "premium_per_share": "0",
+          "expected_pnl_per_share": "8.52180033349685",
+          "expected_pnl_per_100_shares": "852.180033349685",
+          "expected_return_on_stock_notional": "0.14382785372990464",
+          "expected_return_on_paid_premium": "",
+          "break_even_premium": "",
+          "max_premium_for_20pct_return_on_premium": ""
+        },
+        {
+          "method": "DCF + recovery proxy",
+          "strategy": "long 62.5 put",
+          "execution": "ask",
+          "premium_per_share": "18.9",
+          "expected_pnl_per_share": "5.261319463232737",
+          "expected_pnl_per_100_shares": "526.1319463232737",
+          "expected_return_on_stock_notional": "0.08879864072966645",
+          "expected_return_on_paid_premium": "0.2783766911763353",
+          "break_even_premium": "24.161319463232736",
+          "max_premium_for_20pct_return_on_premium": "20.13443288602728"
+        },
+        {
+          "method": "DCF + recovery proxy",
+          "strategy": "long 62.5 put",
+          "execution": "midpoint",
+          "premium_per_share": "16.75",
+          "expected_pnl_per_share": "7.4113194632327355",
+          "expected_pnl_per_100_shares": "741.1319463232735",
+          "expected_return_on_stock_notional": "0.12508556056089004",
+          "expected_return_on_paid_premium": "0.44246683362583494",
+          "break_even_premium": "24.161319463232736",
+          "max_premium_for_20pct_return_on_premium": "20.13443288602728"
+        },
+        {
+          "method": "DCF + recovery proxy",
+          "strategy": "62.5/50 put spread",
+          "execution": "ask-minus-bid",
+          "premium_per_share": "10.7",
+          "expected_pnl_per_share": "-0.7000000000000007",
+          "expected_pnl_per_100_shares": "-70.00000000000007",
+          "expected_return_on_stock_notional": "-0.011814345991561195",
+          "expected_return_on_paid_premium": "-0.06542056074766363",
+          "break_even_premium": "9.999999999999998",
+          "max_premium_for_20pct_return_on_premium": "8.333333333333332"
+        },
+        {
+          "method": "DCF + recovery proxy",
+          "strategy": "62.5/50 put spread",
+          "execution": "midpoint difference",
+          "premium_per_share": "6.55",
+          "expected_pnl_per_share": "3.449999999999999",
+          "expected_pnl_per_100_shares": "344.9999999999999",
+          "expected_return_on_stock_notional": "0.0582278481012658",
+          "expected_return_on_paid_premium": "0.5267175572519083",
+          "break_even_premium": "9.999999999999998",
+          "max_premium_for_20pct_return_on_premium": "8.333333333333332"
+        }
+      ]
+    },
+    "comps_public": {
+      "source": "WIX/data/comps_public.csv",
+      "rows": [
+        {
+          "peer": "GoDaddy",
+          "price_date": "2026-11-18",
+          "financial_period": "LTM Sep 2026",
+          "market_cap": "12501",
+          "net_debt": "2690.9",
+          "ev": "15191.9",
+          "revenue": "5176.5",
+          "fcf": "1740",
+          "sbc": "289.6",
+          "interest_proxy": "137.4",
+          "source": "https://www.financecharts.com/stocks/GDDY/summary/market-cap; https://www.sec.gov/Archives/edgar/data/1609711/000160971126000120/gddy-20260930.htm; https://www.sec.gov/Archives/edgar/data/1609711/000160971126000010/gddy-20251231.htm; https://stockanalysis.com/stocks/gddy/statistics/",
+          "note": "Revenue approx from rounded LTM June 5.10B plus Q3 YoY revenue change. FCF rounded. Gross debt interest proxy, not net cash interest; 25% tax assumption.",
+          "ev_revenue": "2.934782188737564",
+          "fcf_less_sbc": "1450.4",
+          "equity_fcf_multiple": "8.61900165471594",
+          "economic_fcff_proxy": "1553.45",
+          "ev_economic_fcff_proxy": "9.779458624352248"
+        },
+        {
+          "peer": "Yext",
+          "price_date": "2026-11-18",
+          "financial_period": "LTM Jul 2026",
+          "market_cap": "735.41",
+          "net_debt": "134.84",
+          "ev": "870.25",
+          "revenue": "443.02",
+          "fcf": "52.98",
+          "sbc": "43.09",
+          "interest_proxy": "",
+          "source": "https://stockanalysis.com/stocks/yext/market-cap/; https://stockanalysis.com/stocks/yext/statistics/; https://stockanalysis.com/stocks/yext/financials/cash-flow-statement/",
+          "note": "Market cap estimate provider differences; net debt from Nov 19 snapshot of same July financials; no unlevering.",
+          "ev_revenue": "1.9643582682497405",
+          "fcf_less_sbc": "9.889999999999993",
+          "equity_fcf_multiple": "74.35894843276041",
+          "economic_fcff_proxy": "",
+          "ev_economic_fcff_proxy": ""
+        },
+        {
+          "peer": "Commerce.com",
+          "price_date": "2026-11-18",
+          "financial_period": "LTM Sep 2026",
+          "market_cap": "276.73",
+          "net_debt": "",
+          "ev": "279.54720000000003",
+          "revenue": "345.12",
+          "fcf": "17.7",
+          "sbc": "17.141",
+          "interest_proxy": "",
+          "source": "https://finance.yahoo.com/quote/CMRC/key-statistics/; https://stockanalysis.com/stocks/cmrc/statistics/; https://stockanalysis.com/stocks/cmrc/financials/cash-flow-statement/; https://investors.commerce.com/news-releases/news-release-details/commerce-announces-third-quarter-2026-financial-results",
+          "note": "EV inferred from rounded quoted EV/revenue. FCF from different provider; thin residual economic cash flow; no unlevering.",
+          "ev_revenue": "0.81",
+          "fcf_less_sbc": "0.559000000000001",
+          "equity_fcf_multiple": "495.04472271914045",
+          "economic_fcff_proxy": "",
+          "ev_economic_fcff_proxy": ""
+        }
+      ]
+    },
+    "comps_private": {
+      "source": "WIX/data/comps_private.csv",
+      "rows": [
+        {
+          "peer": "Lovable",
+          "round_date": "2026-08-12",
+          "equity_mark": "13300",
+          "run_rate": "600",
+          "run_rate_date": "2026-09-24",
+          "status": "Founder disclosed annualized revenue; not audited ARR",
+          "source": "https://lovable.dev/blog/series-c; https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/",
+          "equity_mark_run_rate": "22.166666666666668"
+        },
+        {
+          "peer": "Replit",
+          "round_date": "2026-03",
+          "equity_mark": "9000",
+          "run_rate": "525",
+          "run_rate_date": "2026-04",
+          "status": "Sacra estimate annualized revenue",
+          "source": "https://replit.com/blog/replit-raises-400-million-dollars; https://sacra.com/c/replit/",
+          "equity_mark_run_rate": "17.142857142857142"
+        },
+        {
+          "peer": "Replit",
+          "round_date": "2026-03",
+          "equity_mark": "9000",
+          "run_rate": "1000",
+          "run_rate_date": "2026-11-17",
+          "status": "Interview-reported annual revenue scale, not audited or clearly ARR; stale round",
+          "source": "https://mastersofscale.com/replits-9b-perfect-storm-and-ai-psychosis/; https://replit.com/blog/replit-raises-400-million-dollars",
+          "equity_mark_run_rate": "9.0"
+        }
+      ]
+    },
+    "guidance_event_evidence": {
+      "source": "WIX/data/guidance_event_evidence.csv",
+      "rows": [
+        {
+          "date": "2026-05-13",
+          "close_before": "",
+          "close_after": "",
+          "reported_return_pct": "-30",
+          "measurement": "approximate intraday",
+          "source": "https://www.barrons.com/articles/wix-stock-price-earnings-ai-8d91b77f",
+          "note": "Nearly 30% down during session; not close-to-close"
+        },
+        {
+          "date": "2026-06-08",
+          "close_before": "52.39",
+          "close_after": "48.21",
+          "reported_return_pct": "-7.978621874403514",
+          "measurement": "close-to-close; secondary source",
+          "source": "https://www.globenewswire.com/news-release/2026/06/12/3310858/937/en/wix-shareholder-alert-investors-encouraged-to-contact-kirby-mcinerney-llp-about-potential-securities-laws-violations.html",
+          "note": "Issuer June filing increased adjusted FCF outlook to $420m while lowering top-line outlook"
+        },
+        {
+          "date": "2026-08-04",
+          "close_before": "",
+          "close_after": "",
+          "reported_return_pct": "17.6",
+          "measurement": "reported close-to-close approximate",
+          "source": "https://markets.financialcontent.com/streetinsider/article/stockstory-2026-8-4-why-wix-wix-stock-is-trading-up-today",
+          "note": "Close reported 66.87, alternative feed 66.78; approximate"
+        },
+        {
+          "date": "2026-11-10",
+          "close_before": "69.75",
+          "close_after": "64.38",
+          "reported_return_pct": "-7.6989247311827995",
+          "measurement": "close-to-close; secondary source",
+          "source": "https://www.stocknear.com/stocks/WIX/history",
+          "note": "Q3 revenue beat with adjusted FCF guidance cut"
+        }
+      ]
+    },
+    "guidance_entry_thresholds": {
+      "source": "WIX/data/guidance_entry_thresholds.csv",
+      "rows": [
+        {
+          "lens": "scenario multiples",
+          "weights": "original VIC weights",
+          "expected_exit": "80.04491244988866",
+          "break_even_entry": "80.94529019839685",
+          "entry_for_hurdle": "101.46694812880932"
+        },
+        {
+          "lens": "scenario multiples",
+          "weights": "equal weights",
+          "expected_exit": "93.72334882628151",
+          "break_even_entry": "94.77758719341927",
+          "entry_for_hurdle": "118.80607877194119"
+        },
+        {
+          "lens": "scenario multiples",
+          "weights": "bear tilted",
+          "expected_exit": "57.002173935924944",
+          "break_even_entry": "57.64335758467502",
+          "entry_for_hurdle": "72.25739211854068"
+        },
+        {
+          "lens": "scenario multiples",
+          "weights": "strong bear",
+          "expected_exit": "44.1351298124516",
+          "break_even_entry": "44.63157971281885",
+          "entry_for_hurdle": "55.94680274204637"
+        },
+        {
+          "lens": "common multiples",
+          "weights": "original VIC weights",
+          "expected_exit": "77.59176202917567",
+          "break_even_entry": "78.46454574347293",
+          "entry_for_hurdle": "98.35727283687267"
+        },
+        {
+          "lens": "common multiples",
+          "weights": "equal weights",
+          "expected_exit": "83.48468365833742",
+          "break_even_entry": "84.42375335316993",
+          "entry_for_hurdle": "105.82728879382216"
+        },
+        {
+          "lens": "common multiples",
+          "weights": "bear tilted",
+          "expected_exit": "66.23073665238657",
+          "break_even_entry": "66.9757269300191",
+          "entry_for_hurdle": "83.95575077488746"
+        },
+        {
+          "lens": "common multiples",
+          "weights": "strong bear",
+          "expected_exit": "59.819557210842795",
+          "break_even_entry": "60.49243193316789",
+          "entry_for_hurdle": "75.82877815502403"
+        },
+        {
+          "lens": "DCF with bear recovery proxy",
+          "weights": "original VIC weights",
+          "expected_exit": "50.03343254321548",
+          "break_even_entry": "50.59622895293858",
+          "entry_for_hurdle": "63.42363991898885"
+        },
+        {
+          "lens": "DCF with bear recovery proxy",
+          "weights": "equal weights",
+          "expected_exit": "61.38178605450147",
+          "break_even_entry": "62.072233362589444",
+          "entry_for_hurdle": "77.80909880493518"
+        },
+        {
+          "lens": "DCF with bear recovery proxy",
+          "weights": "bear tilted",
+          "expected_exit": "38.81447130950681",
+          "break_even_entry": "39.25107227785777",
+          "entry_for_hurdle": "49.202201944745376"
+        },
+        {
+          "lens": "DCF with bear recovery proxy",
+          "weights": "strong bear",
+          "expected_exit": "32.919970050521506",
+          "break_even_entry": "33.29026727001815",
+          "entry_for_hurdle": "41.73018360922536"
+        }
+      ]
+    },
+    "base44_competition_budgets": {
+      "source": "WIX/data/base44_competition_budgets.csv",
+      "rows": [
+        {
+          "case": "lean",
+          "technical_fte": "120",
+          "reference_total_employees": "300.0",
+          "loaded_economic_comp_per_fte_usd_m": "0.18",
+          "technical_payroll_usd_m": "21.599999999999998",
+          "non_payroll_r_and_d_usd_m": "8",
+          "admin_non_acquisition_overhead_usd_m": "8",
+          "product_and_overhead_budget_usd_m": "37.599999999999994",
+          "status": "analyst staffing/cost scenario; not disclosed R&D or identified minimum; excludes production inference and acquisition costs"
+        },
+        {
+          "case": "central",
+          "technical_fte": "180",
+          "reference_total_employees": "300.0",
+          "loaded_economic_comp_per_fte_usd_m": "0.22",
+          "technical_payroll_usd_m": "39.6",
+          "non_payroll_r_and_d_usd_m": "15",
+          "admin_non_acquisition_overhead_usd_m": "12",
+          "product_and_overhead_budget_usd_m": "66.6",
+          "status": "analyst staffing/cost scenario; not disclosed R&D or identified minimum; excludes production inference and acquisition costs"
+        },
+        {
+          "case": "expanded",
+          "technical_fte": "240",
+          "reference_total_employees": "300.0",
+          "loaded_economic_comp_per_fte_usd_m": "0.25",
+          "technical_payroll_usd_m": "60.0",
+          "non_payroll_r_and_d_usd_m": "25",
+          "admin_non_acquisition_overhead_usd_m": "18",
+          "product_and_overhead_budget_usd_m": "103.0",
+          "status": "analyst staffing/cost scenario; not disclosed R&D or identified minimum; excludes production inference and acquisition costs"
+        }
+      ]
+    },
+    "funding_historical": {
+      "source": "WIX/data/funding_historical.csv",
+      "rows": [
+        {
+          "period": "9M 2025",
+          "cfo": "424.525",
+          "fcf": "417.388",
+          "sbc": "179.265",
+          "fcf_less_sbc": "238.123"
+        },
+        {
+          "period": "9M 2026",
+          "cfo": "212.372",
+          "fcf": "202.086",
+          "sbc": "161.065",
+          "fcf_less_sbc": "41.021000000000015"
+        }
+      ]
+    }
+  },
+  "product_substitution_markdown": "# I · Product-level substitution\n\n**AI makes the creation layer separable from hosting and business services, but the savings diminish as the required business functionality becomes more complex.**\n\nUS annual-billing list-price reference, 20 November 2026. Before tax, transaction charges, extra usage, labor and risk. Existing ChatGPT usage is allocated zero incremental cost only when appropriate. All cost comparisons are scoped use cases, not proof of every feature equivalence.\n\n## Product price map\n\n| Wix site plan | USD/month annual billing | USD/year | Functionality |\n|---|---:|---:|---|\n| Light | 17 | 204 | Custom domain, 2 GB storage, basic marketing |\n| Core | 29 | 348 | Payments, bookings, basic commerce, 50 GB |\n| Business | 39 | 468 | Expanded commerce and marketing, 100 GB |\n| Business Elite | 159 | 1908 | Advanced commerce, development and collaboration |\n| Studio Basic | 19 | 228 | Professional site, 1500 CMS items, 3 collaborators |\n| Studio Standard | 27 | 324 | Payments, 4000 CMS items, 5 collaborators |\n| Studio Plus | 34 | 408 | 20000 CMS items, 10 collaborators, priority support |\n| Studio Elite | 159 | 1908 | 500000 CMS items, dedicated data infrastructure, custom analytics |\n\n## Scoped substitutions and economic break-even\n\n| Requirement | Wix annual | Alternative annual | Cash savings | Extra hours at $25/h | Alternative and limitation |\n|---|---:|---:|---:|---:|---|\n| Basic informational site | $204.00 | $11.17 | $192.83 | 7.71 | Cloudflare static hosting + .com domain; no server-side form |\n| Personal site with paid lead form | $204.00 | $131.17 | $72.83 | 2.91 | Adds Formspree Personal $120/y, up to 200 submissions/mo; verify commercial suitability |\n| Single-person appointment business | $348.00 | $131.17 | $216.83 | 8.67 | Calendly Standard $120/y + domain; Stripe fees separate |\n| Simple sale via payment links | $348.00 | $11.17 | $336.83 | 13.47 | Stripe Payment Links; no full inventory/cart/shipping system |\n| Full online store | $348.00 | $359.17 | $-11.17 | -0.45 | Shopify Basic $348/y + domain; not a pure AI substitute; apps and fees extra |\n| Growing store using Basic capabilities | $468.00 | $359.17 | $108.83 | 4.35 | Shopify Basic + domain; not equivalent to all Wix Business features |\n| Custom backend infrastructure only | $1,908.00 | $371.17 | $1,536.83 | 61.47 | Workers $60/y + Supabase Pro $300/y + domain; not Business Elite parity |\n\nThe custom-backend row is an infrastructure budget only, not a valid full-stack savings estimate. Full online store fees and features vary. An existing ChatGPT subscription is assumed; add $240/year if a dedicated Plus subscription is required, or $20 for each incremental month subscribed. Free static assets remain subject to platform limits; independent backend operation, monitoring and security cost additional resources.\n\n## Product functionality and corresponding revenue mechanisms\n\n| Function | Independent substitute | Residual Wix advantage |\n|---|---|---|\n| Creation, copy, design, SEO markup | ChatGPT/Codex | Visual editing, integrated setup, control for nontechnical owners |\n| Static hosting and analytics | Cloudflare | Single-provider support, integrated commercial analytics |\n| Domain | Cloudflare Registrar .com $11.17/y | Convenience; Wix domain voucher first year and indicative renewal $21.35 |\n| Forms | Formspree Personal $120/y; Professional $240/y | Integrated contacts, automations, quotas and support |\n| Bookings | Calendly Standard $120/y | Multi-staff and vertical workflows, integrated CRM |\n| Simple payments | Stripe 2.9% + $0.30 US domestic cards | Wix Payments same headline rate; unified order reconciliation and support |\n| Full commerce | Shopify Basic $348/y plus domain | Integration; verify taxes, marketplace, subscriptions, inventory, shipping, POS and apps |\n| Email marketing | Brevo free up to 300 emails/day; Starter from $9/mo | Native customer data and automations; paid quotas and branding differ |\n| Email | Google Workspace direct $7/user/mo annual | Reseller convenience, pricing through Wix varies |\n| CMS and member accounts | Static Markdown or Supabase with custom app | Admin UI, permissions, audit, backup, maintenance; not turnkey |\n| Professional agency | Codex + independent hosting and tooling | Client handoff, multi-site management, visual editing, support |\n| POS | Square | Hardware and per-location plan/transaction differences; not direct AI substitution |\n| Headless | Keep Wix backend or replace with separate services | AI-built frontend can still generate premium subscriptions and transactions for Wix |\n\n## Financial relevance\n\nQ3 2026 reported Creative Subscriptions $406.709M; Business Solutions $163.456M including $73.1M transaction revenue. Previous Base44 quarterly revenue estimate $50.016M; all attributed to Creative for this reconstruction. Estimated core Creative $356.693M; other Business Solutions $90.356M; transactions $73.1M. Estimated core Creative non-GAAP gross profit $307.929M; Business Solutions $54.296M. Creative represents 68.6% of core revenue and 85.0% of estimated core non-GAAP gross profit. No plan-level revenue disclosure supports assigning this entire amount to replaceable basic sites.\n\nFor each $1 of premium subscription revenue, full cancellation removes $1; a Core-to-Light downgrade removes $12/$29 (41.4%) at US list prices; keeping the Wix plan and using externally generated frontend removes no subscription revenue by itself. A 10% reduction of estimated Creative revenue would equate to $142.7M annualized revenue and about $123.2M gross profit at unchanged estimated margin, not a forecast.\n\n## Sources and qualifications\n\n- [Wix pricing](https://www.wix.com/plans), [Wix premium plans](https://www.wix.com/blog/wix-premium-plans), [Studio pricing and quotas](https://www.wix.com/blog/wix-studio-vs-duda)\n- [Codex pricing](https://openai.com/codex/), [Cloudflare static hosting](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/), [domain prices](https://pricing.registrar.cloudflare.com/), [Wix domain renewal](https://www.wix.com/blog/how-much-does-a-com-domain-cost-on-wix)\n- [Calendly](https://calendly.com/pricing/), [Formspree](https://formspree.io/plans), [Stripe Payment Links](https://stripe.com/payments/payment-links), [Wix Payments fees](https://support.wix.com/en/article/wix-payments-service-fees), [Shopify](https://www.shopify.com/pricing), [Supabase](https://supabase.com/pricing), [Brevo](https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans), [Square](https://squareup.com/us/en/appointments/pricing)\n- [Wix Headless](https://support.wix.com/en/article/wix-headless-an-overview), [Studio Two export beta](https://dev.wix.com/docs/studio-two/code-your-site/export-your-site/about-exporting-your-site-to-code), [Wix financial results](https://www.sec.gov/Archives/edgar/data/1576789/000162828026072477/thirdquarter2026results.htm), [Wix 2025 annual report](https://www.sec.gov/Archives/edgar/data/1576789/000162828026015222/wix-20251231.htm)\n\nPrior estimates from v0.14 repository, data/exposure_product_mix.csv and data/core_quarterly.csv. Not a deployed integration benchmark. Prices vary by region, billing, volume and promotion. No new adoption or forecast assumption is calibrated by this module.\n",
+  "competition_dilemma_markdown": "# 02 — Competitive Investment Dilemma\n\n**Base44's competitive position may require simultaneous improvements in customer retention, acquisition efficiency and product economics that intensifying competition makes difficult to achieve.**\n\n## General-purpose coding platforms are reducing Base44's accessibility advantage.\n\nBase44 and Lovable provide a simpler entry point for novice builders than conventional coding agents, as a small [Business Insider hands-on comparison](https://www.businessinsider.com/make-app-cursor-lovable-base44-vibe-coding-tools-comparison-2026-3) illustrates. This is a genuine product benefit, not evidence of a durable moat. General-purpose providers increasingly combine development with managed deployment.\n\n| Competitive development | Economic implication |\n|---|---|\n| [Cursor live apps, November 5, 2026](https://prod.cursor.com/changelog/build-live-apps) | Cloud agents can provision a database, authentication and hosting, reducing deployment friction. The announced SSO workflow does not establish parity for public commercial apps. |\n| [Google AI Studio, March 18, 2026](https://blog.google/innovation-and-ai/technology/developers-tools/full-stack-vibe-coding-google-ai-studio/) | Natural-language full-stack development and deployment. Google can monetize model usage and infrastructure. |\n| [ChatGPT Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) | Website and lightweight application publishing within a broader AI product, subject to plan and feature limits. |\n\n**Relative engineering quality varies with application complexity.**\n\n| Benchmark | Base44 | Lovable | Replit |\n|---|---:|---:|---:|\n| Complex application engineering score /100 | 30.6 | 42.5 | 47.8 |\n| Estimated developer hours to fix deficiencies | 65.7 | 50.7 | 37.3 |\n| Single CRM functional score /100 | 96 | 99 | 97 |\n| Single CRM build cost, USD | 0.24 | 0.55 | 2.17 |\n| Single CRM build time | 1m 51s | 2m 42s | 9m 10s |\n\n<details><summary>Benchmark definitions and limitations</summary>\n\n[SWE-WebDevBench](https://arxiv.org/html/2605.04637v1), Tables 5–6: February–March 2026; three creation prompts per platform, nonblinded scoring; two authors affiliated with QwikBuild. Estimated fix hours are evaluator estimates rather than measured engineering labor. [WebAppBench v0.3](https://webappbench.com/): June 2026, single CRM prompt, nine scored runs. Its costs represent the benchmark's build expenditure rather than provider inference costs. Neither benchmark establishes Base 1's current quality; different tasks and metrics cannot establish a time trend.\n\n</details>\n\n## Acquisition expenditure exceeds current gross profit under plausible allocations.\n\nWix's reported or targeted TROI recovers acquisition marketing from bookings rather than contribution profit. In Q1 2026, combined acquisition marketing was approximately $90m, excluding Super Bowl advertising and free-user inference. Assigning $30–50m to core Wix leaves $40–60m attributable to Base44. This allocation is conditional, not disclosed segment spend.\n\n| Q3 2026 USD m | Central estimate |\n|---|---:|\n| Base44 revenue | 50.0 |\n| Gross profit at reported 58% non-GAAP margin | 29.0 |\n| Group non-GAAP S&M | 185.5 |\n| Assumed core Wix S&M | 115.0 |\n| Implied Base44 S&M | 70.5 |\n| Gross profit less S&M | -41.5 |\n\nThe Q3 group expense is a secondary reproduction; actual standalone expenses and quarterly revenue are not reported. Revenue is estimated from disclosed ARR milestones. To break even on gross profit less S&M alone, the core allocation would need to be at least $156.5m, before Base44 R&D and administration. [Q1 transcript](https://in.marketscreener.com/news/wix-com-first-quarter-2026-transcript-ce7f5bdcdd88f426), [Q3 release](https://www.wix.com/press-room/home/post/wix-reports-third-quarter-2026-results), [Q3 S&M source](https://fourweekmba.com/ai-wixs-base44-nears-250m-arr-as-free-cash-flow-falls-41/).\n\n## Sustainable competitive investment requires substantially better unit economics.\n\nA conditional one-year model starts with $250m ARR, 50% growth, 85% opening-ARR retention and 20% additional acquisition costs. Average ARR approximates revenue of $312.5m; required new ARR is $162.5m. A modeled $66.6m product-development and non-acquisition overhead budget assumes 180 technical FTEs at $220k loaded cost, $15m other R&D and $12m administration. Base44 reported about 300 total employees in November; the budget is not reported expense or a validated competitive minimum.\n\n| Gross margin | Maximum acquisition spend per $1 new ARR at 15% operating margin | Operating margin at $0.80 acquisition spend per $1 |\n|---:|---:|---:|\n| 58% | $0.35 | -13.2% |\n| 70% | $0.54 | -1.2% |\n| 80% | $0.70 | 8.8% |\n\nThe expenditure ceiling equals revenue × (gross margin − operating margin hurdle) − fully loaded acquisition expenditure. The maximum acquisition ratio equals (revenue × (gross margin − hurdle) − product budget) / (new ARR × (1 + acquisition uplift)). Assumptions are illustrative, and the hybrid economic operating margin is neither GAAP EBIT nor a DCF return. The 15% margin hurdle is a chosen scenario parameter. No causal mapping from quality scores to required expenditure has been established. [Wix November proxy](https://www.sec.gov/Archives/edgar/data/1576789/000162828026074714/wix-proxystatement2026agm.htm).\n\n## Disconfirmation: specialization and infrastructure could preserve attractive returns.\n\nBase44's [Base 1 strategy](https://base44.com/blog/maor-shlomo-building-the-model-behind-base) uses application-specific feedback and an owned backend while retaining access to external models. Its [developer platform](https://base44.com/developers) can complement external coding agents. Lovable also offers [managed infrastructure and migration options](https://docs.lovable.dev/tips-tricks/deployment-hosting-ownership); no unique durable advantage is demonstrated.\n\nHolding the same growth and budget, 95% retention, 80% gross margin and $0.60 acquisition expenditure per dollar of new ARR would instead yield approximately 27% operating margin and $37.5m headroom above the 15% hurdle. This is a materially viable alternative. The short thesis therefore depends on whether competition prevents these improvements from occurring together, not on proving Base44 cannot build functional apps.\n\n<details><summary>Evidence boundary</summary>\n\nNo current controlled product comparison was performed by the analyst. Standalone R&D, paid-cohort retention, acquisition efficiency and minimum competitive expenditure are undisclosed. The model illustrates operating constraints, not an empirically established impossibility of profitability. Monitoring: same-task benchmark quality and price, paid-cohort renewal and conversion, Base44 ARR, gross margin, consolidated acquisition spending, and external-agent backend adoption. Data provenance and reproducible sensitivities are in the v0.7 repository.\n\n</details>\n",
+  "notes": [
+    "v0.15 product_revaluation_* supersedes v0.14 decision outputs for the original pitch. Legacy forecast_*, sotp_*, risk_*, guidance_* and options_* remain frozen comparison outputs; do not silently treat legacy option expected returns as product-led results.",
+    "Retain v0.15 scenario assumptions as historical; no new adopted model or investment decision. December workpapers remain distinct diagnostics, not integrated into this November forecast.",
+    "The package contains no HTML. Earlier HTML revisions and additional research presentations remain separate recovery items.",
+    "The 15 scripts recreate all 76 original CSVs, including 7,785 rows. All scripts and data are in the verified ZIP; selected rows below are serialized as original CSV strings to preserve precision."
+  ]
+}
