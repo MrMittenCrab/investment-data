@@ -81,3 +81,12 @@ Groundedness: three scoped primary-source checks were performed (WIX FY2025 Form
 | Accessibility | Unverified | Schema/links and retrieval checked, complete static/interactive output reproduction not demonstrated. |
 
 Do not delete the legacy branches or original repositories. The current main branch is a more complete research memory, but missing original source artifacts and unverified material evidence must remain explicit. Neo16 Rule 2 still references the prior repository; the five rules govern this repository. Amend that separate project instruction if authorized.
+
+### Representative accessibility test
+
+Static and interactive HTML were generated from exact canonical input excerpts at commit `6152ddd9c2fbe83a59a6a426b385fbf1591b8b9f`. The original calculation outputs and three input-change tests passed in headless Chromium; three plotted series rendered without browser errors. 
+- WIX: Guidance stress: $350m yields $43.9706186227/share; changing to $400m yields $48.6255566764/share.
+- ODFL: M25 fixed-weight share series: 6.6147392290%, 9.6959183673%, 11.0929705215%, 12.1435374150%; changing PNW weight from $1.4bn to $2.0bn gives 6.6185682327%, 9.7147651007%, 11.1158836689%, 12.1805369128%.
+- 3382.T: Relative completion probability: ACT 80% implies Ito 31.9790502119%; changing ACT to 60% implies Ito 23.9842876589%.
+
+These test exports are not canonical research files. Accessibility remains Unverified for the full collection: comprehensive static/interactive chart recreation and any PDF/Word conversion have not been tested. No additional data or new market assumptions were introduced into the canonical models. All six final candidates pass schema constraints and reference checks.
