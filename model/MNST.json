@@ -1,0 +1,922 @@
+{
+  "schema_version": 2,
+  "ticker": "MNST",
+  "kind": "model",
+  "principal": null,
+  "sources": {
+    "fy17": {
+      "institution": "Monster Beverage / SEC",
+      "title": "2017 Form 10-K",
+      "publication_date": "2018-03-01",
+      "period": "2013–2017",
+      "locator": "Item 6 selected financial data; Item 7 case sales; consolidated cash flows",
+      "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918014057/a18-1123_110k.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q3": {
+      "institution": "Monster Beverage / SEC",
+      "title": "Q3 2018 Form 10-Q",
+      "publication_date": "2018-11-08",
+      "period": "Q3 and 9M 2018/2017",
+      "locator": "Cover; pp.3–6, MD&A, obligations table, ASC 606 and advance sales",
+      "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918066941/a18-19036_110q.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q1call": {
+      "institution": "Monster Beverage management; Stock Analysis transcript",
+      "title": "Q1 2018 call",
+      "publication_date": "2018-05-08",
+      "period": "Q1 2018",
+      "locator": "China 3P execution Q&A",
+      "url": "https://stockanalysis.com/stocks/mnst/transcripts/815734-q1-2018/",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "q3call": {
+      "institution": "Monster Beverage management; Stock Analysis transcript",
+      "title": "Q3 2018 call",
+      "publication_date": "2018-11-07",
+      "period": "Q3 2018",
+      "locator": "China losses and top 40 cities; arbitration; tax",
+      "url": "https://stockanalysis.com/stocks/mnst/transcripts/815732-q3-2018/",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "db": {
+      "institution": "Deutsche Bank, Steve Powers et al.",
+      "title": "Family Feud Likely Overdone",
+      "publication_date": "2018-11-08",
+      "period": "Q3 2018; FY18–20 forecasts",
+      "locator": "pp.1–4, key changes, valuation and Fig.2",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP201811121242846060_1.pdf",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Text extraction checked; PDF screenshots failed; no full report reproduced."
+    },
+    "rating": {
+      "institution": "Fintel",
+      "title": "MNST historical analyst rating changes",
+      "publication_date": "2018-10-15",
+      "period": "2018-10-15",
+      "locator": "Evercore ISI downgrade row",
+      "url": "https://fintel.io/sfo/us/mnst",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Historical rating archive, not original Evercore report."
+    },
+    "price": {
+      "institution": "StatMuse",
+      "title": "MNST 2018 daily close",
+      "publication_date": "retrieved 2026-12-12",
+      "period": "2018-12-14",
+      "locator": "Adjusted close $13.17; approximate then-share price ×4 inferred from historical adjusted/unadjusted comparison",
+      "url": "https://www.statmuse.com/money/ask/mnst-stock-price-in-2018",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Rounded adjusted quote; conversion factor corroborated by Digrin Nov 2018 $14.92 adjusted/$59.68 original; exact unadjusted daily close unverified."
+    },
+    "pricebasis": {
+      "institution": "Digrin",
+      "title": "MNST historical monthly price",
+      "publication_date": "retrieved 2026-12-12",
+      "period": "November 2018",
+      "locator": "Adjusted and original price pair $14.92/$59.68",
+      "url": "https://www.digrin.com/stocks/detail/MNST/price",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "eastroc": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "a8dfd39c99b03b8206fa019db4fd0ac1b0feb568",
+      "path": "pitch/605499.SS.json",
+      "locator": "period-market and retail-price-channel",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Prior historical public sector record; original data provenance retained therein."
+    }
+  },
+  "records": {
+    "historical-financials-2018": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-12-14",
+      "title": "Five-year historical financials and latest reported interim data",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "fy17",
+        "q3"
+      ],
+      "payload": {
+        "annual_columns": [
+          "year",
+          "revenue_usdm",
+          "gross_profit_usdm",
+          "ebit_usdm",
+          "net_income_usdm",
+          "diluted_eps_usd_2018_share_basis",
+          "cash_and_investments_usdm",
+          "case_millions_192oz",
+          "net_sales_per_case_usd_ex_AFF",
+          "cfo_usdm",
+          "ppe_capex_usdm",
+          "da_usdm"
+        ],
+        "annual": [
+          [
+            2013,
+            2246.428,
+            1172.931,
+            572.916,
+            338.661,
+            0.65,
+            623.388,
+            221.348,
+            10.15,
+            null,
+            null,
+            null
+          ],
+          [
+            2014,
+            2464.867,
+            1339.81,
+            747.505,
+            483.185,
+            0.92,
+            1194.397,
+            238.28,
+            10.34,
+            null,
+            null,
+            null
+          ],
+          [
+            2015,
+            2722.564,
+            1632.301,
+            893.653,
+            546.733,
+            0.95,
+            2935.375,
+            274.621,
+            9.91,
+            522.723,
+            35.605,
+            30.86
+          ],
+          [
+            2016,
+            3049.393,
+            1942,
+            1085.338,
+            712.685,
+            1.19,
+            600.53,
+            320.96,
+            9.45,
+            701.355,
+            99.819,
+            40.845
+          ],
+          [
+            2017,
+            3369.045,
+            2137.69,
+            1198.787,
+            820.678,
+            1.42,
+            1203.921,
+            359.957,
+            9.3,
+            987.731,
+            83.435,
+            48.887
+          ]
+        ],
+        "interim_columns": [
+          "period",
+          "revenue_usdm",
+          "gross_profit_usdm",
+          "ebit_usdm",
+          "net_income_usdm",
+          "diluted_eps_usd",
+          "case_millions",
+          "net_sales_per_case_usd",
+          "cfo_usdm",
+          "ppe_capex_usdm",
+          "da_usdm"
+        ],
+        "interim": [
+          [
+            "9M17",
+            2558.69,
+            1634.08,
+            931.675,
+            619.356,
+            1.07,
+            273.409,
+            9.3,
+            790.057,
+            67.738,
+            35.104
+          ],
+          [
+            "9M18",
+            2882.953,
+            1743.173,
+            977.108,
+            753.897,
+            1.33,
+            313.41,
+            9.14,
+            821.36,
+            49.862,
+            42.469
+          ],
+          [
+            "Q3 17",
+            909.476,
+            569.709,
+            317.372,
+            218.744,
+            0.38,
+            96.184,
+            9.4,
+            null,
+            null,
+            null
+          ],
+          [
+            "Q3 18",
+            1016.16,
+            607.659,
+            339.573,
+            267.733,
+            0.48,
+            111.038,
+            9.09,
+            null,
+            null,
+            null
+          ]
+        ],
+        "balance_sheet": {
+          "cash": 713.714,
+          "short_term_investments": 457.898,
+          "long_term_investments": 1.61,
+          "capital_lease_commitment": 0.977,
+          "shares_m": 552.963481,
+          "ar": 620.162,
+          "inventory": 262.084,
+          "prepaids": 57.599,
+          "ap": 278.914,
+          "accrued_liabilities": 112.436,
+          "promotional_allowances": 183.295,
+          "accrued_compensation": 30.237,
+          "assets": 4871.359,
+          "current_liabilities": 656.362
+        },
+        "balance_sheet_date": "2018-09-30",
+        "share_date": "2018-10-31",
+        "ltm": {
+          "revenue": 3693.3079999999995,
+          "ebit": 1244.22,
+          "net_income": 955.219,
+          "cfo": 1019.0339999999999,
+          "capex": 65.559,
+          "da": 56.251999999999995
+        },
+        "net_cash_proxy": 1172.245,
+        "notes": [
+          "2015 Coca-Cola transaction changed business mix; 2015 includes gain on non-energy disposal. 2016 AFF acquisition; 2018 ASC606 reclassified commissions from operating expense to contra-revenue. 2017 CFO includes $125m TCCC receivable collection. 9M18 CFO benefits from prepaid tax release; do not extrapolate mechanically.",
+          "Capital lease commitment proxy used in equity bridge; other debt not separately identified; cash at September not December; no required operating cash adjustment.",
+          "Reported case volume excludes AFF third-party sales from net price calculation."
+        ]
+      },
+      "text": "Reported financial vintages known by December 14, 2018. LTM uses FY17 + 9M18 − 9M17.",
+      "limits": [
+        "2013–14 detailed cash flow not retrieved; nulls intentionally retained. No later FY18 actuals used."
+      ]
+    },
+    "december-dcf": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2018-12-14",
+      "title": "Provisional December 2018 five-year DCF and joint scenarios",
+      "status": "candidate",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "fy17",
+        "q3",
+        "db",
+        "price",
+        "pricebasis"
+      ],
+      "method": [
+        "Use FY17 Q4 sales 810.355 × 1.12 − 16 advance purchase reversal; FY18E sales = 9M18 actual + Q4E. Q4 EBIT = Q4E revenue × 33%.",
+        "For each 2019–23 year revenue = prior revenue × (1+growth); EBIT = revenue × margin; NOPAT = EBIT × (1−tax); D&A = revenue×1.8%; PPE capex = revenue×2.5%; delta operating NWC = 10% of incremental revenue; UFCF = NOPAT + D&A − capex − delta NWC.",
+        "SBC remains in EBIT and is not added back. Use approximate year-end valuation (17-day stub ignored), end-year discounting. Terminal FCF calculated from 2024 revenue at terminal growth, last-year margin, same reinvestment ratios. TV=FCF2024/(WACC−g). EV=PV explicit FCF+PV TV; equity=EV+September cash/investments−capital lease proxy; divide by October basic shares. No multiple exit or adopted rating.",
+        "Sensitivity uses reference operating forecast and varies WACC/terminal growth independently; scenarios are illustrative joint assumptions, not probabilities."
+      ],
+      "inputs": {
+        "fy18e-sales": {
+          "value": 3774.5506,
+          "unit": "USDm",
+          "basis": "derived 9M reported + estimated Q4",
+          "class": "derived"
+        },
+        "fy18e-ebit": {
+          "value": 1271.335208,
+          "unit": "USDm",
+          "basis": "derived 9M EBIT + Q4 margin",
+          "class": "derived"
+        },
+        "tax": {
+          "value": 0.245,
+          "unit": "fraction",
+          "basis": "DB normalized tax benchmark",
+          "class": "assumption"
+        },
+        "da-ratio": {
+          "value": 0.018,
+          "unit": "fraction of revenue",
+          "basis": "judgment anchored to historical D&A",
+          "class": "assumption"
+        },
+        "capex-ratio": {
+          "value": 0.025,
+          "unit": "fraction of revenue",
+          "basis": "judgment, historical PPE capex and management outlook; excludes separate intangible additions",
+          "class": "assumption"
+        },
+        "incremental-nwc": {
+          "value": 0.1,
+          "unit": "fraction of incremental revenue",
+          "basis": "simplifying judgment; no precise working capital regression",
+          "class": "assumption"
+        },
+        "net-cash": {
+          "value": 1172.245,
+          "unit": "USDm",
+          "basis": "Sept cash/investments less lease commitment proxy",
+          "class": "derived"
+        },
+        "basic-shares": {
+          "value": 552.963481,
+          "unit": "million shares",
+          "basis": "October 31 2018 shares, pre-later splits",
+          "class": "reported",
+          "sources": [
+            "q3"
+          ]
+        },
+        "reference-price": {
+          "value": 52.68,
+          "unit": "USD per then share",
+          "basis": "approximate $13.17 adjusted × 4",
+          "class": "derived",
+          "sources": [
+            "price",
+            "pricebasis"
+          ]
+        },
+        "scenario-inputs": {
+          "value": [
+            [
+              "bear",
+              0.06,
+              0.06,
+              0.05,
+              0.04,
+              0.035,
+              0.32,
+              0.32,
+              0.325,
+              0.325,
+              0.325,
+              0.095,
+              0.02
+            ],
+            [
+              "reference",
+              0.1,
+              0.09,
+              0.08,
+              0.07,
+              0.06,
+              0.34,
+              0.345,
+              0.35,
+              0.355,
+              0.36,
+              0.085,
+              0.025
+            ],
+            [
+              "bull",
+              0.12,
+              0.11,
+              0.1,
+              0.09,
+              0.08,
+              0.35,
+              0.36,
+              0.37,
+              0.38,
+              0.39,
+              0.075,
+              0.03
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "scenario, 5 annual growth rates, 5 EBIT margins, WACC, g",
+          "class": "assumption"
+        },
+        "wacc-grid": {
+          "value": [
+            0.075,
+            0.08,
+            0.085,
+            0.09,
+            0.095
+          ],
+          "unit": "fraction",
+          "basis": "sensitivity rows",
+          "class": "assumption"
+        },
+        "g-grid": {
+          "value": [
+            0.015,
+            0.02,
+            0.025,
+            0.03,
+            0.035
+          ],
+          "unit": "fraction",
+          "basis": "sensitivity columns",
+          "class": "assumption"
+        }
+      },
+      "outputs": {
+        "valuation-per-share": {
+          "value": [
+            [
+              "bear",
+              26.89495114122637
+            ],
+            [
+              "reference",
+              40.5663895143843
+            ],
+            [
+              "bull",
+              61.787393639780305
+            ]
+          ],
+          "unit": "USD/2018 share",
+          "basis": "bear, reference, bull",
+          "class": "derived"
+        },
+        "sensitivity": {
+          "value": [
+            [
+              42.03404707281539,
+              44.966598781886205,
+              48.48566083277117,
+              52.78673667274169,
+              58.163081472704825
+            ],
+            [
+              38.85957750735534,
+              41.291265232487,
+              44.16507799855169,
+              47.61365331782931,
+              51.82857870805751
+            ],
+            [
+              36.14041781563347,
+              38.1831739842877,
+              40.5663895143843,
+              43.38291695904391,
+              46.762749892635455
+            ],
+            [
+              33.7854641711294,
+              35.520731791087556,
+              37.522963660270044,
+              39.85890084098296,
+              42.61955387273456
+            ],
+            [
+              31.72638988467659,
+              33.21477143005367,
+              34.915778910484626,
+              36.878479849443416,
+              39.168297611562004
+            ]
+          ],
+          "unit": "USD/2018 share",
+          "basis": "rows WACC, columns g",
+          "class": "derived"
+        }
+      },
+      "payload": {
+        "q4_assumptions": {
+          "growth": 0.12,
+          "advance_purchase_reversal": 16,
+          "ebit_margin": 0.33
+        },
+        "forecast_columns": [
+          "year",
+          "revenue",
+          "ebit",
+          "nopat",
+          "da",
+          "capex",
+          "delta_nwc",
+          "ufcf",
+          "pv_ufcf"
+        ],
+        "results": [
+          {
+            "id": "bear",
+            "growth": [
+              0.06,
+              0.06,
+              0.05,
+              0.04,
+              0.035
+            ],
+            "margin": [
+              0.32,
+              0.32,
+              0.325,
+              0.325,
+              0.325
+            ],
+            "wacc": 0.095,
+            "terminal_growth": 0.02,
+            "rows": [
+              [
+                2019,
+                4001.0236360000004,
+                1280.3275635200002,
+                966.6473104576002,
+                72.018425448,
+                100.02559090000001,
+                22.647303600000033,
+                915.9928414056001,
+                836.5231428361644
+              ],
+              [
+                2020,
+                4241.08505416,
+                1357.1472173312002,
+                1024.646149085056,
+                76.33953097487999,
+                106.02712635400002,
+                24.006141815999992,
+                970.9524118899361,
+                809.7849601884332
+              ],
+              [
+                2021,
+                4453.139306868001,
+                1447.2702747321002,
+                1092.6890574227357,
+                80.15650752362401,
+                111.32848267170003,
+                21.205425270800063,
+                1040.3116570038596,
+                792.3573801764617
+              ],
+              [
+                2022,
+                4631.264879142721,
+                1505.1610857213843,
+                1136.396619719645,
+                83.36276782456898,
+                115.78162197856803,
+                17.81255722747201,
+                1086.165208338174,
+                755.508597396334
+              ],
+              [
+                2023,
+                4793.359149912716,
+                1557.8417237216327,
+                1176.1705014098327,
+                86.28046469842889,
+                119.83397874781791,
+                16.20942707699951,
+                1126.4075602834444,
+                715.5252446746899
+              ]
+            ],
+            "terminalFCF": 1155.8826088078272,
+            "tv": 15411.768117437696,
+            "pvtv": 9789.981479105376,
+            "ev": 13699.680804377458,
+            "equity": 14871.925804377457,
+            "per_share": 26.89495114122637,
+            "terminal_value_fraction": 0.7146138380083413
+          },
+          {
+            "id": "reference",
+            "growth": [
+              0.1,
+              0.09,
+              0.08,
+              0.07,
+              0.06
+            ],
+            "margin": [
+              0.34,
+              0.345,
+              0.35,
+              0.355,
+              0.36
+            ],
+            "wacc": 0.085,
+            "terminal_growth": 0.025,
+            "rows": [
+              [
+                2019,
+                4152.005660000001,
+                1411.6819244000003,
+                1065.8198529220003,
+                74.73610188,
+                103.80014150000002,
+                37.74550600000007,
+                999.0103073020001,
+                920.7468270064518
+              ],
+              [
+                2020,
+                4525.686169400001,
+                1561.3617284430002,
+                1178.828104974465,
+                81.46235104920001,
+                113.14215423500002,
+                37.36805094000001,
+                1109.7802508486648,
+                942.7087012666778
+              ],
+              [
+                2021,
+                4887.741062952001,
+                1710.7093720332002,
+                1291.5855758850662,
+                87.97933913313601,
+                122.19352657380003,
+                36.20548935520001,
+                1221.1658990892022,
+                956.0606719243792
+              ],
+              [
+                2022,
+                5229.882937358641,
+                1856.6084427623175,
+                1401.7393742855497,
+                94.13789287245554,
+                130.74707343396605,
+                34.21418744066405,
+                1330.916006283375,
+                960.3547646546891
+              ],
+              [
+                2023,
+                5543.67591360016,
+                1995.7233288960576,
+                1506.7711133165235,
+                99.78616644480287,
+                138.591897840004,
+                31.379297624151878,
+                1436.5860842971704,
+                955.3950005216888
+              ]
+            ],
+            "terminalFCF": 1490.8053266853549,
+            "tv": 24846.755444755912,
+            "pvtv": 16524.220992101953,
+            "ev": 21259.48695747584,
+            "equity": 22431.73195747584,
+            "per_share": 40.5663895143843,
+            "terminal_value_fraction": 0.7772633942274536
+          },
+          {
+            "id": "bull",
+            "growth": [
+              0.12,
+              0.11,
+              0.1,
+              0.09,
+              0.08
+            ],
+            "margin": [
+              0.35,
+              0.36,
+              0.37,
+              0.38,
+              0.39
+            ],
+            "wacc": 0.075,
+            "terminal_growth": 0.03,
+            "rows": [
+              [
+                2019,
+                4227.496672,
+                1479.6238352,
+                1117.115995576,
+                76.094940096,
+                105.68741680000001,
+                45.29460720000002,
+                1042.228911672,
+                969.5152666716281
+              ],
+              [
+                2020,
+                4692.5213059200005,
+                1689.3076701312002,
+                1275.4272909490562,
+                84.46538350656,
+                117.31303264800002,
+                46.50246339200003,
+                1196.0771784156163,
+                1035.0045892184892
+              ],
+              [
+                2021,
+                5161.773436512001,
+                1909.8561715094404,
+                1441.9414094896274,
+                92.91192185721602,
+                129.04433591280005,
+                46.92521305920009,
+                1358.8837823748431,
+                1093.8478633578172
+              ],
+              [
+                2022,
+                5626.333045798082,
+                2138.006557403271,
+                1614.1949508394696,
+                101.27399482436547,
+                140.65832614495204,
+                46.45596092860806,
+                1528.354658590275,
+                1144.4327780385884
+              ],
+              [
+                2023,
+                6076.4396894619285,
+                2369.811478890152,
+                1789.2076665620648,
+                109.3759144103147,
+                151.91099223654822,
+                45.01066436638467,
+                1701.6619243694465,
+                1185.3073027610487
+              ]
+            ],
+            "terminalFCF": 1780.8434473295204,
+            "tv": 39574.298829544896,
+            "pvtv": 27565.8194689226,
+            "ev": 32993.927268970176,
+            "equity": 34166.17226897018,
+            "per_share": 61.787393639780305,
+            "terminal_value_fraction": 0.8354816098187695
+          }
+        ],
+        "market": {
+          "price": 52.68,
+          "market_cap": 29130.11617908,
+          "ev": 27957.87117908,
+          "pe": 30.49574618917756,
+          "ev_ebit": 22.47019914410635,
+          "ev_ebitda": 21.498249234954695
+        },
+        "ltm": {
+          "revenue": 3693.3079999999995,
+          "ebit": 1244.22,
+          "net_income": 955.219,
+          "cfo": 1019.0339999999999,
+          "capex": 65.559,
+          "da": 56.251999999999995
+        },
+        "db_benchmark": {
+          "publication": "2018-11-08",
+          "rating": "Buy",
+          "price_date": "2018-11-07",
+          "price": 55.91,
+          "target": 64,
+          "years": [
+            2018,
+            2019,
+            2020
+          ],
+          "revenue": [
+            3793.5,
+            4160,
+            4585
+          ],
+          "adjusted_eps": [
+            1.77,
+            1.99,
+            2.25
+          ],
+          "gaap_eps": [
+            1.73,
+            1.99,
+            2.25
+          ],
+          "adjusted_ebit": [
+            1305,
+            1456,
+            1608
+          ],
+          "wacc": 0.085,
+          "terminal_growth": 0.025,
+          "normalized_revenue_growth": 0.09,
+          "normalized_ebit_growth": 0.12,
+          "explicit_dcf_years": 10,
+          "forward_pe_13_24m": 29.4,
+          "note": "Third-party research, not consensus or Evercore. PDF extracted text inspected; screenshot failed; rounded table values."
+        },
+        "chart_specs": [
+          {
+            "x": "year",
+            "series": [
+              "revenue",
+              "ebit",
+              "ufcf"
+            ],
+            "unit": "USDm"
+          },
+          {
+            "x": "g",
+            "y": "WACC",
+            "z": "USD/share"
+          }
+        ],
+        "checks": [
+          "LTM revenue",
+          "LTM EBIT",
+          "Q3 GP",
+          "9M GP",
+          "9M EBIT",
+          "bear EV",
+          "bear equity",
+          "bear share",
+          "reference EV",
+          "reference equity",
+          "reference share",
+          "bull EV",
+          "bull equity",
+          "bull share",
+          "reference grid",
+          "price basis"
+        ]
+      },
+      "limits": [
+        "This is a pedagogical reconstruction, not Ottenstein's original model. WACC/terminal growth and scenario margins are assumptions, not independent CAPM or consensus estimates.",
+        "No point-in-time diluted spot shares, required operating cash, intangible reinvestment, exact December balance sheet or peer multiple data. 2018 price reconstructed approximately. No current trade advice.",
+        "Terminal reinvestment assumptions not independently calibrated to sustainable ROIC."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "16 arithmetic checks; scenario PV and share bridge verified; no independent out-of-sample test."
+      }
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "a8dfd39c99b03b8206fa019db4fd0ac1b0feb568",
+    "scope": "Point-in-time historical model; valuation date provisional December 14, 2018; 2026 reconstruction; no adopted forecast.",
+    "rules": {
+      "completeness": {
+        "status": "unverified",
+        "evidence": "Five-year reported income/KPI series and 2015–17 cash flow, 9M18 comparative data, balance-sheet snapshot, illustrative DCF and one contemporaneous analyst benchmark retained. 2013–14 detailed cash flows, actual historical peer multiples and consensus unavailable."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "SEC original HTML inspected; third-party DB PDF text inspected but screenshots unavailable; December price approximate; assumption values expressly provisional."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Self-contained numeric arrays and equations; blind review not run."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Structured inputs and references; formal tests not run."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "16 arithmetic checks; reference IDs checked; full schema validation and independent export tests outstanding."
+      }
+    },
+    "tolerances": "1e-7 USD million for numerical checks; price approximate to several cents owing to rounded adjusted quote; no implied precision for forecast."
+  }
+}
