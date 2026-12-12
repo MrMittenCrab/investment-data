@@ -95,6 +95,60 @@
       "role": "lineage",
       "verification": "inspected",
       "note": "Prior historical public sector record; original data provenance retained therein."
+    },
+    "jan18-meeting": {
+      "title": "Food Business News — Monster making move in China",
+      "publication_date": "2018-01-19",
+      "period": "January 18 investor meeting",
+      "locator": "China carbonation, consumer targeting, launch price",
+      "url": "https://www.foodbusinessnews.net/articles/11150-monster-making-move-in-china",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "q2call": {
+      "title": "Monster Beverage Q2 2018 earnings call",
+      "publication_date": "2018-08-08",
+      "period": "Q2 2018",
+      "locator": "China inventory and shelf sell-through Q&A; affordable Mutant launches",
+      "url": "https://stockanalysis.com/stocks/mnst/transcripts/815733-q2-2018/",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "q3call-apac": {
+      "title": "Monster Beverage Q3 2018 earnings call",
+      "publication_date": "2018-11-07",
+      "period": "Q3 2018",
+      "locator": "Asia-Pacific, Japan and South Korea local-currency growth; affordable international portfolio",
+      "url": "https://www.roic.ai/quote/0K34.L/transcripts/2018-year/3-quarter",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "harvest-eastroc": {
+      "title": "Harvest Capital — Eastroc Beverage Charges Toward IPO",
+      "publication_date": "2020 (exact date not resolved)",
+      "period": "2017–2019",
+      "locator": "500ml bottle sales, retrospective investor account",
+      "url": "https://www.scharvestcap.com/en/Journalism/info.aspx?itemid=5787",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "dec25-investor": {
+      "title": "Monster Beverage December 2 2025 investor presentation, SEC exhibit 99.1",
+      "publication_date": "2025-12-02",
+      "period": "2025",
+      "locator": "China energy drink category and Monster/Predator positioning",
+      "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465925117647/tm2532419d1_ex99-1.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "china-sector-lineage": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "566fcdc3f0e3b8e86e666aa40d08348752d07bed",
+      "path": "pitch/605499.SS.json",
+      "locator": "period-market; retail-price-channel; later-market-verification",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Public sector evidence retained in existing canonical record. Originating press sources inherited, not re-opened during this save."
     }
   },
   "records": {
@@ -259,19 +313,553 @@
       "limits": [
         "Missing archived consensus, peer valuation snapshots, original Evercore report and China standalone revenues."
       ]
+    },
+    "china-segmentation-2018": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "Chinese energy-drink consumer segmentation and competitive positioning",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "jan18-meeting",
+        "q1call",
+        "q2call",
+        "q3call",
+        "china-sector-lineage"
+      ],
+      "text": "Functional fatigue relief was an established use case; Monster targeted a younger, more affluent consumer base through differentiated carbonation and lifestyle branding. Eastroc's price and practical packaging suggest a competitive barrier. The national category is not synonymous with Monster's serviceable market.",
+      "payload": {
+        "questions": [
+          {
+            "question": "Why Eastroc rather than Red Bull?",
+            "finding": "Affordable pricing, resealable PET packaging and functional positioning are plausible advantages; actual purchasing motivations not quantified.",
+            "valuation_driver": "net realization, price elasticity, addressable segment"
+          },
+          {
+            "question": "Functional or lifestyle?",
+            "finding": "Both; established functional occasions and emerging lifestyle demand; market proportions unmeasured.",
+            "valuation_driver": "serviceable addressable market"
+          }
+        ],
+        "consumer_segments": [
+          [
+            "Drivers and factory workers",
+            "Fatigue relief",
+            "High",
+            "Limited"
+          ],
+          [
+            "White-collar and students",
+            "Concentration/overtime/study",
+            "Medium",
+            "Moderate"
+          ],
+          [
+            "Younger consumers and gamers",
+            "Energy, taste, identity and entertainment",
+            "Variable",
+            "Stronger"
+          ]
+        ],
+        "consumer_segment_columns": [
+          "cohort",
+          "motivation",
+          "hypothesized price sensitivity",
+          "hypothesized Monster fit"
+        ],
+        "chart": {
+          "id": "china-market-segmentation",
+          "type": "qualitative-scatter",
+          "title": "China energy-drink competitive positioning, circa 2018",
+          "x": {
+            "label": "Consumer motivation",
+            "range": [
+              0,
+              1
+            ],
+            "low": "Functional",
+            "high": "Lifestyle"
+          },
+          "y": {
+            "label": "Price positioning",
+            "range": [
+              0,
+              1
+            ],
+            "low": "Low",
+            "high": "High"
+          },
+          "quadrant_dividers": [
+            0.5,
+            0.5
+          ],
+          "points": [
+            {
+              "brand": "Eastroc",
+              "x": 0.2066420664206642,
+              "y": 0.21176470588235294
+            },
+            {
+              "brand": "Hi-Tiger",
+              "x": 0.3874538745387454,
+              "y": 0.36470588235294116
+            },
+            {
+              "brand": "Red Bull",
+              "x": 0.34686346863468637,
+              "y": 0.7764705882352941
+            },
+            {
+              "brand": "Monster",
+              "x": 0.8081180811808119,
+              "y": 0.8058823529411765
+            }
+          ],
+          "style": {
+            "palette": "monochrome",
+            "grid": "dashed midpoint",
+            "labels": "above markers",
+            "aspect_ratio": "340:226"
+          },
+          "coordinate_basis": "Exact normalization of the earlier illustrative chart's pixel coordinates within plot x=53..324, y=12..182, y increasing upward; not measurements, rankings, prices or statistical scores.",
+          "caption": "Qualitative positioning only; relative locations are analyst illustrations, not survey-derived coordinates."
+        },
+        "market_sizing": {
+          "classification": "illustrative",
+          "inputs": {
+            "category_retail_value_rmb_bn": 40,
+            "suitable_segment_pct": 15,
+            "attainable_segment_share_pct": 10
+          },
+          "formula": "serviceable market = total retail value * suitable segment fraction; attainable retail sales = serviceable market * segment share",
+          "outputs": {
+            "serviceable_rmb_bn": 6,
+            "attainable_rmb_bn": 0.6
+          },
+          "chart": {
+            "type": "horizontal-funnel-bars",
+            "labels": [
+              "Total category",
+              "Serviceable market",
+              "Attainable brand retail sales"
+            ],
+            "unit": "RMB bn",
+            "common_scale": true
+          },
+          "controls": {
+            "category_rmb_bn": {
+              "min": 20,
+              "max": 60,
+              "step": 1
+            },
+            "segment_pct": {
+              "min": 5,
+              "max": 50,
+              "step": 1
+            },
+            "share_pct": {
+              "min": 1,
+              "max": 30,
+              "step": 1
+            }
+          }
+        }
+      },
+      "limits": [
+        "No nationally representative cohort proportions, price sensitivity or brand scores recovered. Retail value is not manufacturer revenue. Segment size and market-share inputs hypothetical."
+      ]
+    },
+    "china-pricing-2018": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "Relative pricing and gross-profit-neutral volume response",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "china-sector-lineage",
+        "jan18-meeting",
+        "q1call"
+      ],
+      "text": "Monster launched in China near US$1 per can and aligned pricing with Red Bull; Eastroc and other local products can exert pressure on attainable net price. A price cut requires greater volume growth to preserve gross profit than revenue.",
+      "payload": {
+        "question": "Can Monster sustain premium pricing?",
+        "price_chart": {
+          "id": "april18-retail-price-ranges",
+          "type": "horizontal-range-bar",
+          "title": "Shanghai retail price ranges, April 2018",
+          "unit": "RMB/package",
+          "data": [
+            [
+              "Eastroc",
+              4,
+              5
+            ],
+            [
+              "Hi-Tiger",
+              5,
+              6
+            ],
+            [
+              "Red Bull",
+              6,
+              8
+            ]
+          ],
+          "columns": [
+            "brand",
+            "low",
+            "high"
+          ],
+          "x_domain": [
+            0,
+            9
+          ],
+          "caption": "Pack sizes not all established; not matched unit-volume pricing.",
+          "source_record": "pitch/605499.SS.json#retail-price-channel"
+        },
+        "derived_midpoint_discount_pct": 35.71428571428571,
+        "consumption_cost_example": {
+          "assumption": "one package per workday at range midpoint; 22 days/month, 264 days/year",
+          "columns": [
+            "period",
+            "Eastroc RMB",
+            "Red Bull RMB"
+          ],
+          "data": [
+            [
+              "day",
+              4.5,
+              7
+            ],
+            [
+              "22 days",
+              99,
+              154
+            ],
+            [
+              "264 days",
+              1188,
+              1848
+            ]
+          ],
+          "annual_savings_rmb": 660
+        },
+        "price_sensitivity": {
+          "classification": "hypothetical manufacturer net prices, not observed retail prices",
+          "base_net_price": 3,
+          "new_net_price": 2.5,
+          "unit_cost": 1.8,
+          "formula_revenue": "P0/P1-1",
+          "formula_gp": "(P0-C)/(P1-C)-1; no finite positive-volume solution if P1<=C and base GP>0",
+          "revenue_neutral_growth_pct": 19.999999999999996,
+          "gp_neutral_growth_pct": 71.42857142857144,
+          "controls": {
+            "new_price": {
+              "min": 2,
+              "max": 3,
+              "step": 0.05
+            },
+            "unit_cost": {
+              "min": 1,
+              "max": 1.95,
+              "step": 0.05
+            }
+          }
+        },
+        "valuation_driver": "net manufacturer price and sustainable operating margin"
+      },
+      "limits": [
+        "Retail prices do not identify net realization, cost or elasticity. Discount thresholds are arithmetic, not forecasts."
+      ]
+    },
+    "china-distribution-consumption": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "Distribution versus consumption: inventory and shelf productivity",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "q2call",
+        "q3call",
+        "china-sector-lineage"
+      ],
+      "text": "August 2018 management commentary distinguished shipment sales from actual shelf sell-through; contemporaneous Eastroc distributor reporting described ease of initial placement and weak northern sell-through. Shelf allocation is a leading observation, not consumption or sales share.",
+      "payload": {
+        "question": "Does greater shelf presence lead to greater sell-through?",
+        "chart": {
+          "id": "distribution-versus-consumption",
+          "type": "directed-flow",
+          "title": "Distribution versus consumption",
+          "view_box": [
+            0,
+            0,
+            340,
+            202
+          ],
+          "nodes": [
+            {
+              "id": "manufacturer",
+              "label": "Manufacturer",
+              "x": 5,
+              "y": 14,
+              "width": 94,
+              "height": 45
+            },
+            {
+              "id": "distributor",
+              "label": "Distributor",
+              "x": 123,
+              "y": 14,
+              "width": 94,
+              "height": 45
+            },
+            {
+              "id": "retailer",
+              "label": "Retailer",
+              "x": 241,
+              "y": 14,
+              "width": 94,
+              "height": 45
+            },
+            {
+              "id": "consumer",
+              "label": "Consumer",
+              "x": 241,
+              "y": 114,
+              "width": 94,
+              "height": 44,
+              "emphasis": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "manufacturer",
+              "to": "distributor"
+            },
+            {
+              "from": "distributor",
+              "to": "retailer"
+            },
+            {
+              "from": "retailer",
+              "to": "consumer",
+              "label": "Sell-through",
+              "emphasis": true
+            }
+          ],
+          "annotations": [
+            {
+              "text": "Sell-in and inventory",
+              "x": 170,
+              "y": 83
+            },
+            {
+              "text": "Inventory accumulation can obscure weak demand.",
+              "x": 170,
+              "y": 186
+            }
+          ],
+          "style": {
+            "palette": "monochrome with consumer flow emphasis",
+            "node_shape": "outlined rectangle",
+            "arrow_direction": "forward"
+          },
+          "caption": "Manufacturer shipments, channel inventory and consumer purchases are distinct; revenue recognition depends on control transfer."
+        },
+        "channel_economics": {
+          "source_record": "pitch/605499.SS.json#retail-price-channel",
+          "case_units": 24,
+          "distributor_purchase_rmb": 68,
+          "distributor_sale_rmb": 72,
+          "conditional_rebate_rmb": 2,
+          "retail_case_sales_rmb": 84,
+          "spread_before_rebate_pct": 5.555555555555555,
+          "spread_with_rebate_pct": 8.333333333333334
+        },
+        "formulas": {
+          "consumer_units": "eligible outlets * stocking penetration * availability * sales velocity",
+          "net_shipments": "consumer sell-through + change in downstream inventory + net non-sales removals",
+          "manufacturer_revenue": "recognized net shipments * manufacturer net realization",
+          "velocity": "(opening units + deliveries - closing units - net non-sales removals)/elapsed days; adjust for availability"
+        },
+        "research_tests": [
+          "Matched SKU/store repeat visits, regular versus promoted price, availability and stockout duration",
+          "Replenishment and inventory movement; sell-through and repeat purchases",
+          "Trade terms, rebates, inventory, net realized price and COGS"
+        ],
+        "valuation_driver": "distribution productivity, working capital and sustainable sales"
+      },
+      "limits": [
+        "Individual distributor quotes not verified market averages; no original matched-store data, sales velocity or consumer survey evidence recovered. No inference of market share from shelf rows."
+      ]
+    },
+    "international-localization-2018": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "International replication of domestic competitive advantages",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "q2call",
+        "q3call",
+        "q3call-apac",
+        "china-sector-lineage"
+      ],
+      "text": "Affordable packaging, pricing and functional positioning can potentially transfer to other markets, while local distribution, domestic brand equity and the Red Bull trademark dispute are market specific. Monster already deployed affordable brands in selected emerging markets.",
+      "payload": {
+        "question": "Are domestic brands' advantages replicable internationally?",
+        "transferability": [
+          [
+            "Lower-cost packaging",
+            "Relatively high"
+          ],
+          [
+            "Affordable pricing",
+            "Relatively high"
+          ],
+          [
+            "Larger resealable bottles",
+            "Potentially high"
+          ],
+          [
+            "Local distributor relationships",
+            "Low without investment"
+          ],
+          [
+            "Chinese brand recognition",
+            "Limited"
+          ],
+          [
+            "Functional positioning",
+            "Potentially high in comparable emerging markets"
+          ],
+          [
+            "Chinese Red Bull trademark dispute",
+            "China-specific"
+          ]
+        ],
+        "launches": [
+          [
+            "Mutant",
+            "Pakistan and Cambodia",
+            "August 2018 call: launched"
+          ],
+          [
+            "Mutant",
+            "Myanmar and Vietnam",
+            "August 2018 planned Q3; November call confirms availability"
+          ],
+          [
+            "Predator",
+            "South Africa",
+            "November 2018 call: introduced"
+          ]
+        ],
+        "chart": {
+          "id": "apac-local-currency-growth",
+          "type": "bar",
+          "title": "Q3 2018 international net sales growth",
+          "x": "market",
+          "y": "year-on-year net sales growth in local currency (%)",
+          "data": [
+            [
+              "Japan",
+              17.1
+            ],
+            [
+              "Asia-Pacific",
+              28.3
+            ],
+            [
+              "South Korea",
+              151.2
+            ]
+          ],
+          "caption": "Asia-Pacific is an aggregate including markets shown separately; bars are not additive. Different bases and market sizes."
+        },
+        "valuation_driver": "duration of international growth, localization costs and consolidated margin"
+      },
+      "limits": [
+        "Transferability ratings are analyst judgments, not empirical probabilities. Growth from small bases not extrapolated to China or group sales."
+      ]
+    },
+    "china-post-cutoff-corroboration": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2025-12-02",
+      "title": "Later evidence on larger packs and localized brands — excluded from historical forecast",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "harvest-eastroc",
+        "dec25-investor"
+      ],
+      "text": "Later investor disclosure reports rapid growth of Eastroc's larger bottle; Monster's December 2, 2025 presentation identifies an affordable non-carbonated market and differentiated Predator targeting. These are retrospective corroboration only, not information available in 2018.",
+      "payload": {
+        "charts": [
+          {
+            "id": "eastroc-500ml-revenue",
+            "type": "bar",
+            "title": "Eastroc 500ml bottle revenue",
+            "x": "year",
+            "y": "RMB million",
+            "data": [
+              [
+                2017,
+                60
+              ],
+              [
+                2018,
+                799
+              ],
+              [
+                2019,
+                2167
+              ]
+            ],
+            "caption": "2017 approximate; disclosed in 2020, not historical cutoff evidence. Investor article's prose describing 2018 growth is inconsistent with its numerical amounts; retain reported figures, no growth claim from prose."
+          },
+          {
+            "id": "china-2025-category-mix",
+            "type": "pie",
+            "title": "China energy drink category, December 2025 presentation",
+            "unit": "percent",
+            "data": [
+              [
+                "Premium",
+                1
+              ],
+              [
+                "Affordable non-carbonated",
+                99
+              ]
+            ],
+            "caption": "Management slide; precise measurement basis not independently established. Not a 2018 segmentation estimate."
+          }
+        ],
+        "strategy": "Predator targets blue-collar consumers; Monster maintains differentiated positioning.",
+        "information_cutoff": "Excluded from January 31 2019 historical information set."
+      },
+      "limits": [
+        "No causal validation of the earlier internship findings. Later market definitions and dates cannot be backdated."
+      ]
     }
   },
   "assessment": {
-    "tested_base_commit": "a8dfd39c99b03b8206fa019db4fd0ac1b0feb568",
-    "scope": "Historical pitch evidence and hypothesis framework, not an adopted rating. Public data only.",
+    "tested_base_commit": "566fcdc3f0e3b8e86e666aa40d08348752d07bed",
+    "scope": "Historical pitch evidence and hypothesis framework, not an adopted rating. Public data only. Added five China market research evidence records with reproducible chart data, qualitative coordinates, flow layout and post-cutoff separation; no private data.",
     "rules": {
       "completeness": {
         "status": "unverified",
-        "evidence": "Five-year reported income/KPI series and 2015–17 cash flow, 9M18 comparative data, balance-sheet snapshot, illustrative DCF and one contemporaneous analyst benchmark retained. 2013–14 detailed cash flows, actual historical peer multiples and consensus unavailable."
+        "evidence": "Five questions and all prior research visuals captured with data, axes, layout, controls and caveats; original field records and original Evercore note unavailable."
       },
       "groundedness": {
         "status": "unverified",
-        "evidence": "SEC original HTML inspected; third-party DB PDF text inspected but screenshots unavailable; December price approximate; assumption values expressly provisional."
+        "evidence": "2018 and later sources rechecked in accessible transcript/search extracts; sector price and trade terms inherited from pinned prior record. Qualitative coordinates and scenarios labeled assumptions. December 2, 2025 presentation date corrected."
       },
       "separation": {
         "status": "unverified",
@@ -283,7 +871,7 @@
       },
       "accessibility": {
         "status": "unverified",
-        "evidence": "16 arithmetic checks; reference IDs checked; full schema validation and independent export tests outstanding."
+        "evidence": "7 numerical checks, normalized coordinate bounds, flow edge resolution, source IDs and existing-record preservation checked. Full independent schema validation and static/interactive exports not run."
       }
     },
     "tolerances": "1e-7 USD million for numerical checks; price approximate to several cents owing to rounded adjusted quote; no implied precision for forecast."
