@@ -1,0 +1,774 @@
+{
+  "schema_version": 2,
+  "ticker": "CL",
+  "kind": "pitch",
+  "principal": null,
+  "records": {
+    "annual-financials": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-02-21",
+      "title": "FY2016–2018 historical financials",
+      "status": "historical",
+      "evidence_status": "verified",
+      "text": "Audited FY2018 filing vintage. This detailed filing was published after the January 31, 2019 research cutoff; FY2018 headline results were available January 25.",
+      "sources": [
+        "fy18"
+      ],
+      "payload": {
+        "classification": "reported",
+        "columns": [
+          "year",
+          "net_sales_usdm",
+          "cost_of_sales_usdm",
+          "gross_profit_usdm",
+          "sga_usdm",
+          "other_operating_expense_usdm",
+          "operating_profit_usdm",
+          "nonservice_pension_usdm",
+          "net_interest_usdm",
+          "pretax_usdm",
+          "tax_usdm",
+          "net_income_attributable_usdm",
+          "diluted_eps_usd",
+          "adjusted_eps_usd",
+          "cfo_usdm",
+          "capex_positive_usdm",
+          "da_usdm",
+          "apac_sales_usdm",
+          "apac_operating_profit_usdm",
+          "apac_op_margin_pct"
+        ],
+        "data": [
+          [
+            2016,
+            15195,
+            6072,
+            9123,
+            5143,
+            25,
+            3955,
+            118,
+            99,
+            3738,
+            1152,
+            2441,
+            2.72,
+            2.81,
+            3141,
+            593,
+            443,
+            2796,
+            888,
+            31.8
+          ],
+          [
+            2017,
+            15454,
+            6174,
+            9280,
+            5400,
+            173,
+            3707,
+            118,
+            102,
+            3487,
+            1313,
+            2024,
+            2.28,
+            2.87,
+            3054,
+            553,
+            475,
+            2781,
+            842,
+            30.3
+          ],
+          [
+            2018,
+            15544,
+            6313,
+            9231,
+            5389,
+            148,
+            3694,
+            87,
+            143,
+            3464,
+            906,
+            2400,
+            2.75,
+            2.97,
+            3056,
+            436,
+            511,
+            2734,
+            777,
+            28.4
+          ]
+        ],
+        "derived": {
+          "free_cash_flow_definition": "CFO less capex, before dividends",
+          "free_cash_flow_usdm": [
+            2548,
+            2501,
+            2620
+          ],
+          "apac_2018_sales_share_pct": 17.588780236747297,
+          "apac_2018_oral_care_sales_approx_usdm": 2241.8799999999997
+        },
+        "category_mix_2018_pct": {
+          "oral_care": 47,
+          "personal_care": 20,
+          "home_care": 18,
+          "pet_nutrition": 15
+        },
+        "apac_oral_care_mix_2018_pct": 82,
+        "segment_sales_columns": [
+          "year",
+          "north_america",
+          "latin_america",
+          "europe",
+          "asia_pacific",
+          "africa_eurasia",
+          "pet_nutrition"
+        ],
+        "segment_sales_usdm": [
+          [
+            2016,
+            3183,
+            3650,
+            2342,
+            2796,
+            960,
+            2264
+          ],
+          [
+            2017,
+            3117,
+            3887,
+            2394,
+            2781,
+            983,
+            2292
+          ],
+          [
+            2018,
+            3348,
+            3605,
+            2502,
+            2734,
+            967,
+            2388
+          ]
+        ],
+        "accounting": "2018 ASU 2017-07 pension presentation applied retrospectively; non-service pension costs below operating profit. Adjusted EPS company-defined, excludes specified restructuring, tax and other items."
+      },
+      "limits": [
+        "Asia Pacific is not China. Oral care includes more than toothpaste. No standalone China toothpaste sales, costs or EPS contribution in inspected disclosures."
+      ]
+    },
+    "quarterly-apac": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-25",
+      "title": "2018 quarterly Asia Pacific and group results",
+      "status": "historical",
+      "evidence_status": "verified",
+      "text": "China volume weakness appears in every 2018 quarterly Asia Pacific narrative. Q3 and Q4 saw material deterioration; Q4 results became available during January 2019.",
+      "sources": [
+        "q1",
+        "q2",
+        "q2-release",
+        "q3",
+        "q4"
+      ],
+      "payload": {
+        "classification": "reported",
+        "columns": [
+          "quarter",
+          "publication_date",
+          "group_sales_usdm",
+          "group_gaap_eps_usd",
+          "apac_sales_usdm",
+          "apac_prior_year_sales_usdm",
+          "apac_operating_profit_usdm",
+          "apac_prior_year_op_usdm",
+          "apac_margin_pct",
+          "apac_reported_sales_yoy_pct_rounded",
+          "apac_organic_sales_yoy_pct_rounded",
+          "apac_volume_yoy_pct",
+          "apac_net_price_yoy_pct",
+          "apac_fx_yoy_pct",
+          "global_toothpaste_ytd_value_share_pct"
+        ],
+        "data": [
+          [
+            "2018Q1",
+            "2018-04-27",
+            4002,
+            0.72,
+            759,
+            720,
+            226,
+            219,
+            29.8,
+            5.5,
+            0,
+            0.5,
+            -0.5,
+            5.5,
+            42.4
+          ],
+          [
+            "2018Q2",
+            "2018-07-27",
+            3886,
+            0.73,
+            674,
+            663,
+            203,
+            206,
+            30.1,
+            1.5,
+            0,
+            -1,
+            1,
+            1.5,
+            42.1
+          ],
+          [
+            "2018Q3",
+            "2018-10-26",
+            3845,
+            0.6,
+            673,
+            728,
+            191,
+            220,
+            28.4,
+            -7.5,
+            -4,
+            -4,
+            0,
+            -3.5,
+            41.9
+          ],
+          [
+            "2018Q4",
+            "2019-01-25",
+            3811,
+            null,
+            628,
+            670,
+            157,
+            197,
+            25,
+            -6.5,
+            -1,
+            -0.5,
+            -0.5,
+            -5.5,
+            42
+          ]
+        ],
+        "chart": {
+          "x": "quarter",
+          "series": [
+            "apac_organic_sales_yoy_pct_rounded",
+            "apac_margin_pct"
+          ],
+          "units": "percent; show as separate series/panels; levels vs growth"
+        },
+        "methodology": "Company rounded geographic growth components; YTD global toothpaste share is value-based in markets with purchased data and company estimates, typically 1–2 month lag. Quarterly EPS rounding can prevent exact annual tie."
+      },
+      "limits": [
+        "Q4 GAAP EPS not retained here because not verified in the inspected extract; annual value in annual-financials. No inference that China accounted for all regional deterioration."
+      ]
+    },
+    "china-2018-strategy": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-10-26",
+      "title": "China oral-care repricing and channel disruption before January 2019",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "text": "Management described sustained China category volume-share leadership with a lower value share, reflecting opportunity to improve price/mix. It was repricing both Colgate and Darlie and launching premium oral-care innovations online; inventory reductions and channel complexity complicated sell-in. The earnings release identified China trade inventory reductions as one of the drivers of weak group organic growth.",
+      "sources": [
+        "q3",
+        "q3-call"
+      ],
+      "payload": {
+        "classification": "reported management commentary (not independently verified performance)",
+        "china_volume_share_pct": 34,
+        "china_value_share": "somewhat below volume share; no precise figure",
+        "repricing_scope": "more than half of business across Colgate and Darlie per call",
+        "products": [
+          "Dare to Love",
+          "Elmex",
+          "electric toothbrushes",
+          "at-home whitening"
+        ],
+        "channels": [
+          "online",
+          "offline",
+          "direct",
+          "indirect"
+        ],
+        "q3_group_guidance": {
+          "fy18_adjusted_eps_growth_pct_range": [
+            3,
+            4
+          ],
+          "q4_net_sales": "low-single-digit decrease",
+          "q4_organic_sales": "low-single-digit growth"
+        }
+      },
+      "limits": [
+        "Call transcript excerpts, not proprietary research. Share basis/coverage not demonstrably identical to third-party Chinese brand shares; do not aggregate with them. Repricing coverage is not the price increase magnitude."
+      ]
+    },
+    "ottenstein-q4": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-25",
+      "title": "Evercore ISI questions on China, January 25 2019",
+      "status": "historical",
+      "evidence_status": "verified",
+      "text": "Robert Ottenstein asked about drivers of the expected China recovery in H2 2019, Alibaba/Dare to Love, premiumization and Elmex. CEO Ian Cook described continued China weakness despite sequential improvement, complex inventory destocking and transmission of price increases to shelves. Management anticipated positive China growth only in H2 2019; share and consumption were described as holding up. Elmex launched on Tmall and was said to exceed one share point, with the denominator unspecified in the passage. At-home whitening was planned online. A separate analyst, Andrea Teixeira (J.P. Morgan), asked why indirect distributors sought lower-priced Colgate products despite premiumization; Cook explained channel complexity and slower price transmission.",
+      "sources": [
+        "q4-call",
+        "q4"
+      ],
+      "payload": {
+        "classification": "reported management expectations and analyst questions",
+        "analyst": "Robert Ottenstein, Evercore ISI",
+        "call_date": "2019-01-25",
+        "other_analyst": "Andrea Teixeira, J.P. Morgan",
+        "fy19_group_guidance": {
+          "organic_sales_growth_pct": [
+            2,
+            4
+          ],
+          "reported_sales": "flat to low-single-digit growth",
+          "gaap_eps": "low-single-digit decline",
+          "adjusted_eps": "mid-single-digit decline",
+          "gross_margin": "expansion",
+          "advertising": "increased investment"
+        },
+        "fy18_group_sales_usdm": 15544,
+        "fy18_group_adjusted_eps_usd": 2.97
+      },
+      "limits": [
+        "No proof of any particular contributor to analyst's questions. Management guidance is not actual subsequent performance. Elmex share denominator unspecified."
+      ]
+    },
+    "china-competitor-share": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-05-07",
+      "title": "Contemporaneous Chinese toothpaste competitive benchmarks",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "text": "Two distinct series reported in Chinese trade/business media. Domestic differentiated brands were gaining relevance. Darlie is commercially linked to Colgate, not an independent pure competitor; management jointly discusses it with Colgate, but the precise ownership and accounting treatment are not verified here.",
+      "sources": [
+        "nbd-group",
+        "nbd-brand"
+      ],
+      "payload": {
+        "classification": "reported third-party estimates",
+        "group_series": {
+          "columns": [
+            "group",
+            "2014_pct",
+            "2016_pct"
+          ],
+          "data": [
+            [
+              "Darlie + Colgate + Crest + Zhonghua",
+              52.2,
+              44
+            ],
+            [
+              "Yunnan Baiyao + SAKY",
+              18.8,
+              23
+            ]
+          ],
+          "source": "nbd-group"
+        },
+        "brand_series": {
+          "year": 2016,
+          "columns": [
+            "brand",
+            "share_pct"
+          ],
+          "data": [
+            [
+              "Darlie",
+              20.6
+            ],
+            [
+              "Yunnan Baiyao",
+              17.8
+            ],
+            [
+              "Crest",
+              11.1
+            ],
+            [
+              "Colgate",
+              9.8
+            ],
+            [
+              "Leng Suan Ling",
+              5.8
+            ],
+            [
+              "Zhonghua",
+              5.6
+            ],
+            [
+              "SAKY",
+              4.8
+            ],
+            [
+              "Nice",
+              3.2
+            ],
+            [
+              "Sensodyne",
+              2.6
+            ],
+            [
+              "Liubizhi",
+              1.4
+            ]
+          ],
+          "source": "nbd-brand",
+          "other_pct_derived": 17.3
+        },
+        "derived": {
+          "four_brand_sum_pct": 47.1,
+          "two_brand_sum_pct": 22.6,
+          "darlie_colgate_brand_sum_pct": 30.4
+        },
+        "chart": {
+          "x": "brand",
+          "y": "share_pct",
+          "unit": "percent",
+          "year": 2016
+        }
+      },
+      "limits": [
+        "Group and individual series disagree (47.1 vs 44; 22.6 vs 23). Scope, measurement and channel differences unresolved. Do not splice series or infer Colgate consolidated revenue/share from brand sums. Original datasets unavailable."
+      ]
+    },
+    "wuxi-pricing": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-10-12",
+      "title": "Wuxi retail price ladder, October 2018",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "text": "Compare pack-level retail prices after normalizing to RMB per 100g. Market prices are not manufacturer net selling prices.",
+      "sources": [
+        "wuxi"
+      ],
+      "payload": {
+        "columns": [
+          "sku",
+          "pack_g",
+          "retail_min_rmb",
+          "retail_max_rmb",
+          "verification"
+        ],
+        "data": [
+          [
+            "Colgate Herbal",
+            140,
+            3.4,
+            3.8,
+            "search-extract inspected"
+          ],
+          [
+            "Colgate cavity protection whitening",
+            140,
+            3.4,
+            4,
+            "search-extract inspected"
+          ],
+          [
+            "Colgate healthy whitening cavity protection",
+            200,
+            9.7,
+            13.9,
+            "search-extract inspected"
+          ],
+          [
+            "Colgate cavity protection cooling",
+            250,
+            13.3,
+            15.8,
+            "search-extract inspected"
+          ],
+          [
+            "Colgate cavity protection fresh",
+            250,
+            13.3,
+            15.8,
+            "search-extract inspected"
+          ],
+          [
+            "Darlie standard",
+            120,
+            8.6,
+            10.8,
+            "search-extract inspected"
+          ],
+          [
+            "Crest herbal crystal",
+            140,
+            2.9,
+            4.9,
+            "inherited; unverified"
+          ],
+          [
+            "Darlie standard",
+            90,
+            6.9,
+            8.5,
+            "inherited; unverified"
+          ],
+          [
+            "Darlie tea variant",
+            140,
+            11.9,
+            12.9,
+            "inherited; unverified"
+          ],
+          [
+            "Colgate cooling",
+            180,
+            14.9,
+            15.9,
+            "inherited; unverified"
+          ],
+          [
+            "Yunnan Baiyao Jinkoujian Puer",
+            130,
+            19.8,
+            25.5,
+            "inherited; unverified"
+          ],
+          [
+            "Yunnan Baiyao unspecified",
+            100,
+            19.8,
+            25.9,
+            "inherited; unverified"
+          ]
+        ],
+        "method": "100*retail_price_rmb/pack_g; do not average stores without weights",
+        "chart": {
+          "x": "sku",
+          "series": [
+            "retail_min_rmb*100/pack_g",
+            "retail_max_rmb*100/pack_g"
+          ],
+          "unit": "RMB/100g"
+        }
+      },
+      "limits": [
+        "Local store listing, not representative national prices. Direct page unavailable; inspected extracts cover first six rows only. Remaining rows inherited from prior public-source extraction; not freshly verified. Missing SAKY like-for-like SKU."
+      ]
+    },
+    "research-framework": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "China oral care: historical investment-research hypotheses",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "text": "Reconstructed analytical framework, not an original Evercore forecast or recommendation. Separate category premiumization from capture by the issuer. Distinguish end-consumer demand from temporary channel inventory effects and reported sell-in; test demand for premium functional benefits, relative brands, price realization, and channel inventory.",
+      "sources": [
+        "q3",
+        "q4",
+        "q4-call",
+        "nbd-group",
+        "wuxi"
+      ],
+      "payload": {
+        "classification": "analytical inference",
+        "mechanisms": [
+          "Retail category value = standardized units × weighted retail price",
+          "Brand retail value = category value × brand value share",
+          "Manufacturer sales = net shipments × net realized manufacturer price; net shipments = sell-through + downstream inventory change, adjusting consistently for returns/non-sales removals",
+          "Two-tier manufacturer sales = Q*((1-m)*p_standard+m*p_premium)",
+          "Gross profit = Q*((1-m)*(p_standard-c_standard)+m*(p_premium-c_premium))",
+          "Company earnings impact requires actual China exposure, costs, selling investment, tax, FX and consolidation treatment"
+        ],
+        "tests": [
+          "Matched SKU/channel geography and price per 100g",
+          "Actual purchases, repeat behavior, willingness to pay with standardized pack and controls",
+          "Track distribution, shelf price, distributor inventory, sell-in vs sell-through and net realized price",
+          "Verify Colgate/Darlie/Elmex coverage and accounting before group forecasts"
+        ],
+        "hypotheses": [
+          "Premiumization supports issuer ASP/mix if it captures premium demand",
+          "Domestic competitors capture premium growth while issuer share falls",
+          "Higher prices or channel disruption reduce shipment volumes even with stable underlying consumption"
+        ]
+      },
+      "limits": [
+        "No point-in-time consensus, original analyst models, specific China sales or proprietary data recovered; no target or rating adopted."
+      ]
+    }
+  },
+  "sources": {
+    "fy18": {
+      "institution": "Colgate-Palmolive / SEC",
+      "title": "Form 10-K FY2018",
+      "publication_date": "2019-02-21",
+      "period": "FY2016–2018",
+      "locator": "Item 1; Item 7, Asia Pacific, Market Share Information; consolidated income and cash flow statements; segment note",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166519000003/cl-12312018x10k.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q1": {
+      "institution": "Colgate-Palmolive / SEC",
+      "title": "First Quarter 2018 Results, Exhibit 99",
+      "publication_date": "2018-04-27",
+      "period": "Q1 2018/17",
+      "locator": "Asia Pacific discussion; geographic sales and segment tables",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318000849/a51796325ex99.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q2": {
+      "institution": "Colgate-Palmolive / SEC",
+      "title": "Form 10-Q June 30 2018",
+      "publication_date": "2018-07-27",
+      "period": "Q2 2018/17",
+      "locator": "MD&A Asia Pacific and six-month segment table",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166518000015/cl-6302018x10q.htm",
+      "role": "primary",
+      "verification": "inspected",
+      "note": "Publication date here refers to earnings release date; exact filing date not checked."
+    },
+    "q2-release": {
+      "institution": "Colgate-Palmolive",
+      "title": "Second Quarter 2018 Results",
+      "publication_date": "2018-07-27",
+      "period": "Q2 2018",
+      "locator": "Headline net sales, earnings and toothpaste market share",
+      "url": "https://investor.colgatepalmolive.com/news-releases/news-release-details/colgate-announces-2nd-quarter-2018-results/",
+      "role": "primary",
+      "verification": "inspected",
+      "note": "Search extract inspected; direct page unavailable."
+    },
+    "q3": {
+      "institution": "Colgate-Palmolive / SEC",
+      "title": "Third Quarter 2018 Results, Exhibit 99",
+      "publication_date": "2018-10-26",
+      "period": "Q3 2018/17",
+      "locator": "Headline, outlook, Asia Pacific discussion and Tables 5–7",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318002167/a51889075ex99.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q4": {
+      "institution": "Colgate-Palmolive / SEC",
+      "title": "Fourth Quarter 2018 Results, Exhibit 99",
+      "publication_date": "2019-01-25",
+      "period": "Q4/FY2018",
+      "locator": "Headline, 2019 outlook, Asia Pacific, share methodology and segment tables",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752319000146/a51930395ex99.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q3-call": {
+      "institution": "Colgate-Palmolive management; transcript distributed by Motley Fool",
+      "title": "Q3 2018 earnings conference call",
+      "publication_date": "2018-10-26",
+      "period": "Q3 2018",
+      "locator": "China strategy: volume/value share, Darlie and Colgate repricing, online launches",
+      "url": "https://www.fool.com/earnings/call-transcripts/2018/10/26/colgate-palmolive-co-cl-q3-2018-earnings-conferenc.aspx",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Search extracts cross-checked against Stock Analysis; full transcript page could not be opened."
+    },
+    "q4-call": {
+      "institution": "Colgate-Palmolive management and participating analysts; AlphaStreet transcript via Motley Fool",
+      "title": "Q4 2018 earnings conference call",
+      "publication_date": "2019-01-25",
+      "period": "Q4 2018 and FY2019 outlook",
+      "locator": "Q&A with Robert Ottenstein and Andrea Teixeira, separate exchanges",
+      "url": "https://www.fool.com/earnings/call-transcripts/2019/01/25/colgate-palmolive-co-cl-q4-2018-earnings-conferenc.aspx",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Full relevant Q&A passages inspected; original call recording not recovered."
+    },
+    "nbd-group": {
+      "institution": "National Business Daily, citing Nielsen",
+      "title": "国产牙膏重夺口腔护理“失地” 民族品牌表现两极分化",
+      "publication_date": "2018-01-10",
+      "period": "2014–2016",
+      "locator": "Market share paragraph; hypermarket/supermarket context",
+      "url": "https://m.nbd.com.cn/articles/2018-01-10/1181683.html",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Search extract; original Nielsen dataset unavailable."
+    },
+    "nbd-brand": {
+      "institution": "National Business Daily, citing Nielsen and China Oral Care Industry Association",
+      "title": "国民牙膏跌下神坛：曾连续15年销量第一，如今连续亏损12年",
+      "publication_date": "2018-05-07",
+      "period": "2016",
+      "locator": "Top ten toothpaste brand share paragraph",
+      "url": "https://www.nbd.com.cn/articles/2018-05-07/1214883.html",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Search extract; original dataset unavailable."
+    },
+    "wuxi": {
+      "institution": "Wuxi Development and Reform Commission",
+      "title": "2018年10月份部分日用品超市价格",
+      "publication_date": "2018-10-12",
+      "period": "October 2018",
+      "locator": "Toothpaste SKU/pack size and store prices",
+      "url": "https://dpc.wuxi.gov.cn/doc/2018/10/12/2045528.shtml",
+      "role": "primary",
+      "verification": "inspected",
+      "note": "Some rows inspected via search extracts only; inherited Yunnan Baiyao and other rows not reverified and separately marked."
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "fb58c8da5d00bebccf9ebca1c63306ad8fa5428d",
+    "scope": "Initial historical public evidence archive; 2016–2018 comparison and information through 2019-01-31, separate FY2018 filing vintage 2019-02-21. No private internship records or personal data in public repository. No adopted pitch/model.",
+    "rules": {
+      "completeness": {
+        "status": "unverified",
+        "evidence": "Public financial and competitor evidence is partial; no proprietary research notes, China-only financials, archived consensus or original models recovered. Quarterly Asia Pacific sales/profit and group sales tie exactly to annual totals."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "SEC HTML inspected; selected transcript/price/industry extracts inspected; Nielsen originals and inherited price rows remain unverified. Publication vintages separated."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Self-contained data/units and formulas included; independent blind reviewer not run."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Compact arrays and source IDs; formal removal tests not run."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "Schema structure and source IDs checked; static/interactive exports not generated or tested."
+      }
+    },
+    "tolerances": "Exact USD million quarterly-to-annual and segment sums; company-reported rates rounded as published; no inferred precision."
+  }
+}
