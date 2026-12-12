@@ -1,0 +1,291 @@
+{
+  "schema_version": 2,
+  "ticker": "MNST",
+  "kind": "pitch",
+  "principal": null,
+  "sources": {
+    "fy17": {
+      "institution": "Monster Beverage / SEC",
+      "title": "2017 Form 10-K",
+      "publication_date": "2018-03-01",
+      "period": "2013–2017",
+      "locator": "Item 6 selected financial data; Item 7 case sales; consolidated cash flows",
+      "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918014057/a18-1123_110k.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q3": {
+      "institution": "Monster Beverage / SEC",
+      "title": "Q3 2018 Form 10-Q",
+      "publication_date": "2018-11-08",
+      "period": "Q3 and 9M 2018/2017",
+      "locator": "Cover; pp.3–6, MD&A, obligations table, ASC 606 and advance sales",
+      "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465918066941/a18-19036_110q.htm",
+      "role": "primary",
+      "verification": "inspected"
+    },
+    "q1call": {
+      "institution": "Monster Beverage management; Stock Analysis transcript",
+      "title": "Q1 2018 call",
+      "publication_date": "2018-05-08",
+      "period": "Q1 2018",
+      "locator": "China 3P execution Q&A",
+      "url": "https://stockanalysis.com/stocks/mnst/transcripts/815734-q1-2018/",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "q3call": {
+      "institution": "Monster Beverage management; Stock Analysis transcript",
+      "title": "Q3 2018 call",
+      "publication_date": "2018-11-07",
+      "period": "Q3 2018",
+      "locator": "China losses and top 40 cities; arbitration; tax",
+      "url": "https://stockanalysis.com/stocks/mnst/transcripts/815732-q3-2018/",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "db": {
+      "institution": "Deutsche Bank, Steve Powers et al.",
+      "title": "Family Feud Likely Overdone",
+      "publication_date": "2018-11-08",
+      "period": "Q3 2018; FY18–20 forecasts",
+      "locator": "pp.1–4, key changes, valuation and Fig.2",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP201811121242846060_1.pdf",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Text extraction checked; PDF screenshots failed; no full report reproduced."
+    },
+    "rating": {
+      "institution": "Fintel",
+      "title": "MNST historical analyst rating changes",
+      "publication_date": "2018-10-15",
+      "period": "2018-10-15",
+      "locator": "Evercore ISI downgrade row",
+      "url": "https://fintel.io/sfo/us/mnst",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Historical rating archive, not original Evercore report."
+    },
+    "price": {
+      "institution": "StatMuse",
+      "title": "MNST 2018 daily close",
+      "publication_date": "retrieved 2026-12-12",
+      "period": "2018-12-14",
+      "locator": "Adjusted close $13.17; approximate then-share price ×4 inferred from historical adjusted/unadjusted comparison",
+      "url": "https://www.statmuse.com/money/ask/mnst-stock-price-in-2018",
+      "role": "secondary",
+      "verification": "inspected",
+      "note": "Rounded adjusted quote; conversion factor corroborated by Digrin Nov 2018 $14.92 adjusted/$59.68 original; exact unadjusted daily close unverified."
+    },
+    "pricebasis": {
+      "institution": "Digrin",
+      "title": "MNST historical monthly price",
+      "publication_date": "retrieved 2026-12-12",
+      "period": "November 2018",
+      "locator": "Adjusted and original price pair $14.92/$59.68",
+      "url": "https://www.digrin.com/stocks/detail/MNST/price",
+      "role": "secondary",
+      "verification": "inspected"
+    },
+    "eastroc": {
+      "repo": "MrMittenCrab/investment-data",
+      "commit": "a8dfd39c99b03b8206fa019db4fd0ac1b0feb568",
+      "path": "pitch/605499.SS.json",
+      "locator": "period-market and retail-price-channel",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Prior historical public sector record; original data provenance retained therein."
+    }
+  },
+  "records": {
+    "historical-analyst-debate": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-12-14",
+      "title": "Contemporaneous Evercore and Deutsche Bank views",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "rating",
+        "db",
+        "q3",
+        "q3call"
+      ],
+      "payload": {
+        "evercore": {
+          "date": "2018-10-15",
+          "prior": "Outperform",
+          "new": "In-Line",
+          "target": null,
+          "author": null,
+          "rationale": null
+        },
+        "deutsche_bank": {
+          "publication": "2018-11-08",
+          "rating": "Buy",
+          "price_date": "2018-11-07",
+          "price": 55.91,
+          "target": 64,
+          "years": [
+            2018,
+            2019,
+            2020
+          ],
+          "revenue": [
+            3793.5,
+            4160,
+            4585
+          ],
+          "adjusted_eps": [
+            1.77,
+            1.99,
+            2.25
+          ],
+          "gaap_eps": [
+            1.73,
+            1.99,
+            2.25
+          ],
+          "adjusted_ebit": [
+            1305,
+            1456,
+            1608
+          ],
+          "wacc": 0.085,
+          "terminal_growth": 0.025,
+          "normalized_revenue_growth": 0.09,
+          "normalized_ebit_growth": 0.12,
+          "explicit_dcf_years": 10,
+          "forward_pe_13_24m": 29.4,
+          "note": "Third-party research, not consensus or Evercore. PDF extracted text inspected; screenshot failed; rounded table values."
+        },
+        "valuation_readthrough": "DB 2019 adjusted EPS $1.99 implies approximate 26.5x at reconstructed December price; DB 2020 $2.25 implies 23.4x; these are one firm's estimates, not consensus."
+      },
+      "text": "Evercore was neutral after its October downgrade; Deutsche Bank remained constructive after Q3 on pricing, growth and partner economics. Original Evercore report unavailable; no claim that China drove the downgrade.",
+      "limits": [
+        "Do not attribute original price target or individual rationale to Ottenstein. DB PDF images inaccessible; extracted figures are rounded."
+      ]
+    },
+    "china-investment-question": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-12-14",
+      "title": "China market-entry economics and analyst diligence",
+      "status": "historical",
+      "evidence_status": "partially_verified",
+      "sources": [
+        "q1call",
+        "q3call",
+        "q3",
+        "eastroc"
+      ],
+      "payload": {
+        "strategy": [
+          "Competitive price vs Red Bull",
+          "Point-of-sale execution",
+          "Shelf position and adjacency"
+        ],
+        "top_cities": 40,
+        "china_q3_operating_loss_usdm": 2.9,
+        "arbitration_date": "2018-10-31",
+        "q3_advance_sales_usdm": 16,
+        "q3_asc606_sales_reduction_usdm": 11.6,
+        "bull": [
+          "Coca-Cola distribution and premium brand can drive repeat purchases; scale absorbs selling costs",
+          "US pricing and volume growth can restore margin"
+        ],
+        "bear": [
+          "Eastroc affordability and Red Bull incumbency limit attainable premium distribution",
+          "Stocking without repeat purchases causes inventory and promotion drag",
+          "Aluminum/freight cost, price elasticity, US competitors and KO arbitration threaten group margins"
+        ],
+        "diligence": [
+          "Matched SKU pricing per 100ml; stockouts and availability; repeat orders and sell-through; channel inventory and incentives; manufacturer net realization and COGS",
+          "China contribution is incremental to consolidated base only when existing losses are not double counted; translate RMB at explicit FX and account for tax and selling investment."
+        ],
+        "peer_universe": [
+          [
+            "KO",
+            "partner, global valuation comp"
+          ],
+          [
+            "PEP",
+            "diversified beverages/food"
+          ],
+          [
+            "KDP",
+            "beverage comp; 2018 merger complicates comparability"
+          ],
+          [
+            "3799.HK",
+            "Dali, local competitor through Hi-Tiger"
+          ],
+          [
+            "Eastroc",
+            "private in 2018; later ticker used for linked sector record"
+          ],
+          [
+            "China Red Bull",
+            "private incumbent"
+          ]
+        ]
+      },
+      "text": "The key question is whether distribution creates profitable consumer demand. Group earnings still depend much more on core markets than on China alone.",
+      "limits": [
+        "No original internship data or causal proof of forecast revisions. No historical peer multiple/consensus data recovered; do not invent."
+      ]
+    },
+    "valuation-interpretation": {
+      "type": "review",
+      "rev": 1,
+      "as_of": "2018-12-14",
+      "title": "Historical valuation framing and unresolved inputs",
+      "status": "candidate",
+      "evidence_status": "partially_verified",
+      "text": "The valuation is a sensitivity exercise, not an adopted investment pitch. Compare to dated market quote and DB assumptions, then investigate core US volume and net pricing, gross-margin recovery and Coca-Cola risks; China optionality should be modeled incrementally rather than drive entire group growth. No current or historical trade recommendation adopted.",
+      "links": [
+        {
+          "kind": "model",
+          "ticker": "MNST",
+          "id": "december-dcf",
+          "rev": 1
+        }
+      ],
+      "sources": [
+        "db",
+        "q3",
+        "price"
+      ],
+      "limits": [
+        "Missing archived consensus, peer valuation snapshots, original Evercore report and China standalone revenues."
+      ]
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "a8dfd39c99b03b8206fa019db4fd0ac1b0feb568",
+    "scope": "Historical pitch evidence and hypothesis framework, not an adopted rating. Public data only.",
+    "rules": {
+      "completeness": {
+        "status": "unverified",
+        "evidence": "Five-year reported income/KPI series and 2015–17 cash flow, 9M18 comparative data, balance-sheet snapshot, illustrative DCF and one contemporaneous analyst benchmark retained. 2013–14 detailed cash flows, actual historical peer multiples and consensus unavailable."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "SEC original HTML inspected; third-party DB PDF text inspected but screenshots unavailable; December price approximate; assumption values expressly provisional."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Self-contained numeric arrays and equations; blind review not run."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Structured inputs and references; formal tests not run."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "16 arithmetic checks; reference IDs checked; full schema validation and independent export tests outstanding."
+      }
+    },
+    "tolerances": "1e-7 USD million for numerical checks; price approximate to several cents owing to rounded adjusted quote; no implied precision for forecast."
+  }
+}
