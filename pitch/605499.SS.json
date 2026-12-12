@@ -1,0 +1,529 @@
+{
+  "schema_version": 2,
+  "ticker": "605499.SS",
+  "kind": "pitch",
+  "principal": null,
+  "records": {
+    "period-market": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "China energy-drink sector: evidence available by January 2019",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "reconstruction",
+        "huaon",
+        "nielsen",
+        "nbd",
+        "caixin",
+        "dali",
+        "inspection",
+        "dispute",
+        "entrants"
+      ],
+      "text": "Domestic alternatives were expanding alongside incumbent resilience. The reported denominators are not mutually comparable.",
+      "payload": {
+        "metrics": [
+          [
+            "2017 broad functional beverage market",
+            41.52,
+            "RMB bn",
+            "huaon"
+          ],
+          [
+            "2017 broad category growth",
+            10.6,
+            "% YoY",
+            "huaon"
+          ],
+          [
+            "2016 Red Bull functional-drink share",
+            63,
+            "%",
+            "nielsen"
+          ],
+          [
+            "2017 Red Bull functional-drink share",
+            58,
+            "%",
+            "nielsen"
+          ],
+          [
+            "Eastroc investor-reported share, April 2018",
+            10.19,
+            "%",
+            "nbd"
+          ],
+          [
+            "2018 China Red Bull commercial sales",
+            20,
+            "RMB bn approximate",
+            "caixin"
+          ],
+          [
+            "2018 War Horse sales",
+            0.83,
+            "RMB bn",
+            "caixin"
+          ],
+          [
+            "H1 2017 Dali energy-drink revenue",
+            1.566,
+            "RMB bn",
+            "dali"
+          ],
+          [
+            "H1 2018 Dali energy-drink revenue",
+            1.899,
+            "RMB bn",
+            "dali"
+          ]
+        ],
+        "brand_map": [
+          [
+            "China Red Bull",
+            "Reignwood commercial operations; 250ml can documented; Thai T.C. trademark dispute unresolved at cutoff"
+          ],
+          [
+            "Eastroc",
+            "Shenzhen Eastroc Beverage; affordable PET and gold can"
+          ],
+          [
+            "Hi-Tiger",
+            "Dali Foods then HKEX 3799"
+          ],
+          [
+            "War Horse",
+            "Reignwood alternative"
+          ],
+          [
+            "Monster, 日加满, 启力, XS, 够燃, 焕醒源",
+            "Other alternatives; no unsupported prices/shares"
+          ]
+        ],
+        "category": "Packaged energy drinks for alertness/fatigue; broad functional beverages may include more."
+      },
+      "limits": [
+        "Original Nielsen and Huaon definitions not recovered; no narrow comparable 2018 category denominator. Do not divide manufacturer/commercial sales by broad retail market. No legal conclusion on trademark dispute."
+      ]
+    },
+    "retail-price-channel": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2018-08-28",
+      "title": "2018 retail price ladder and channel trading spreads",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "reconstruction",
+        "nbd",
+        "price-war",
+        "inspection"
+      ],
+      "text": "Local and online price quotes are not nationally weighted retail prices. Channel economics motivate the model, not calibrate its assumptions.",
+      "payload": {
+        "price_columns": [
+          "brand_sku",
+          "date_channel",
+          "pack_ml",
+          "rmb_min",
+          "rmb_max",
+          "basis"
+        ],
+        "price_rows": [
+          [
+            "Red Bull",
+            "April Shanghai",
+            250,
+            6,
+            8,
+            "250ml assumed from separate inspection"
+          ],
+          [
+            "Eastroc",
+            "April Shanghai",
+            null,
+            4,
+            5,
+            "pack unknown"
+          ],
+          [
+            "Hi-Tiger",
+            "April Shanghai",
+            null,
+            5,
+            6,
+            "pack unknown"
+          ],
+          [
+            "Eastroc gold can",
+            "August JD 24-pack",
+            250,
+            3.5,
+            3.5,
+            "per can"
+          ],
+          [
+            "Eastroc gold can",
+            "August Tmall 24-pack",
+            250,
+            3.58,
+            3.58,
+            "per can"
+          ],
+          [
+            "Eastroc gold can",
+            "prior JD flash sale reported August",
+            250,
+            2.99,
+            2.99,
+            "promotion"
+          ]
+        ],
+        "normalized_price_formula": "price RMB * 100 / pack ml; do not normalize unknown size",
+        "price_cut": {
+          "old_rmb": 6,
+          "new_rmb": 3.5,
+          "decline_pct": 41.7,
+          "retail_revenue_neutral_unit_growth_pct": 71.4
+        },
+        "channel_quotes": {
+          "case_units": 24,
+          "distributor_buy": 68,
+          "distributor_sell": 72,
+          "conditional_rebate": 2,
+          "retail_unit_price": 3.5,
+          "retail_case_revenue": 84,
+          "distributor_spread_pct_before_rebate": 5.6,
+          "with_rebate": 8.3,
+          "retailer_spread_pct": 14.3,
+          "company_quoted_distributor_margin_pct": 11,
+          "company_quoted_retail_margin_pct": 20
+        },
+        "channel_formula": "(sale minus purchase plus conditional rebate if earned)/sale; illustrative gross trading spread before costs, not manufacturer margin",
+        "chart": {
+          "x": "SKU/channel",
+          "y": "retail RMB/pack or per100ml when size known"
+        }
+      },
+      "limits": [
+        "Quotes are individual accounts, not a reconciled invoice chain. VAT, freight, returns, overhead, rebate terms and promotion status incomplete. Different dates/channels not matched."
+      ]
+    },
+    "later-market-verification": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2020-04-27",
+      "title": "Post-cutoff energy-drink historical corroboration",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "reconstruction",
+        "ipo",
+        "mintel"
+      ],
+      "text": "Later evidence is separated from the January 2019 information set. No use as model calibration.",
+      "payload": {
+        "eastroc_energy_drink_revenue": {
+          "columns": [
+            "year",
+            "RMB bn"
+          ],
+          "data": [
+            [
+              2017,
+              2.735
+            ],
+            [
+              2018,
+              2.885
+            ],
+            [
+              2019,
+              4.003
+            ]
+          ],
+          "growth_pct": [
+            5.5,
+            38.7
+          ]
+        },
+        "guide_prices": {
+          "columns": [
+            "sku",
+            "pack_ml",
+            "RMB",
+            "RMB/100ml",
+            "caveat"
+          ],
+          "data": [
+            [
+              "gold carton",
+              250,
+              2,
+              0.8,
+              "reconstructed later stable-price description"
+            ],
+            [
+              "gold bottle",
+              250,
+              3.5,
+              1.4,
+              "before end-2019 reduction"
+            ],
+            [
+              "gold can",
+              250,
+              4,
+              1.6,
+              "August guide 5 to 4; delivered case 86 to 56"
+            ],
+            [
+              "gold bottle",
+              500,
+              5,
+              1,
+              "indicative later description"
+            ]
+          ]
+        },
+        "mintel_retail_value_shares": {
+          "columns": [
+            "brand",
+            "2016 pct",
+            "2018 pct"
+          ],
+          "data": [
+            [
+              "Red Bull",
+              72.5,
+              63.6
+            ],
+            [
+              "Eastroc",
+              9.5,
+              15.1
+            ]
+          ]
+        },
+        "euromonitor_2019_off_trade": {
+          "market_rmb_bn": 42.775,
+          "shares_pct": {
+            "Red Bull": 57,
+            "Eastroc": 15,
+            "Hi-Tiger": 10
+          },
+          "basis": "December 2019 report cited in April 2020 prospectus"
+        },
+        "chart": {
+          "x": "year",
+          "y": "Eastroc energy-drink manufacturer revenue RMB bn"
+        }
+      },
+      "limits": [
+        "Separate Nielsen, Mintel and Euromonitor series; no splicing. Later disclosures cannot validate private fieldwork or imply original forecast."
+      ]
+    },
+    "evidence-to-financials": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-12-04",
+      "title": "Competing explanations and research design",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "reconstruction"
+      ],
+      "text": "Retrospective research framework. Distinguish allocation from consumption, shipments from sell-through, and category growth from share capture.",
+      "payload": {
+        "hypotheses": [
+          [
+            "Value-led consumer pull",
+            "Higher sales per available outlet-week and repeat orders at sustainable prices",
+            "Weak replenishment after promotion"
+          ],
+          [
+            "Channel push",
+            "Displays/shipments rise faster than consumption; rebates and inventory build",
+            "Repeated sales without incentives"
+          ],
+          [
+            "Incumbent disruption",
+            "Stockout-linked substitution",
+            "Sustained gains with stable Red Bull availability"
+          ],
+          [
+            "Store mix",
+            "Regional, format or shopper differences",
+            "Matched outlet comparisons"
+          ]
+        ],
+        "required_fields": [
+          "outlet and SKU/date",
+          "availability and stockouts",
+          "pack size and regular/promotional price",
+          "opening units, deliveries, closing units, non-sales removals",
+          "retailer terms and rebates",
+          "actual net realization and COGS"
+        ],
+        "formulas": {
+          "stocking_coverage": "distinct eligible outlets carrying brand / eligible observed outlets",
+          "matched_price_per_100ml": "100*pack price/(pack count*unit ml)",
+          "sales_velocity": "(opening units+deliveries-closing units-net non-sales removals)/elapsed days; adjust stockout time for available-day rate",
+          "segment_purchase_share": "brand purchases in defined segment / comparable category purchases in segment"
+        },
+        "model_ref": "model/605499.SS.json#china-channel-economics-2026"
+      },
+      "limits": [
+        "No raw observations or personal records included; no original forecast or client research usage established."
+      ]
+    }
+  },
+  "sources": {
+    "reconstruction": {
+      "title": "Historical China FMCG analytical reconstruction, 4 December 2026",
+      "publication_date": "2026-12-04",
+      "period": "Historical information cutoff 2019-01-31",
+      "locator": "Buckets 2, 4, 7; period and post-cutoff source registers",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Consolidated master HTML inspected directly; blob e6a690eb03489fe87ffaaa35a7adc8e42fdc6c1d. Original separate reports not available in this run. Retrospective analysis, not an original analyst forecast."
+    },
+    "huaon": {
+      "title": "Huaon China functional beverage market estimate, reported 2018",
+      "period": "2017",
+      "locator": "B2 P1; market estimate and growth",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Original methodology not recovered."
+    },
+    "nielsen": {
+      "title": "China Business Daily, Nielsen functional beverage share report",
+      "publication_date": "2018-09-11",
+      "period": "2016–17",
+      "locator": "Reported share series",
+      "url": "https://food.china.com.cn/2018-09/11/content_63374933.htm",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "nbd": {
+      "title": "National Business Daily — Eastroc and competitive dynamics",
+      "publication_date": "2018-04-17",
+      "period": "April 2018",
+      "locator": "Shanghai retail prices; investor estimate",
+      "url": "https://www.nbd.com.cn/articles/2018-04-17/1208824.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "caixin": {
+      "title": "Caixin — China Red Bull and War Horse year-end sales",
+      "publication_date": "2018-12-29",
+      "period": "FY2018",
+      "locator": "Reignwood announcement",
+      "url": "https://companies.caixin.com/2018-12-29/101365061.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "dali": {
+      "title": "Dali Foods interim results",
+      "publication_date": "2018-08-27",
+      "period": "H1 2017–18",
+      "locator": "pp.20–21, energy-drink revenue",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0827/ltn20180827008_c.pdf#page=20",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "inspection": {
+      "title": "Shanghai Q2 2017 health-food packaging inspection results",
+      "publication_date": "2017",
+      "period": "2017",
+      "locator": "rows 45–50",
+      "url": "https://baojian.foodmate.net/news/show.php?itemid=434929",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "price-war": {
+      "title": "Beijing Business Daily — Eastroc distributors under price-war pressure",
+      "publication_date": "2018-08-28",
+      "period": "August 2018",
+      "locator": "24-can price quotes and channel interviews",
+      "url": "https://finance.sina.com.cn/chanjing/gsnews/2018-08-28/doc-ihifuvph9836727.shtml",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "dispute": {
+      "title": "Beijing News — China Red Bull liquidation dispute",
+      "publication_date": "2018-10-25",
+      "period": "October 2018",
+      "locator": "Contemporaneous dispute reporting",
+      "url": "https://www.bjnews.com.cn/food/2018/10/25/514084.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "entrants": {
+      "title": "China.com.cn — functional beverage competitors",
+      "publication_date": "2018-04-25",
+      "period": "April 2018",
+      "locator": "Market entrants",
+      "url": "https://food.china.com.cn/2018-04/25/content_50961111.htm",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "ipo": {
+      "title": "Eastroc draft IPO prospectus publicly disclosed by CSRC",
+      "publication_date": "2020-04-24",
+      "period": "2017–19",
+      "locator": "pp.145–146; pricing/revenue; industry section",
+      "url": "https://www.csrc.gov.cn/csrc/c101803/c1005063/content.shtml",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    },
+    "mintel": {
+      "title": "Foodinc citing Mintel July 2019 China energy-drink report",
+      "publication_date": "2020-04-27",
+      "period": "2016–18",
+      "locator": "Retail-value shares",
+      "url": "https://www.foodinc.com.cn/2020/04/27/20200427001/",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from inspected consolidated 2026 reconstruction; originating document not independently reopened in this migration."
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "5acd238d1afd4bef7e173cf27dd554b5a5d0919c",
+    "scope": "Historical energy-drink public evidence, with post-cutoff data and analytical framework separated.",
+    "rules": {
+      "completeness": {
+        "status": "unverified",
+        "evidence": "All numerical scenarios and sensitivity tables in the recoverable relevant master sections migrated; standalone originals not accessible."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "Master directly inspected for lineage. All model inputs explicitly hypothetical. External factual source extraction inherited and not independently reverified this run."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Self-contained equations, inputs, benchmarks, chart axes and caveats retained; independent blind review not run."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Scenario input arrays and equations retained once, with explicit expected outputs; formal removal tests not run."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "0 numerical checks run in JS; structure and references inspected, full independent JSON Schema validation and static/interactive export tests not run."
+      }
+    },
+    "tolerances": "Exact for unrounded inputs and RMB results (absolute tolerance 1e-8); displayed percentages ±0.051 percentage points, displayed velocities ±0.0051 units; do not infer extra precision."
+  }
+}
