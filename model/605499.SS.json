@@ -1,0 +1,348 @@
+{
+  "schema_version": 2,
+  "ticker": "605499.SS",
+  "kind": "model",
+  "principal": null,
+  "records": {
+    "china-channel-economics-2026": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-04",
+      "title": "Distribution, sales velocity, realization and gross-profit sensitivity",
+      "status": "historical",
+      "evidence_status": "not_applicable",
+      "sources": [
+        "reconstruction"
+      ],
+      "method": [
+        "Single comparable 250ml SKU, one week. Q = N*D*A*V; if outlets differ, sum compatible outlet-level availability × conditional velocity.",
+        "Net shipments S = Q + change in downstream inventory + net non-sales removals; assume steady state S=Q for scenario table and recognition upon control transfer; net returns consistently.",
+        "Revenue=S*P; gross profit=S*(P-C); gross margin=GP/revenue. For multiple SKUs sum SKU-level amounts, never unweighted ASP.",
+        "Gross-profit-neutral volume ratio=(P0-C0)/(P1-C1) when new unit GP positive; revenue-neutral ratio=P0/P1; contribution-neutral volume=(GP0+E)/(P1-C1) for incremental selling expense E.",
+        "Volume share=brand units/(brand units+rival units); do not multiply share into distribution model again."
+      ],
+      "inputs": {
+        "eligible-outlets": {
+          "value": 200,
+          "unit": "outlets",
+          "basis": "hypothetical eligible market",
+          "class": "assumption"
+        },
+        "availability": {
+          "value": 1,
+          "unit": "fraction",
+          "basis": "fully in stock",
+          "class": "assumption"
+        },
+        "unit-cogs": {
+          "value": 1.5,
+          "unit": "RMB/250ml unit",
+          "basis": "fixed hypothetical cost",
+          "class": "assumption"
+        },
+        "scenario-inputs": {
+          "value": [
+            [
+              "neutral-reference",
+              0.5,
+              20,
+              2.5
+            ],
+            [
+              "consumer-pull",
+              0.65,
+              22,
+              2.5
+            ],
+            [
+              "channel-push",
+              0.75,
+              12,
+              2.3
+            ],
+            [
+              "price-pressure",
+              0.65,
+              20,
+              2.2
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "columns: scenario, penetration fraction, units/available outlet/week, manufacturer net RMB/unit",
+          "class": "assumption"
+        },
+        "sensitivity-outlets": {
+          "value": 130,
+          "unit": "outlets",
+          "basis": "stocked outlets",
+          "class": "assumption"
+        },
+        "price-grid": {
+          "value": [
+            2,
+            2.2,
+            2.3,
+            2.5
+          ],
+          "unit": "RMB/unit",
+          "basis": "net manufacturer price",
+          "class": "assumption"
+        },
+        "velocity-grid": {
+          "value": [
+            12,
+            16,
+            20,
+            22,
+            25,
+            30
+          ],
+          "unit": "units/outlet/week",
+          "basis": "fully available outlet",
+          "class": "assumption"
+        }
+      },
+      "outputs": {
+        "scenario-benchmarks": {
+          "value": [
+            [
+              "neutral-reference",
+              100,
+              2000,
+              5000,
+              2000,
+              40
+            ],
+            [
+              "consumer-pull",
+              130,
+              2860,
+              7150,
+              2860,
+              40
+            ],
+            [
+              "channel-push",
+              150,
+              1800,
+              4140,
+              1440,
+              34.8
+            ],
+            [
+              "price-pressure",
+              130,
+              2600,
+              5720,
+              1820,
+              31.8
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "columns: scenario, stocked outlets, units/week, revenue RMB/week, gross profit RMB/week, gross margin %",
+          "class": "derived"
+        },
+        "threshold-benchmarks": {
+          "value": [
+            [
+              2.5,
+              0,
+              0,
+              15.38
+            ],
+            [
+              2.4,
+              4.2,
+              11.1,
+              17.09
+            ],
+            [
+              2.3,
+              8.7,
+              25,
+              19.23
+            ],
+            [
+              2.2,
+              13.6,
+              42.9,
+              21.98
+            ],
+            [
+              2,
+              25,
+              100,
+              30.77
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "columns: price RMB/unit, revenue-neutral volume growth %, GP-neutral volume growth %, velocity at 130 outlets",
+          "class": "derived"
+        },
+        "gp-sensitivity": {
+          "value": [
+            [
+              -61,
+              -45.4,
+              -37.6,
+              -22
+            ],
+            [
+              -48,
+              -27.2,
+              -16.8,
+              4
+            ],
+            [
+              -35,
+              -9,
+              4,
+              30
+            ],
+            [
+              -28.5,
+              0.1,
+              14.4,
+              43
+            ],
+            [
+              -18.8,
+              13.8,
+              30,
+              62.5
+            ],
+            [
+              -2.5,
+              36.5,
+              56,
+              95
+            ]
+          ],
+          "unit": "percent",
+          "basis": "rows velocity grid; columns price grid; GP change vs neutral reference",
+          "class": "derived"
+        }
+      },
+      "payload": {
+        "classification": "2026 illustrative model, not Eastroc actuals or a historic issuer forecast",
+        "scope": "Single SKU; steady-state scenarios; no probabilities. Eastroc ticker is a later-listed indexing anchor only.",
+        "scenario_revenue_change_pct": [
+          0,
+          43,
+          -17.2,
+          14.4
+        ],
+        "scenario_gp_change_pct": [
+          0,
+          43,
+          -28,
+          -9
+        ],
+        "inventory_example": {
+          "sell_through": 1800,
+          "inventory_increase": 600,
+          "non_sales_removals": 0,
+          "shipments": 2400,
+          "net_price": 2.3,
+          "recognized_revenue": 5520,
+          "steady_state_revenue": 4140,
+          "excess_revenue": 1380
+        },
+        "share_examples": {
+          "base_brand": 2000,
+          "base_rivals": 8000,
+          "base_pct": 20,
+          "pull_brand": 2860,
+          "constant_rivals_pct": 26.3,
+          "fixed_category_pct": 28.6
+        },
+        "cost_hurdle": {
+          "units": 2600,
+          "price": 2.2,
+          "target_gp": 2000,
+          "max_cost_per_unit": 1.431,
+          "required_cost_reduction": 0.069,
+          "reduction_pct": 4.6
+        },
+        "chart_specs": [
+          {
+            "kind": "scenario comparison",
+            "x": "scenario",
+            "series": [
+              "revenue change %",
+              "gross profit change %"
+            ]
+          },
+          {
+            "kind": "sensitivity matrix",
+            "x": "net price RMB/unit",
+            "y": "velocity units/outlet/week",
+            "z": "gross profit change % vs base"
+          },
+          {
+            "kind": "threshold table",
+            "x": "net price",
+            "series": [
+              "revenue neutral volume growth %",
+              "GP neutral volume growth %",
+              "required velocity"
+            ]
+          }
+        ],
+        "falsification": [
+          "Consumer pull: repeated sales/orders persist at sustainable net price after promotion.",
+          "Channel push: initial shipments exceed sell-through, inventory rises or rebates dominate.",
+          "Incumbent disruption: match Red Bull availability before/after stockout.",
+          "Store mix: match outlet formats, regions and shoppers."
+        ]
+      },
+      "limits": [
+        "No actual issuer sales velocity, stocking penetration, inventory, manufacturer price or cost recovered. Shelf allocation is not sales share.",
+        "Trade deductions already in net price must not be deducted again; separately purchased services and selling expense may affect EBIT.",
+        "No national revenue, EPS, valuation or actual historical forecast implied."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "66 arithmetic checks against source tables; displayed percentages/velocity rounded as in source."
+      }
+    }
+  },
+  "sources": {
+    "reconstruction": {
+      "title": "Historical China FMCG analytical reconstruction, 4 December 2026",
+      "publication_date": "2026-12-04",
+      "period": "Historical information cutoff 2019-01-31",
+      "locator": "Bucket 4; Bucket 7, comparable scenario implications",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Consolidated master HTML inspected directly; blob e6a690eb03489fe87ffaaa35a7adc8e42fdc6c1d. Original separate reports not available in this run. Retrospective analysis, not an original analyst forecast."
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "5acd238d1afd4bef7e173cf27dd554b5a5d0919c",
+    "scope": "Eastroc-indexed China energy-drink economics; retrospective illustration, not a stock forecast.",
+    "rules": {
+      "completeness": {
+        "status": "unverified",
+        "evidence": "All numerical scenarios and sensitivity tables in the recoverable relevant master sections migrated; standalone originals not accessible."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "Master directly inspected for lineage. All model inputs explicitly hypothetical. External factual source extraction inherited and not independently reverified this run."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Self-contained equations, inputs, benchmarks, chart axes and caveats retained; independent blind review not run."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Scenario input arrays and equations retained once, with explicit expected outputs; formal removal tests not run."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "66 numerical checks run in JS; structure and references inspected, full independent JSON Schema validation and static/interactive export tests not run."
+      }
+    },
+    "tolerances": "Exact for unrounded inputs and RMB results (absolute tolerance 1e-8); displayed percentages ±0.051 percentage points, displayed velocities ±0.0051 units; do not infer extra precision."
+  }
+}
