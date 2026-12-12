@@ -623,6 +623,244 @@
       "limits": [
         "No point-in-time consensus, original analyst models, specific China sales or proprietary data recovered; no target or rating adopted."
       ]
+    },
+    "china-category-size-functional-tiers": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2019-01-31",
+      "title": "Pre-cutoff China toothpaste market scope, functional segmentation and company estimates",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "fmcg-reconstruction",
+        "yb-interim",
+        "everbright-yb",
+        "qianzhan",
+        "guanyan",
+        "reference-premium",
+        "yicai-ingredient",
+        "cnpharm"
+      ],
+      "text": "Retain distinct reported market estimates and differing bases. Functional differentiation and local price dispersion support a testable premium-mix hypothesis but do not establish actual manufacturer net prices or margin.",
+      "payload": {
+        "market_estimates": [
+          [
+            "2016 toothpaste",
+            24.3,
+            "RMB bn",
+            "qianzhan"
+          ],
+          [
+            "2017 toothpaste",
+            25.8,
+            "RMB bn",
+            "everbright-yb"
+          ],
+          [
+            "recent annual growth",
+            7,
+            "% approximate",
+            "everbright-yb"
+          ],
+          [
+            "2017 broader oral care",
+            35.2,
+            "RMB bn",
+            "everbright-yb"
+          ],
+          [
+            "2017 alternative toothpaste estimate",
+            19.479,
+            "RMB bn",
+            "guanyan"
+          ],
+          [
+            "2018 alternative toothpaste forecast",
+            20.843,
+            "RMB bn",
+            "guanyan"
+          ]
+        ],
+        "functional_breakdown_2017_pct": {
+          "whitening": 28.2,
+          "herbal": 20.6
+        },
+        "yunnan_baiyao": {
+          "share_may2018_pct": 18.1,
+          "rank": 2,
+          "estimated_2017_toothpaste_sales_rmb_bn": 4,
+          "estimated_net_margin_pct": 38,
+          "childrens_probiotic_launch": {
+            "pack_g": 60,
+            "price_rmb": 42,
+            "price_per100g_rmb": 70,
+            "classification": "reported launch/list price; not actual sales price"
+          }
+        },
+        "saky": "2015 descriptive premium positioning; comparable pre-cutoff SKU weight/price not recovered",
+        "ingredient_risk": "October 2018 tranexamic acid controversy; association stated ingredient not prohibited/restricted under cited standard. Actual repeat purchase, safety, efficacy and sales effects not established."
+      },
+      "limits": [
+        "Market estimates not reconciled; cannot multiply them by brand shares to estimate manufacturer revenue. Functional share basis/coverage uncertain. Brokerage net-margin estimate is not audited toothpaste segment margin and is not gross margin."
+      ]
+    },
+    "china-later-oral-care-verification": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2022-03-07",
+      "title": "Post-cutoff oral-care market corroboration",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "fmcg-reconstruction",
+        "yb-fy18",
+        "consumer-daily",
+        "jiangyin",
+        "jinsanjiang",
+        "yb-may19",
+        "cbndata",
+        "jinsanjiang-second",
+        "pacific-weimeizi"
+      ],
+      "text": "Later evidence only; publication after January 2019 cutoff is not period-available information. This series does not establish a unit mix trend or an original forecast.",
+      "payload": {
+        "yb_share": {
+          "fy2018_disclosure_pct": 18.1,
+          "rank": 2,
+          "may2019_pct": 20.1,
+          "may2019_rank": 1
+        },
+        "industry_2018": {
+          "top_ten_share_pct": ">80",
+          "darlie_plus_yb_share_pct": 39.2,
+          "large_producer_count": 52,
+          "producer_revenue_rmb_bn": 22.21
+        },
+        "saky_september2019_prices": {
+          "columns": [
+            "sku",
+            "pack_g",
+            "min_rmb",
+            "max_rmb",
+            "min_rmb_per100g",
+            "max_rmb_per100g"
+          ],
+          "data": [
+            [
+              "cavity protection",
+              140,
+              9.9,
+              10.8,
+              7.07,
+              7.71
+            ],
+            [
+              "mint",
+              120,
+              15.5,
+              17.5,
+              12.92,
+              14.58
+            ]
+          ]
+        },
+        "association_price_tier_value_share": {
+          "threshold": "above RMB9 per 100g",
+          "columns": [
+            "year",
+            "sales-value share pct"
+          ],
+          "data": [
+            [
+              2017,
+              46
+            ],
+            [
+              2018,
+              52
+            ],
+            [
+              2019,
+              55
+            ]
+          ],
+          "low_tier_2018": {
+            "threshold": "below RMB7/100g",
+            "value_share_pct": 19
+          },
+          "low_mid_boundary_change": "RMB5 to RMB7 in 2018; do not splice inconsistent low/mid bands",
+          "chart": {
+            "x": "year",
+            "y": "sales-value share %",
+            "threshold": "above RMB9/100g"
+          }
+        },
+        "saky_launch": "2022 report attributes enzyme-whitening launch to 2018; no contemporary listing or price recovered",
+        "brand_linkage": "2020 response corroborates Colgate-linked Darlie; exact ownership percentage not established in this source",
+        "broader_oral_care": "Pacific Securities 2022 report broader oral-care series not comparable to toothpaste."
+      },
+      "limits": [
+        "No backdating. Value share is not quantity mix; producer revenue is not retail sales; later local prices cannot be substituted for 2018 prices; no independent validation of private consumer surveys."
+      ]
+    },
+    "china-oral-care-validation-design": {
+      "type": "evidence",
+      "rev": 1,
+      "as_of": "2026-12-04",
+      "title": "Research design and financial linkage for premiumization",
+      "status": "historical",
+      "evidence_status": "unverified",
+      "sources": [
+        "fmcg-reconstruction"
+      ],
+      "text": "Analytical research framework, separate from original company evidence and unpublished survey data. Distinguish premium category growth from issuer share capture, actual purchase from stated preference, and price effects from quantity mix.",
+      "payload": {
+        "tests": [
+          [
+            "Functional demand",
+            "Price-normalized purchases and repeat purchases cross-tabulated by attribute; fixed-tier SKU quantity mix",
+            "Stated preference without purchases or a premium that disappears after promotional controls"
+          ],
+          [
+            "Demographics",
+            "Compare purchaser cohorts, recruitment frame, household purchase responsibility and income",
+            "Selection bias remains unresolved"
+          ],
+          [
+            "Channel/promotions",
+            "Matched regular/promotional SKU prices, channel weights, realized net prices",
+            "Retail price alone does not establish manufacturer realization"
+          ],
+          [
+            "Pack size",
+            "RMB/100g and like-for-like SKU changes",
+            "Without weights spending cannot be translated to standardized unit prices"
+          ],
+          [
+            "Marketing/distribution",
+            "Scanner panels, repeat purchase, sales velocity, acquisition costs",
+            "Alternative channel push remains viable"
+          ],
+          [
+            "Within-tier price",
+            "Fixed-tier unit weights and realized prices over time",
+            "No historical fixed-tier unit mix recovered"
+          ]
+        ],
+        "measurement": "Price per 100g=pack price*100/pack grams; compute cohort shares using explicitly eligible valid denominators, distinguish multi-select responses from exclusive choices. Retail sales value is not manufacturer revenue. A cross-section cannot identify a time trend or price elasticity.",
+        "model": "See canonical oral-care mix model; not an issuer forecast."
+      },
+      "limits": [
+        "Original respondent-level data, survey wording, and actual manufacturer economics unavailable. No original forecast revisions, trade recommendation or group EPS impact established."
+      ],
+      "links": [
+        {
+          "kind": "model",
+          "ticker": "CL",
+          "id": "china-oral-care-mix-2026",
+          "rev": 1
+        }
+      ]
     }
   },
   "sources": {
@@ -742,19 +980,178 @@
       "role": "primary",
       "verification": "inspected",
       "note": "Some rows inspected via search extracts only; inherited Yunnan Baiyao and other rows not reverified and separately marked."
+    },
+    "fmcg-reconstruction": {
+      "title": "Historical China FMCG analytical reconstruction, 4 December 2026",
+      "publication_date": "2026-12-04",
+      "period": "Information cutoff 2019-01-31; later corroboration separated",
+      "locator": "Bucket 6 period and later evidence; Bucket 7 synthesis",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Directly inspected master HTML, blob e6a690eb03489fe87ffaaa35a7adc8e42fdc6c1d. Standalone originals unavailable. No private survey or employment data migrated."
+    },
+    "yb-interim": {
+      "title": "Yunnan Baiyao H1 2018 report",
+      "publication_date": "2018-08-18",
+      "period": "H1 2018",
+      "locator": "Management discussion and share",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=4657058&stockid=000538",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "everbright-yb": {
+      "title": "Everbright Securities — Yunnan Baiyao research",
+      "publication_date": "2018-09-04",
+      "period": "2017–2018",
+      "locator": "pp.28–30, figs.37–45; extracted text",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP201809041187755795_1.pdf#page=29",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "qianzhan": {
+      "title": "Qianzhan toothpaste industry market outlook",
+      "publication_date": "2018-11-27",
+      "period": "2016",
+      "locator": "Market estimate",
+      "url": "https://bg.qianzhan.com/report/detail/459/181127-bd53735a.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "guanyan": {
+      "title": "Guanyan global toothpaste market estimate",
+      "publication_date": "2018 (exact date unresolved)",
+      "period": "2017–2018",
+      "locator": "Alternative China estimate and forecast",
+      "url": "https://www.chinabaogao.com/detail/379378.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "reference-premium": {
+      "title": "Reference.cn premium toothpaste retail visits",
+      "publication_date": "2015-06-01",
+      "period": "2015",
+      "locator": "SAKY described among premium brands",
+      "url": "https://www.fx361.com/page/2015/0601/16185508.shtml",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "yicai-ingredient": {
+      "title": "Yicai — industry association response on tranexamic acid",
+      "publication_date": "2018-10-24",
+      "period": "October 2018",
+      "locator": "Association response",
+      "url": "https://www.yicai.com/news/100045652.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "cnpharm": {
+      "title": "China Food and Drug Network — Yunnan Baiyao controversy",
+      "publication_date": "2019-01-10",
+      "period": "October 2018–January 2019",
+      "locator": "Dispute and company response",
+      "url": "https://m.cnpharm.com/c/2019-01-10/524507.shtml",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "yb-fy18": {
+      "title": "Yunnan Baiyao FY2018 report",
+      "publication_date": "2019-03-22",
+      "period": "FY2018",
+      "locator": "Share and rank",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=5103562&stockid=000538",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "consumer-daily": {
+      "title": "Consumer Daily — industry association 2018 data",
+      "publication_date": "2019-09-17",
+      "period": "2018",
+      "locator": "Top ten brands, combined leaders and producer sales",
+      "url": "https://dzb.xfrb.com.cn/Html/2019-09-17/9142.html",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "jiangyin": {
+      "title": "Jiangyin municipal government toothpaste price monitoring",
+      "publication_date": "2019-09-18",
+      "period": "September 2019",
+      "locator": "SAKY pack prices",
+      "url": "https://www.jiangyin.gov.cn/doc/2019/09/18/797242.shtml",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "jinsanjiang": {
+      "title": "Jinsanjiang IPO inquiry reply",
+      "publication_date": "2020 (reply to 2020-08-01 inquiry)",
+      "period": "2017–19",
+      "locator": "pp.2–3, association tier sales-value shares and threshold definitions",
+      "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc/RAS_000174A98AC1383FDDADE758FBB0623F.pdf#page=3",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "yb-may19": {
+      "title": "Yunnan Baiyao website — May 2019 share",
+      "publication_date": "2019 (post-cutoff)",
+      "period": "May 2019",
+      "locator": "Share and rank",
+      "url": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/17/view/4425.html",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "cbndata": {
+      "title": "CBNData — Weimeizi historical product launch",
+      "publication_date": "2022",
+      "period": "2018",
+      "locator": "Retrospective SAKY enzyme-whitening launch",
+      "url": "https://www.cbndata.com/information/236487",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "jinsanjiang-second": {
+      "title": "Jinsanjiang second-round IPO inquiry response",
+      "publication_date": "2020",
+      "period": "Historical brand association",
+      "locator": "Darlie linkage, filing mirror",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=6669713&stockid=301059",
+      "role": "primary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
+    },
+    "pacific-weimeizi": {
+      "title": "Pacific Securities — Weimeizi IPO analysis",
+      "publication_date": "2022-03-07",
+      "period": "Historical oral care",
+      "locator": "p.10; broader oral-care series",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202203081551317639_1.pdf#page=10",
+      "role": "secondary",
+      "verification": "unverified",
+      "note": "Inherited from the inspected 2026 master; originating evidence not independently reopened in this migration."
     }
   },
   "assessment": {
-    "tested_base_commit": "fb58c8da5d00bebccf9ebca1c63306ad8fa5428d",
-    "scope": "Initial historical public evidence archive; 2016–2018 comparison and information through 2019-01-31, separate FY2018 filing vintage 2019-02-21. No private internship records or personal data in public repository. No adopted pitch/model.",
+    "tested_base_commit": "f03977e62e603d5b5318d8005c39e13b9bb3eb4b",
+    "scope": "Initial historical public evidence archive; 2016–2018 comparison and information through 2019-01-31, separate FY2018 filing vintage 2019-02-21. No private internship records or personal data in public repository. No adopted pitch/model. Added inherited public market size, functional segmentation, post-cutoff data and validation design from inspected master HTML; linked canonical mix model. Private employment and survey recollections omitted.",
     "rules": {
       "completeness": {
         "status": "unverified",
-        "evidence": "Public financial and competitor evidence is partial; no proprietary research notes, China-only financials, archived consensus or original models recovered. Quarterly Asia Pacific sales/profit and group sales tie exactly to annual totals."
+        "evidence": "Prior financial reconciliation retained; additional public sector data migrated from master. Standalone original HTMLs, original survey and primary market panels remain unavailable."
       },
       "groundedness": {
         "status": "unverified",
-        "evidence": "SEC HTML inspected; selected transcript/price/industry extracts inspected; Nielsen originals and inherited price rows remain unverified. Publication vintages separated."
+        "evidence": "Existing verified source observations preserved. Newly migrated historical data labeled inherited/unverified, with bibliographic locators and period vs later-vintage separation."
       },
       "separation": {
         "status": "unverified",
@@ -766,7 +1163,7 @@
       },
       "accessibility": {
         "status": "unverified",
-        "evidence": "Schema structure and source IDs checked; static/interactive exports not generated or tested."
+        "evidence": "Source IDs and model link resolved; committed JSON retrieval planned; full independent schema/export tests not completed."
       }
     },
     "tolerances": "Exact USD million quarterly-to-annual and segment sums; company-reported rates rounded as published; no inferred precision."
