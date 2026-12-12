@@ -1,0 +1,325 @@
+{
+  "schema_version": 2,
+  "ticker": "CL",
+  "kind": "model",
+  "principal": null,
+  "records": {
+    "china-oral-care-mix-2026": {
+      "type": "model",
+      "rev": 1,
+      "as_of": "2026-12-04",
+      "title": "Oral-care volume, price, premium mix and cannibalization",
+      "status": "historical",
+      "evidence_status": "not_applicable",
+      "sources": [
+        "reconstruction"
+      ],
+      "method": [
+        "Use standardized 100g-equivalent volume Q and premium unit mix m. Retail value=Q*((1-m)*rs+m*rp); manufacturer revenue=Q*((1-m)*ps+m*pp).",
+        "Gross profit=Q*((1-m)*(ps-cs)+m*(pp-cp)); gross margin=GP/revenue. Assumes replenishment equals consumption, no channel inventory build, manufacturer net prices excluding VAT and deductions.",
+        "Sequential exact bridge: volume=(Q1-Q0)*((1-m0)*ps0+m0*pp0); mix=Q1*(m1-m0)*(pp0-ps0); price=Q1*((1-m1)*(ps1-ps0)+m1*(pp1-pp0)). Order allocates interaction effects; total unchanged.",
+        "GP-neutral Q=GP0/weighted new unit GP; revenue-neutral Q=R0/weighted net price. Mix GP benefit must exceed incremental selling cost. Premium unit GP must exceed standard unit GP; premium percentage margin is separate condition."
+      ],
+      "inputs": {
+        "retail-prices": {
+          "value": [
+            10,
+            20
+          ],
+          "unit": "RMB/100g",
+          "basis": "standard and premium; fixed all scenarios",
+          "class": "assumption"
+        },
+        "unit-cogs": {
+          "value": [
+            3.5,
+            6.5
+          ],
+          "unit": "RMB/100g",
+          "basis": "standard and premium; fixed all scenarios",
+          "class": "assumption"
+        },
+        "scenarios": {
+          "value": [
+            [
+              "reference",
+              1000,
+              0.2,
+              6,
+              12
+            ],
+            [
+              "mix-only",
+              1000,
+              0.3,
+              6,
+              12
+            ],
+            [
+              "volume-mix-price",
+              1050,
+              0.3,
+              6.1,
+              12.2
+            ],
+            [
+              "discount-demand-loss",
+              950,
+              0.3,
+              5.7,
+              11.4
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "columns scenario,Q equivalents,m fraction,standard net price,premium net price",
+          "class": "assumption"
+        },
+        "mix-grid": {
+          "value": [
+            0.2,
+            0.25,
+            0.3,
+            0.35,
+            0.4
+          ],
+          "unit": "fraction",
+          "basis": "premium unit share",
+          "class": "assumption"
+        },
+        "volume-grid": {
+          "value": [
+            -0.15,
+            -0.1,
+            -0.05,
+            0,
+            0.05
+          ],
+          "unit": "fraction",
+          "basis": "change from 1000 base equivalents",
+          "class": "assumption"
+        }
+      },
+      "outputs": {
+        "scenario-benchmarks": {
+          "value": [
+            [
+              "reference",
+              12000,
+              7200,
+              3100,
+              43.1
+            ],
+            [
+              "mix-only",
+              13000,
+              7800,
+              3400,
+              43.6
+            ],
+            [
+              "volume-mix-price",
+              13650,
+              8326.5,
+              3706.5,
+              44.5
+            ],
+            [
+              "discount-demand-loss",
+              12350,
+              7039.5,
+              2859.5,
+              40.6
+            ]
+          ],
+          "unit": "mixed",
+          "basis": "columns scenario,retail value RMB,mfr revenue RMB,GP RMB,GM %",
+          "class": "derived"
+        },
+        "gp-sensitivity": {
+          "value": [
+            [
+              -15,
+              -10,
+              -5,
+              0,
+              5
+            ],
+            [
+              -10.9,
+              -5.6,
+              -0.4,
+              4.8,
+              10.1
+            ],
+            [
+              -6.8,
+              -1.3,
+              4.2,
+              9.7,
+              15.2
+            ],
+            [
+              -2.7,
+              3.1,
+              8.8,
+              14.5,
+              20.2
+            ],
+            [
+              1.5,
+              7.4,
+              13.4,
+              19.4,
+              25.3
+            ]
+          ],
+          "unit": "percent",
+          "basis": "rows mix-grid; columns volume-grid; GP change vs 3100",
+          "class": "derived"
+        },
+        "max-volume-loss": {
+          "value": [
+            0,
+            4.6,
+            8.8,
+            12.7,
+            16.2
+          ],
+          "unit": "percent",
+          "basis": "GP-neutral maximum loss by mix grid",
+          "class": "derived"
+        }
+      },
+      "payload": {
+        "classification": "2026 hypothetical sector economics; not Colgate actuals or original Evercore forecast",
+        "scenario_revenue_change_pct": [
+          0,
+          8.333333333333334,
+          15.645833333333334,
+          -2.2291666666666665
+        ],
+        "scenario_gp_change_pct": [
+          0,
+          9.67741935483871,
+          19.56451612903226,
+          -7.758064516129032
+        ],
+        "revenue_bridge": {
+          "order": [
+            "volume",
+            "mix",
+            "price"
+          ],
+          "joint_improvement_rmb": [
+            360,
+            630,
+            136.5
+          ],
+          "joint_total_rmb": 8326.5,
+          "discount_case_derived_rmb": [
+            -360,
+            570,
+            -370.5
+          ],
+          "discount_total_rmb": 7039.5,
+          "note": "Joint bridge in master; discount bridge recomputed from same equations and inputs."
+        },
+        "thresholds": {
+          "mix": 0.3,
+          "weighted_net_price": 7.8,
+          "weighted_unit_gp": 3.4,
+          "revenue_neutral_quantity": 923.08,
+          "revenue_neutral_max_loss_pct": 7.69,
+          "gp_neutral_quantity": 911.76,
+          "gp_neutral_max_loss_pct": 8.82,
+          "mix_only_incremental_gp_rmb": 300,
+          "incremental_selling_cost_break_even_rmb": 300,
+          "premium_cost_unit_gp_neutral": 9.5,
+          "premium_cost_percentage_margin_neutral": 7
+        },
+        "chart_specs": [
+          {
+            "kind": "revenue bridge",
+            "x": [
+              "reference",
+              "volume",
+              "mix",
+              "price",
+              "new revenue"
+            ],
+            "y": "RMB"
+          },
+          {
+            "kind": "scenario comparison",
+            "x": "scenario",
+            "series": [
+              "retail value",
+              "manufacturer revenue",
+              "gross profit"
+            ],
+            "unit": "RMB"
+          },
+          {
+            "kind": "sensitivity matrix",
+            "x": "volume change",
+            "y": "premium unit mix",
+            "z": "GP change % vs reference"
+          }
+        ],
+        "hypothesis_tests": [
+          "Functional demand: actual repeat purchases by pack-normalized SKU and attributes.",
+          "Demographics: independently sampled purchaser cohorts and household purchase responsibility.",
+          "Promotions/distribution: regular versus promotional price and channel weights; compare fixed-tier mix over time.",
+          "Separate price from mix, retail value from manufacturer revenue, and gross profit from EBIT."
+        ]
+      },
+      "limits": [
+        "No manufacturer actual net prices, COGS or unit mix; retail assumptions illustrative, not exact SKU observations.",
+        "Incremental advertising, listing fees, R&D, capacity, fixed costs, working capital, taxes and cannibalization excluded. Avoid double-counting trade deductions.",
+        "No group EPS or valuation; no original analyst model recovered."
+      ],
+      "validation": {
+        "status": "reproduced",
+        "evidence": "54 scenario, sensitivity, bridge and threshold arithmetic checks against master benchmarks; discount bridge derived."
+      }
+    }
+  },
+  "sources": {
+    "reconstruction": {
+      "title": "Historical China FMCG analytical reconstruction, 4 December 2026",
+      "publication_date": "2026-12-04",
+      "period": "Historical information cutoff 2019-01-31",
+      "locator": "Bucket 6, manufacturer revenue and gross profit; volume-price-mix bridge; mix sensitivity; Bucket 7 synthesis",
+      "role": "lineage",
+      "verification": "inspected",
+      "note": "Consolidated master HTML inspected directly; blob e6a690eb03489fe87ffaaa35a7adc8e42fdc6c1d. Original separate reports not available in this run. Retrospective analysis, not an original analyst forecast."
+    }
+  },
+  "assessment": {
+    "tested_base_commit": "5acd238d1afd4bef7e173cf27dd554b5a5d0919c",
+    "scope": "Colgate-indexed oral-care illustrative model; no issuer forecast adopted.",
+    "rules": {
+      "completeness": {
+        "status": "unverified",
+        "evidence": "All numerical scenarios and sensitivity tables in the recoverable relevant master sections migrated; standalone originals not accessible."
+      },
+      "groundedness": {
+        "status": "unverified",
+        "evidence": "Master directly inspected for lineage. All model inputs explicitly hypothetical. External factual source extraction inherited and not independently reverified this run."
+      },
+      "separation": {
+        "status": "unverified",
+        "evidence": "Self-contained equations, inputs, benchmarks, chart axes and caveats retained; independent blind review not run."
+      },
+      "compactness": {
+        "status": "unverified",
+        "evidence": "Scenario input arrays and equations retained once, with explicit expected outputs; formal removal tests not run."
+      },
+      "accessibility": {
+        "status": "unverified",
+        "evidence": "54 numerical checks run in JS; structure and references inspected, full independent JSON Schema validation and static/interactive export tests not run."
+      }
+    },
+    "tolerances": "Exact for unrounded inputs and RMB results (absolute tolerance 1e-8); displayed percentages ±0.051 percentage points, displayed velocities ±0.0051 units; do not infer extra precision."
+  }
+}
